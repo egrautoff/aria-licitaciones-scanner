@@ -1,11 +1,57 @@
 {
   "id_proceso": "CO1.REQ.11415303",
-  "revisado_en": "2026-11-26",
-  "documentos_en_el_proceso": 0,
-  "estado_analisis": "sin_documentos",
-  "documentos": [],
-  "texto": "",
-  "unspsc_exigidos": [],
-  "smmlv": [],
+  "entidad": "C.R.A",
+  "revisado_en": "2026-11-28",
+  "documentos_en_el_proceso": 10,
+  "estado_analisis": "ok",
+  "fuente": "paquete",
+  "documentos": [
+    {
+      "nombre": "8. Invitacion MIN-2026-019 (1).pdf",
+      "extension": "pdf",
+      "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=895592639&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
+    },
+    {
+      "nombre": "4. Estudio previo sede electronica.pdf",
+      "extension": "pdf",
+      "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=895592635&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
+    },
+    {
+      "nombre": "3. MGA FORTAL.ADTIVO OPER TECNOL.2026.pdf",
+      "extension": "pdf",
+      "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=895592634&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
+    },
+    {
+      "nombre": "7. Estudio del sector sede electronica.pdf",
+      "extension": "pdf",
+      "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=895592638&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
+    },
+    {
+      "nombre": "9. Presupuesto oficial sede electronica.pdf",
+      "extension": "pdf",
+      "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=895592640&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
+    },
+    {
+      "nombre": "10. Ofrecimiento economico sede electronica.pdf",
+      "extension": "pdf",
+      "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=895592641&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
+    }
+  ],
+  "texto": "2.3. Equipo de trabajo mínimo habilitante. Los proponentes deberán adjuntar con su propuesta las hojas de vida y los respectivos soportes que acrediten los requisitos de formación académica, certificaciones y experiencia mínimos requeridos, así como la carta de compromiso del EQUIPO DE TRABAJO MÍNIMO HABILITANTE. El proponente deberá garantizar la disponibilidad de un equipo de trabajo mínimo con capacidad técnica suficiente para ejecutar las actividades de administración, mantenimiento y soporte del portal, conforme a las especificaciones definidas en el estudio previo.\n\nEl proponente deberá presentar una única persona por cada perfil, con la formación exigida para este y sus documentos soporte. 2.4. Experiencia. El proponente deberá acreditar, mediante los documentos soporte que aporte, la ejecución de hasta tres (3) contratos ejecutados y terminados. El objeto, las obligaciones o las actividades de esos contratos deberán estar relacionados con el desarrollo, implementación, administración, mantenimiento o soporte de soluciones de software, plataformas tecnológicas o servicios en la nube.\n\nNo se exigirá exclusivamente una certificación cuando estos datos se acrediten con otros documentos verificables. El alcance del objeto de los contratos que se aporten para acreditar la experiencia podrá ser verificado con las actividades u obligaciones descritas en estos, a fin de comprobar el cumplimiento del requisito. La sumatoria de los valores de los contratos con los cuales se pretende acreditar la experiencia habilitante deberá ser igual o superior al cien por ciento (100%) del presupuesto oficial estimado para el presente proceso contractual.\n\nSi el oferente presenta menos de tres (3) certificaciones y/o actas de liquidación o actas de terminación, y su valor conjunto es igual o superior al cien por ciento (100%), se permitirá lo anterior para acreditar la experiencia. Para la comparación, ambos valores se expresarán en SMMLV conforme a las reglas siguientes. En caso de proponente plural, la experiencia será la sumatoria de la experiencia que acredite cada uno de los integrantes respecto de contratos relacionados con el objeto descrito.\n\nSi un contrato fue ejecutado por una estructura plural, se computará el valor correspondiente al porcentaje de participación acreditado con el documento asociativo o soporte equivalente. Cuando varios integrantes aporten el mismo contrato, contará como un solo contrato y no se duplicarán sus valores. No se exige que el integrante con mayor experiencia tenga participación mayoritaria sin una justificación técnica específica. Para personas jurídicas con menos de tres (3) años de constituidas se podrá acreditar la experiencia de socios, accionistas o constituyentes en los términos admitidos por la normativa y la invitación, mediante soportes de los contratos y certificación de la composición societaria, sin exigir RUP y sin contabilizar dos veces una misma experiencia.\n\nLa experiencia se verificará por el objeto y las actividades acreditadas. Los códigos UNSPSC del apartado Clasificador de bienes y servicios de las Naciones Unidas son de identificación del proceso y no se exigirán inscritos en el RUP. La existencia de multas o sanciones se analizará conforme a las inhabilidades legales vigentes, sin exigir una certificación general de inexistencia de cualquier sanción como condición adicional de experiencia. Para el presente Proceso de Selección no se aceptará experiencia proveniente de subcontratos.",
+  "unspsc_exigidos": [
+    "81111500",
+    "81111800",
+    "81112000",
+    "81112100",
+    "81112200"
+  ],
+  "minimo_codigos": null,
+  "max_contratos": 3,
+  "smmlv": [
+    "110.153,69",
+    "120.000",
+    "280",
+    "28"
+  ],
   "ultima_vez_en_radar": "2026-11-28"
 }

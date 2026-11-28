@@ -1,11 +1,23 @@
 {
   "id_proceso": "CO1.REQ.11421132",
+  "entidad": "Gobernación Norte de Santander*",
   "revisado_en": "2026-11-28",
-  "documentos_en_el_proceso": 0,
-  "estado_analisis": "sin_documentos",
-  "documentos": [],
-  "texto": "",
-  "unspsc_exigidos": [],
+  "documentos_en_el_proceso": 8,
+  "estado_analisis": "ok",
+  "documentos": [
+    {
+      "nombre": "Invitacion_Publica_CONTENIDOS_DIGITALES_BORRADOR...pdf",
+      "extension": "pdf",
+      "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=896433454&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
+    }
+  ],
+  "texto": "1.4. Clasificación UNSPSC.\n Para efectos del registro y estructuración del proceso en la plataforma SECOP II, es necesario clasificar el objeto\n del contrato de colaboración conforme al Clasificador de Bienes y Servicios de Naciones Unidas (UNSPSC). Si bien\n el presente trámite no se rige por el Estatuto General de Contratación en lo tocante a la adquisición de bienes o\n servicios, sino que se enmarca en la ejecución de un programa de interés público mediante la articulación con\n una Entidad Sin Ánimo de Lucro (ESAL) al amparo del artículo 355 de la Constitución Política y el Decreto 092 de\n 2017, el sistema transaccional exige la asignación de códigos que describan la naturaleza de las actividades a\n desarrollar.\n El programa de interés público tiene como propósito el diseño, desarrollo, producción y puesta en operación de\n contenidos digitales educativos y formativos, estructurados en dos componentes orientados al fortalecimiento\n de competencias digitales y a la preparación académica de los estudiantes y docentes en el departamento de\n Norte de Santander. En consecuencia, la clasificación debe reflejar el carácter pedagógico, tecnológico y\n formativo de las metas e indicadores a alcanzar, sin que ello implique una relación conmutativa de compraventa\n o suministro tradicional.\n Toda vez que en los documentos que conforman el expediente no se establecieron de manera expresa los\n códigos UNSPSC aplicables al programa, se proponen a continuación las clases que mejor se ajustan a los\n resultados esperados y a la naturaleza de los componentes de formación virtual, verificadas en el Clasificador de\n Bienes y Servicios de las Naciones Unidas (versión 14.1) publicado por Colombia Compra Eficiente:\nCódigo Descripción Observación\n86111500 Servicios de aprendizaje a distancia Código principal. Corresponde a la\n formación virtual asincrónica y de\n\f autoformación de los dos\n componentes —el curso de\n preparación para las Pruebas SABER y\n la ruta de cursos cortos certificables—\n dispuesta en la plataforma Moodle\n institucional.\n86141700 Tecnología educacional Corresponde a los contenidos digitales\n interactivos, los simulacros, el banco\n de preguntas y la instrucción asistida\n por computador que se configuran en\n la plataforma.\n86101700 Servicios de capacitación vocacional Corresponde a la formación de los\n no - científica docentes en el uso pedagógico de las\n TIC y de la inteligencia artificial\n (incluye los servicios de formación\n pedagógica, código 86101710).\n El código principal es el 86111500. Los códigos se registrarán en la plataforma SECOP II al publicar el proceso,\n garantizando la transparencia y la correcta categorización de los recursos públicos destinados a la transformación\n digital del territorio.",
+  "unspsc_exigidos": [
+    "86111500",
+    "86141700"
+  ],
+  "minimo_codigos": null,
+  "max_contratos": 3,
   "smmlv": [],
   "ultima_vez_en_radar": "2026-11-28"
 }
