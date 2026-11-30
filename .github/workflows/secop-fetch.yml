@@ -89,6 +89,16 @@ jobs:
         if: steps.guardia.outputs.saltar != 'si'
         run: node scripts/requisitos.mjs
 
+      # Vistas Mercado y Anticipados del tablero: adjudicaciones de TI, contratos
+      # que vencen y plan anual de adquisiciones. Consulta SECOP una vez al dia;
+      # las demas corridas reutilizan data/mercado.json. Si falla, el tablero
+      # sigue con lo de la vez anterior.
+      - name: Mercado y anticipados
+        if: steps.guardia.outputs.saltar != 'si'
+        continue-on-error: true
+        timeout-minutes: 15
+        run: node scripts/mercado.mjs
+
       - name: Commit updated data
         if: steps.guardia.outputs.saltar != 'si'
         run: |

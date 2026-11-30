@@ -47,6 +47,7 @@ const DATA = {
   // Indice de paquetes de lectura: el boton "Analizar con IA" sabe cuales
   // procesos tienen documentos listos y con que version (hash).
   paquetes: d.paquetes || {},
+  mercado: d.mercado || null,
 };
 
 const marca = /\/\* DATA_BLOCK_START \*\/[\s\S]*?\/\* DATA_BLOCK_END \*\//;

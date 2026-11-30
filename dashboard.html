@@ -1214,6 +1214,24 @@
     line-height: 1.5;
     resize: vertical;
   }
+
+  /* ---------- mercado y anticipados ---------- */
+  .tabla { width: 100%; border-collapse: collapse; font-size: 13px; }
+  .tabla th { text-align: left; font-size: 11.5px; color: var(--ink-muted); font-weight: 600; padding: 6px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+  .tabla td { padding: 7px 6px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  .tabla td .ia-extra { display: block; margin-top: 2px; }
+  .tabla .num { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .tabla-scroll { overflow-x: auto; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 4px 8px; }
+  .merc-dos { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 0 16px; }
+  .merc-dos > .bloque { min-width: 0; overflow-x: auto; }
+  .tabla td.fecha { white-space: nowrap; }
+  .merc-buscar {
+    flex: 1 1 220px; min-width: 0; background: var(--surface); border: 1px solid var(--line); border-radius: 8px;
+    padding: 9px 12px; color: var(--ink); font-family: inherit; font-size: 13.5px;
+  }
+  .enlace { border: none; background: none; padding: 0; font: inherit; color: var(--ink); text-align: left; cursor: pointer; font-weight: 500; }
+  .enlace:hover { color: var(--accent); text-decoration: underline; }
+  @media (max-width: 640px) { .merc-dos { grid-template-columns: 1fr; } }
 </style>
 
 <div class="wrap">
@@ -1229,8 +1247,8 @@
     <button type="button" role="tab" data-vista="hoy" aria-controls="vista-hoy">Hoy<span class="n" id="n-hoy"></span></button>
     <button type="button" role="tab" data-vista="procesos" aria-controls="vista-procesos">Procesos<span class="n" id="n-procesos"></span></button>
     <button type="button" role="tab" data-vista="embudo" aria-controls="vista-embudo">Embudo<span class="n" id="n-embudo"></span></button>
-    <button type="button" role="tab" data-vista="anticipados" aria-controls="vista-anticipados">Anticipados<span class="pronto">Pronto</span></button>
-    <button type="button" role="tab" data-vista="mercado" aria-controls="vista-mercado">Mercado<span class="pronto">Pronto</span></button>
+    <button type="button" role="tab" data-vista="anticipados" aria-controls="vista-anticipados">Anticipados<span class="n" id="n-anticipados"></span></button>
+    <button type="button" role="tab" data-vista="mercado" aria-controls="vista-mercado">Mercado</button>
     <button type="button" role="tab" data-vista="config" aria-controls="vista-config">ARIA y búsqueda</button>
   </nav>
 
@@ -1324,29 +1342,11 @@
   </section>
 
   <section class="vista" id="vista-anticipados" role="tabpanel" aria-label="Anticipados" hidden>
-    <div class="vacio pronto-cont">
-      <h2>Anticipados</h2>
-      Oportunidades antes de que exista el pliego, para que el equipo comercial llegue primero:
-      <ul>
-        <li>Contratos de TI de las entidades que se vencen en los próximos meses (licencias, soporte, fábricas de software).</li>
-        <li>Líneas de los planes anuales de adquisiciones (PAA) que tocan el portafolio de ARIA.</li>
-        <li>Sondeos de mercado y solicitudes de información.</li>
-      </ul>
-      <p style="margin:10px 0 0">Esta vista se activa en la siguiente fase.</p>
-    </div>
+    <div id="anticipados"></div>
   </section>
 
   <section class="vista" id="vista-mercado" role="tabpanel" aria-label="Mercado" hidden>
-    <div class="vacio pronto-cont">
-      <h2>Mercado</h2>
-      Inteligencia de competencia con los datos de adjudicación de SECOP:
-      <ul>
-        <li>Quién gana los contratos de TI en cada entidad, por cuánto y contra quién.</li>
-        <li>Con qué descuento sobre el presupuesto se adjudica.</li>
-        <li>Cuántos oferentes se presentan por tipo de proceso.</li>
-      </ul>
-      <p style="margin:10px 0 0">Esta vista se activa en la siguiente fase. La ficha de cada proceso tendrá además la competencia de su entidad.</p>
-    </div>
+    <div id="mercado"></div>
   </section>
 
   <section class="vista" id="vista-config" role="tabpanel" aria-label="ARIA y búsqueda" hidden>
@@ -2134,6 +2134,7 @@ function refrescar() {
   renderEmbudo();
   renderConfigAria();
   renderPestanas();
+  renderMercadoVistas();
   renderDetalle(false);
 }
 
@@ -3993,6 +3994,318 @@ function tieneCategoria(it, cat) {
   return f ? f(it) : it.tags.includes(cat);
 }
 
+// ---------- mercado y anticipados ----------
+// El detalle vive en mercado.json, publicado junto al tablero; DATA.mercado solo
+// trae la fecha y los conteos. Se descarga la primera vez que alguien abre
+// Mercado, Anticipados o la pestaña Competencia de una ficha. Cero tokens.
+let MERCADO = null;
+let MERCADO_ESTADO = "sin"; // sin | cargando | listo | error | no_hay
+const MERC = { aria: false, buscar: "", verAdj: 40, verVencen: 30 };
+
+async function cargarMercado() {
+  if (MERCADO || MERCADO_ESTADO === "cargando") return;
+  if (!DATA.mercado || !DATA.mercado.generado) {
+    MERCADO_ESTADO = "no_hay";
+    renderMercadoVistas();
+    return;
+  }
+  MERCADO_ESTADO = "cargando";
+  renderMercadoVistas();
+  try {
+    const r = await fetch(`mercado.json?v=${encodeURIComponent(DATA.mercado.generado)}`);
+    if (!r.ok) throw new Error(String(r.status));
+    MERCADO = await r.json();
+    MERCADO_ESTADO = "listo";
+  } catch (e) {
+    MERCADO_ESTADO = "error";
+  }
+  renderMercadoVistas();
+  if (DETALLE.id && DETALLE.pestana === "competencia") renderDetalle(false);
+}
+
+const urlSecop = (ntc) =>
+  ntc && /^CO1\.NTC\.\d+$/.test(ntc)
+    ? `https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=${ntc}&isFromPublicArea=True&isModal=False`
+    : null;
+const millones = (n) => {
+  if (!n) return "—";
+  if (n >= 1e9) return `$${(n / 1e9).toLocaleString("es-CO", { maximumFractionDigits: 1 })} mil M`;
+  return `$${Math.round(n / 1e6).toLocaleString("es-CO")} M`;
+};
+const mediana = (xs) => {
+  const v = xs.filter((x) => x !== null && x !== undefined && isFinite(x)).sort((a, b) => a - b);
+  return v.length ? v[Math.floor(v.length / 2)] : null;
+};
+const mismaEntidad = (a, b) => norm(a).replace(/[^a-z0-9]/g, "") === norm(b).replace(/[^a-z0-9]/g, "");
+
+function mercadoEstadoHtml() {
+  if (MERCADO_ESTADO === "cargando" || MERCADO_ESTADO === "sin") return `<div class="vacio">Cargando datos de SECOP…</div>`;
+  if (MERCADO_ESTADO === "no_hay")
+    return `<div class="vacio">Todavía no hay datos de mercado: se generan en la primera actualización del día (6:00).</div>`;
+  if (MERCADO_ESTADO === "error")
+    return `<div class="vacio">No se pudo cargar el archivo de mercado. Debería quedar disponible en la próxima actualización.</div>`;
+  return "";
+}
+
+function filtrarMercado(lista, campos) {
+  const q = norm(MERC.buscar).trim();
+  return lista.filter((x) => (!MERC.aria || (x.grupos || []).length) && (!q || campos.some((c) => norm(x[c] || "").includes(q))));
+}
+
+function controlesMercadoHtml(placeholder, conPortafolio) {
+  return (
+    `<div class="controls">` +
+    `<input type="search" class="merc-buscar" value="${esc(MERC.buscar)}" placeholder="${esc(placeholder)}" aria-label="Buscar">` +
+    (conPortafolio
+      ? `<button type="button" class="chip" data-merc-aria aria-pressed="${!MERC.aria}">Todo TI</button>` +
+        `<button type="button" class="chip" data-merc-aria aria-pressed="${MERC.aria}">Solo portafolio ARIA</button>`
+      : "") +
+    `</div>`
+  );
+}
+
+function agrupar(lista, clave) {
+  const m = new Map();
+  for (const x of lista) {
+    const k = x[clave] || "Sin dato";
+    if (!m.has(k)) m.set(k, []);
+    m.get(k).push(x);
+  }
+  return [...m];
+}
+
+function renderMercado() {
+  const host = document.getElementById("mercado");
+  if (!host) return;
+  if (MERCADO_ESTADO !== "listo") {
+    host.innerHTML = mercadoEstadoHtml();
+    return;
+  }
+  const adj = filtrarMercado(MERCADO.adjudicaciones || [], ["ent", "prov", "desc"]);
+  const total = adj.reduce((s, a) => s + (a.valor || 0), 0);
+  const unico = adj.filter((a) => a.ofertas === 1).length;
+  const desc = mediana(adj.filter((a) => (a.ofertas || 0) >= 2).map((a) => a.descuento));
+  const ofertas = mediana(adj.map((a) => a.ofertas));
+  const ganan = agrupar(adj, "prov")
+    .map(([prov, xs]) => ({ prov, n: xs.length, valor: xs.reduce((s, a) => s + (a.valor || 0), 0), ents: new Set(xs.map((a) => a.ent)).size }))
+    .sort((a, b) => b.valor - a.valor)
+    .slice(0, 15);
+  const compran = agrupar(adj, "ent")
+    .map(([ent, xs]) => {
+      const top = agrupar(xs, "prov").sort((a, b) => b[1].length - a[1].length)[0];
+      return { ent, n: xs.length, valor: xs.reduce((s, a) => s + (a.valor || 0), 0), top: top ? `${top[0]} (${top[1].length})` : "" };
+    })
+    .sort((a, b) => b.valor - a.valor)
+    .slice(0, 15);
+  const fila = (a) => {
+    const u = urlSecop(a.ntc);
+    return (
+      `<tr><td class="fecha">${esc(fmtDiaCorto(a.fecha))}</td><td><button type="button" class="enlace" data-merc-buscar="${esc(a.ent)}">${esc(a.ent)}</button>` +
+      `<span class="ia-extra">${esc(a.desc)}</span></td>` +
+      `<td><button type="button" class="enlace" data-merc-buscar="${esc(a.prov)}">${esc(a.prov)}</button></td>` +
+      `<td class="num">${esc(millones(a.valor))}</td><td class="num">${a.ofertas ?? "—"}</td>` +
+      `<td class="num">${a.descuento !== null && a.descuento !== undefined ? esc(a.descuento.toLocaleString("es-CO")) + "%" : "—"}</td>` +
+      `<td>${u ? `<a class="go" href="${esc(u)}" target="_blank" rel="noopener">Ver ↗</a>` : ""}</td></tr>`
+    );
+  };
+  host.innerHTML =
+    controlesMercadoHtml("Buscar entidad, proveedor o tema…", true) +
+    `<p class="nota" style="margin:0 0 12px">Procesos de TI (códigos UNSPSC 81.11 y 43.23) de más de ${esc(millones(MERCADO.parametros?.valor_min))} adjudicados en el último año, sin contratación directa. Actualizado el ${esc(fmtDate(MERCADO.generado))}.</p>` +
+    `<div class="resumen">` +
+    `<div class="stat"><div class="n">${adj.length}</div><div class="l">Adjudicaciones</div></div>` +
+    `<div class="stat"><div class="n">${esc(millones(total))}</div><div class="l">Valor adjudicado</div></div>` +
+    `<div class="stat"><div class="n">${adj.length ? Math.round((unico / adj.length) * 100) : 0}%</div><div class="l">Con un solo oferente</div></div>` +
+    `<div class="stat"><div class="n">${ofertas ?? "—"}</div><div class="l">Oferentes (mediana)</div></div>` +
+    `<div class="stat"><div class="n">${desc !== null ? esc(desc.toLocaleString("es-CO")) + "%" : "—"}</div><div class="l">Descuento mediano con 2+ oferentes</div></div>` +
+    `</div>` +
+    `<div class="merc-dos">` +
+    `<section class="bloque"><h2>Quién gana</h2><table class="tabla"><thead><tr><th>Proveedor</th><th class="num">Contratos</th><th class="num">Valor</th><th class="num">Entidades</th></tr></thead><tbody>` +
+    ganan
+      .map(
+        (g) =>
+          `<tr><td><button type="button" class="enlace" data-merc-buscar="${esc(g.prov)}">${esc(g.prov)}</button></td><td class="num">${g.n}</td><td class="num">${esc(millones(g.valor))}</td><td class="num">${g.ents}</td></tr>`,
+      )
+      .join("") +
+    `</tbody></table></section>` +
+    `<section class="bloque"><h2>Quién compra</h2><table class="tabla"><thead><tr><th>Entidad</th><th class="num">Procesos</th><th class="num">Valor</th></tr></thead><tbody>` +
+    compran
+      .map(
+        (c) =>
+          `<tr><td><button type="button" class="enlace" data-merc-buscar="${esc(c.ent)}">${esc(c.ent)}</button><span class="ia-extra">Más gana: ${esc(c.top)}</span></td><td class="num">${c.n}</td><td class="num">${esc(millones(c.valor))}</td></tr>`,
+      )
+      .join("") +
+    `</tbody></table></section></div>` +
+    `<section class="bloque"><h2>Adjudicaciones recientes</h2><div class="tabla-scroll"><table class="tabla"><thead><tr><th>Fecha</th><th>Entidad y objeto</th><th>Ganó</th><th class="num">Valor</th><th class="num">Oferentes</th><th class="num">Descuento</th><th></th></tr></thead><tbody>` +
+    adj.slice(0, MERC.verAdj).map(fila).join("") +
+    `</tbody></table></div>` +
+    (adj.length > MERC.verAdj ? `<button type="button" class="ver-todos" data-merc-mas="adj">Ver ${Math.min(40, adj.length - MERC.verAdj)} más de ${adj.length}</button>` : "") +
+    `<p class="nota">El descuento es frente al presupuesto oficial y solo se calcula en procesos de un lote.</p></section>`;
+}
+
+function renderAnticipados() {
+  const host = document.getElementById("anticipados");
+  if (!host) return;
+  const rfi = ITEMS_DEL_DIA.filter((it) => categoria(it) === "RFI" && isOpen(it.estado));
+  const rfiHtml =
+    `<section class="grupo"><div class="grupo-cab"><h2>Sondeos de mercado abiertos<span class="cuenta">${rfi.length}</span></h2>` +
+    `<p>Solicitudes de información del radar: la entidad está diseñando el proceso y escucha a los proveedores.</p></div>` +
+    (rfi.length ? `<div class="lista">${rfi.map(cardHtml).join("")}</div>` : `<div class="vacio">No hay sondeos abiertos en el radar.</div>`) +
+    `</section>`;
+  if (MERCADO_ESTADO !== "listo") {
+    host.innerHTML = mercadoEstadoHtml() + rfiHtml;
+    return;
+  }
+  const hoy = diaBogota(new Date());
+  const soloTexto = (lista, campos) => {
+    const q = norm(MERC.buscar).trim();
+    return lista.filter((x) => !q || campos.some((c) => norm(x[c] || "").includes(q)));
+  };
+  const vencen = soloTexto(MERCADO.vencen || [], ["ent", "prov", "objeto"]);
+  const paa = soloTexto(MERCADO.paa || [], ["ent", "desc"]);
+  const filaVence = (c) => {
+    const u = urlSecop(c.ntc);
+    const dias = diasEntre(hoy, c.fin);
+    return (
+      `<tr><td class="fecha"><b>${esc(fmtDiaCorto(c.fin))}</b><span class="ia-extra">${dias <= 0 ? "vence hoy" : `en ${dias} días`}</span></td>` +
+      `<td><b>${esc(c.ent)}</b><span class="ia-extra">${esc(c.objeto)}</span></td>` +
+      `<td>${esc(c.prov)}${c.prorrogable ? `<span class="ia-extra">Se puede prorrogar</span>` : ""}</td>` +
+      `<td class="num">${esc(millones(c.valor))}</td>` +
+      `<td>${u ? `<a class="go" href="${esc(u)}" target="_blank" rel="noopener">Ver ↗</a>` : ""}</td></tr>`
+    );
+  };
+  const filaPaa = (p) =>
+    `<tr><td><b>${esc(p.mes ? p.mes[0].toUpperCase() + p.mes.slice(1) : "—")} ${esc(p.anio)}</b><span class="ia-extra">${esc(p.mod && !/no defin/i.test(p.mod) ? p.mod : "")}</span></td>` +
+    `<td><b>${esc(p.ent)}</b><span class="ia-extra">${esc(p.desc)}</span></td>` +
+    `<td class="num">${esc(millones(p.valor))}</td>` +
+    `<td>${esc(p.contacto || "")}` +
+    (p.correo && /^[^\s@<>"]+@[^\s@<>"]+$/.test(p.correo) ? `<span class="ia-extra"><a href="mailto:${esc(p.correo)}">${esc(p.correo)}</a></span>` : "") +
+    (p.telefono ? `<span class="ia-extra">${esc(p.telefono)}</span>` : "") +
+    `</td></tr>`;
+  host.innerHTML =
+    controlesMercadoHtml("Buscar entidad, contratista o tema…", false) +
+    `<p class="nota" style="margin:0 0 12px">Oportunidades antes de que exista el pliego, para llegar primero. Solo TI (códigos UNSPSC 81.11 y 43.23) de más de ${esc(millones(MERCADO.parametros?.valor_min))} que tocan el portafolio de ARIA. Actualizado el ${esc(fmtDate(MERCADO.generado))}.</p>` +
+    `<section class="grupo"><div class="grupo-cab"><h2>Contratos de TI que vencen<span class="cuenta">${vencen.length}</span></h2>` +
+    `<p>En los próximos ${esc(MERCADO.parametros?.meses_vencen || 6)} meses. Cuando un contrato vence, la entidad suele abrir un proceso nuevo: es el momento de visitarla.</p></div>` +
+    (vencen.length
+      ? `<div class="tabla-scroll"><table class="tabla"><thead><tr><th>Vence</th><th>Entidad y objeto</th><th>Contratista actual</th><th class="num">Valor</th><th></th></tr></thead><tbody>${vencen
+          .slice(0, MERC.verVencen)
+          .map(filaVence)
+          .join("")}</tbody></table></div>` +
+        (vencen.length > MERC.verVencen ? `<button type="button" class="ver-todos" data-merc-mas="vencen">Ver ${Math.min(30, vencen.length - MERC.verVencen)} más de ${vencen.length}</button>` : "")
+      : `<div class="vacio">Ningún contrato cumple el filtro.</div>`) +
+    `</section>` +
+    `<section class="grupo"><div class="grupo-cab"><h2>Plan anual de adquisiciones<span class="cuenta">${paa.length}</span></h2>` +
+    `<p>Lo que las entidades planean contratar desde este mes (y el plan del próximo año cuando lo publiquen, a más tardar el 31 de enero). Incluye el contacto que la entidad publicó.</p></div>` +
+    (paa.length
+      ? `<div class="tabla-scroll"><table class="tabla"><thead><tr><th>Mes esperado</th><th>Entidad y necesidad</th><th class="num">Valor</th><th>Contacto</th></tr></thead><tbody>${paa
+          .map(filaPaa)
+          .join("")}</tbody></table></div>`
+      : `<div class="vacio">Ninguna línea cumple el filtro.</div>`) +
+    `</section>` +
+    rfiHtml;
+}
+
+function renderMercadoVistas() {
+  if (VISTA === "mercado") renderMercado();
+  if (VISTA === "anticipados") renderAnticipados();
+}
+
+// Pestaña Competencia de la ficha: que pasa en la entidad del proceso.
+function competenciaHtml(it) {
+  if (MERCADO_ESTADO !== "listo") {
+    cargarMercado();
+    return mercadoEstadoHtml();
+  }
+  const adj = (MERCADO.adjudicaciones || []).filter((a) => mismaEntidad(a.ent, it.entidad));
+  const vencen = (MERCADO.vencen || []).filter((c) => mismaEntidad(c.ent, it.entidad));
+  const paa = (MERCADO.paa || []).filter((p) => mismaEntidad(p.ent, it.entidad));
+  const grupos = (it.matched_groups || []).filter((g) => g !== "Codigo UNSPSC");
+  const delTema = grupos.length ? (MERCADO.adjudicaciones || []).filter((a) => (a.grupos || []).some((g) => grupos.includes(g))) : [];
+  const ganadoresTema = agrupar(delTema, "prov")
+    .map(([prov, xs]) => ({ prov, n: xs.length, valor: xs.reduce((s, a) => s + (a.valor || 0), 0) }))
+    .sort((a, b) => b.n - a.n || b.valor - a.valor)
+    .slice(0, 6);
+  let html = "";
+  if (adj.length) {
+    const desc = mediana(adj.filter((a) => (a.ofertas || 0) >= 2).map((a) => a.descuento));
+    html +=
+      `<div class="ia-sec"><h5>Lo que esta entidad adjudicó en TI el último año</h5>` +
+      `<p style="margin:0 0 8px">${adj.length} proceso${adj.length === 1 ? "" : "s"} por ${esc(millones(adj.reduce((s, a) => s + (a.valor || 0), 0)))}; ` +
+      `mediana de ${mediana(adj.map((a) => a.ofertas)) ?? "—"} oferente(s)${desc !== null ? `; descuento mediano ${esc(desc.toLocaleString("es-CO"))}% cuando compiten 2 o más` : ""}.</p>` +
+      `<table class="tabla"><thead><tr><th>Fecha</th><th>Ganó</th><th class="num">Valor</th><th class="num">Oferentes</th><th class="num">Descuento</th></tr></thead><tbody>` +
+      adj
+        .slice(0, 12)
+        .map(
+          (a) =>
+            `<tr><td>${esc(fmtDiaCorto(a.fecha))}</td><td><b>${esc(a.prov)}</b><span class="ia-extra">${esc(a.desc)}</span></td><td class="num">${esc(millones(a.valor))}</td>` +
+            `<td class="num">${a.ofertas ?? "—"}</td><td class="num">${a.descuento !== null && a.descuento !== undefined ? esc(a.descuento.toLocaleString("es-CO")) + "%" : "—"}</td></tr>`,
+        )
+        .join("") +
+      `</tbody></table></div>`;
+  } else {
+    html += `<p class="nota">La entidad no adjudicó procesos de TI de más de ${esc(millones(MERCADO.parametros?.valor_min))} en el último año (o los registró con otro nombre).</p>`;
+  }
+  if (vencen.length) {
+    html +=
+      `<div class="ia-sec"><h5>Contratos de TI de esta entidad que vencen pronto</h5><ul>` +
+      vencen.map((c) => `<li><div><b>${esc(fmtDiaCorto(c.fin))}</b> · ${esc(c.prov)} · ${esc(millones(c.valor))}<span class="ia-extra">${esc(c.objeto)}</span></div></li>`).join("") +
+      `</ul></div>`;
+  }
+  if (paa.length) {
+    html +=
+      `<div class="ia-sec"><h5>Lo que planea contratar (plan anual)</h5><ul>` +
+      paa.map((p) => `<li><div>${esc(p.mes)} ${esc(p.anio)} · ${esc(millones(p.valor))}<span class="ia-extra">${esc(p.desc)}</span></div></li>`).join("") +
+      `</ul></div>`;
+  }
+  if (ganadoresTema.length) {
+    html +=
+      `<div class="ia-sec"><h5>Quién más gana en ${esc(grupos.join(" y "))} (todo el país)</h5><ul>` +
+      ganadoresTema.map((g) => `<li><div><b>${esc(g.prov)}</b> · ${g.n} contrato${g.n === 1 ? "" : "s"} · ${esc(millones(g.valor))}</div></li>`).join("") +
+      `</ul></div>`;
+  }
+  return html + `<p class="nota">Datos públicos de SECOP II, actualizados el ${esc(fmtDate(MERCADO.generado))}.</p>`;
+}
+
+function mercadoClick(e) {
+  const b = e.target.closest("[data-merc-aria]");
+  if (b) {
+    MERC.aria = b.textContent.includes("ARIA");
+    renderMercadoVistas();
+    return true;
+  }
+  const q = e.target.closest("[data-merc-buscar]");
+  if (q) {
+    MERC.buscar = q.dataset.mercBuscar;
+    renderMercadoVistas();
+    window.scrollTo({ top: 0 });
+    return true;
+  }
+  const mas = e.target.closest("[data-merc-mas]");
+  if (mas) {
+    if (mas.dataset.mercMas === "adj") MERC.verAdj += 40;
+    else MERC.verVencen += 30;
+    renderMercadoVistas();
+    return true;
+  }
+  return false;
+}
+
+let mercadoBuscarT = null;
+function mercadoInput(e) {
+  if (!e.target.classList || !e.target.classList.contains("merc-buscar")) return;
+  MERC.buscar = e.target.value;
+  clearTimeout(mercadoBuscarT);
+  mercadoBuscarT = setTimeout(() => {
+    const pos = e.target.selectionStart;
+    renderMercadoVistas();
+    const nuevo = document.querySelector(`#vista-${VISTA} .merc-buscar`);
+    if (nuevo) {
+      nuevo.focus();
+      nuevo.setSelectionRange(pos, pos);
+    }
+  }, 250);
+}
+
 // ---------- vistas ----------
 // El tablero se organiza por lo que hace el equipo: revisar lo del dia (Hoy),
 // explorar todo (Procesos), trabajar lo escogido (Embudo) y configurar (ARIA).
@@ -4019,6 +4332,10 @@ function mostrarVista(v) {
   try {
     localStorage.setItem("radar.vista", v);
   } catch (e) {}
+  if (v === "mercado" || v === "anticipados") {
+    cargarMercado();
+    renderMercadoVistas();
+  }
 }
 
 // Abre Procesos con una situacion ya filtrada (desde los "Ver todos" de Hoy).
@@ -4213,6 +4530,8 @@ function renderPestanas() {
   nHoy.classList.toggle("alerta", urg > 0);
   document.getElementById("n-procesos").textContent = String(itemsVisibles().length);
   document.getElementById("n-embudo").textContent = SEGUIMIENTO.size ? String(SEGUIMIENTO.size) : "";
+  const anticipados = DATA.mercado ? (DATA.mercado.vencen || 0) + (DATA.mercado.paa || 0) : 0;
+  document.getElementById("n-anticipados").textContent = anticipados ? String(anticipados) : "";
 }
 
 // ---------- ficha del proceso ----------
@@ -4224,6 +4543,7 @@ const PESTANAS_DETALLE = [
   ["cambios", "Cambios"],
   ["preguntas", "Preguntas"],
   ["observaciones", "Observaciones"],
+  ["competencia", "Competencia"],
   ["pliego", "Lectura automática"],
 ];
 
@@ -4406,6 +4726,7 @@ function renderDetalle(forzar) {
   else if (DETALLE.pestana === "cambios") cuerpo = iaCambiosHtml(it);
   else if (DETALLE.pestana === "preguntas") cuerpo = iaPreguntasHtml(it);
   else if (DETALLE.pestana === "observaciones") cuerpo = iaObservacionesHtml(it);
+  else if (DETALLE.pestana === "competencia") cuerpo = competenciaHtml(it);
   else cuerpo = detalleResumenHtml(it);
   const scroll = el.querySelector(".detalle-cuerpo")?.scrollTop || 0;
   const mismaPestana = el.dataset.vista === `${id}|${DETALLE.pestana}`;
@@ -4441,6 +4762,7 @@ function renderDetalle(forzar) {
 
 // ---------- eventos ----------
 function alClic(e) {
+  if (mercadoClick(e)) return;
   const pestana = e.target.closest("#tabs [data-vista]");
   if (pestana) {
     mostrarVista(pestana.dataset.vista);
@@ -4514,6 +4836,7 @@ document.getElementById("search").addEventListener("input", (e) => {
 });
 cablearFiltros();
 document.addEventListener("click", alClic);
+document.addEventListener("input", mercadoInput);
 document.addEventListener("keydown", alTeclear);
 document.getElementById("detalle").addEventListener("change", (e) => {
   const ta = e.target.closest("textarea[data-obs]");

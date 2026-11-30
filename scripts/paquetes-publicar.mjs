@@ -49,6 +49,24 @@ for (const [id, m] of Object.entries(nuevo)) {
 }
 for (const id of Object.keys(viejo)) if (!nuevo[id]) files[`paquetes/${id}.json`] = null;
 
+// mercado.json (vistas Mercado y Anticipados): se sube cuando cambia.
+let mercadoViejo = null;
+try {
+  const h = fs.readFileSync(htmlPath, "utf8");
+  const m = h.match(/const DATA = ([\s\S]*?);\n\/\* DATA_BLOCK_END/);
+  mercadoViejo = (m && JSON.parse(m[1]).mercado) || null;
+} catch {}
+const mercadoNuevo = JSON.parse(fs.readFileSync(datosPath, "utf8")).mercado || null;
+if (mercadoNuevo && mercadoNuevo.generado && (!mercadoViejo || mercadoViejo.generado !== mercadoNuevo.generado)) {
+  const salidaM = path.join(destino, "mercado.json");
+  try {
+    execFileSync("curl", ["-fsS", "--retry", "3", "--retry-delay", "5", "-o", salidaM, "https://raw.githubusercontent.com/egrautoff/aria-licitaciones-scanner/main/data/mercado.json"]);
+    JSON.parse(fs.readFileSync(salidaM, "utf8"));
+    files["mercado.json"] = salidaM;
+  } catch {
+    fallidos++;
+  }
+}
 fs.writeFileSync(path.join(destino, "files.json"), JSON.stringify(files, null, 1));
 const subir = Object.values(files).filter(Boolean).length;
 const quitar = Object.values(files).filter((v) => v === null).length;
