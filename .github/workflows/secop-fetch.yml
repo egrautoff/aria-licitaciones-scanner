@@ -76,6 +76,9 @@ jobs:
         if: steps.guardia.outputs.saltar != 'si'
         continue-on-error: true
         timeout-minutes: 45
+        # Margen de memoria para pliegos grandes (el runner tiene 16 GB).
+        env:
+          NODE_OPTIONS: --max-old-space-size=6144
         run: node scripts/paquetes.mjs
 
       # Va DESPUES de los paquetes: si el proceso ya tiene paquete, extrae los

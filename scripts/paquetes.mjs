@@ -22,7 +22,9 @@
 //
 // Depende de pdftotext/pdftoppm (poppler-utils), tesseract-ocr (+spa) y unzip.
 
-import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync, rmSync, statSync } from "node:fs";
+import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync, rmSync, statSync, createWriteStream, renameSync } from "node:fs";
+import { Readable } from "node:stream";
+import { pipeline } from "node:stream/promises";
 import { execFileSync } from "node:child_process";
 import { createHash } from "node:crypto";
 import path from "node:path";
@@ -134,7 +136,8 @@ async function descargar(url, destino) {
     try {
       const r = await fetch(url, { headers: { "User-Agent": AGENTE }, signal: AbortSignal.timeout(300000) });
       if (r.ok) {
-        writeFileSync(destino, Buffer.from(await r.arrayBuffer()));
+        // Directo a disco: un ZIP de cientos de MB no pasa entero por memoria.
+        await pipeline(Readable.fromWeb(r.body), createWriteStream(destino));
         return true;
       }
     } catch {}
@@ -264,11 +267,23 @@ function leerArchivo(archivo, nombre, ext, tmp, profundidad = 0) {
     try {
       sh("unzip", ["-o", "-qq", archivo, "-d", dir], { timeout: 120000 });
     } catch {}
+    // Algunos ZIP traen carpetas de solo lectura: sin esto no se pueden borrar despues.
+    try {
+      sh("chmod", ["-R", "u+rwX", dir]);
+    } catch {}
     const salida = [];
     const recorrer = (d) => {
       for (const f of readdirSync(d)) {
         const full = path.join(d, f);
-        if (statSync(full).isDirectory()) recorrer(full);
+        // Nombres con codificacion rota dentro del ZIP: se salta ese archivo, no el proceso.
+        let esDir;
+        try {
+          esDir = statSync(full).isDirectory();
+        } catch {
+          salida.push({ nombre: `${nombre} > ${path.relative(dir, full)}`, paginas: [], nota: { no_legible: "nombre de archivo ilegible dentro del ZIP" } });
+          continue;
+        }
+        if (esDir) recorrer(full);
         else {
           const e = norm(path.extname(f).slice(1));
           if (EXT_LEGIBLES.has(e)) salida.push(...leerArchivo(full, `${nombre} > ${path.relative(dir, full)}`, e, tmp, profundidad + 1));
@@ -464,6 +479,15 @@ async function main() {
   const excluida = (it) => P.excluir_modalidades.some((m) => (it.modalidad || "").trim() === m);
   const soloUnspsc = (it) => (it.matched_groups || []).every((g) => g === "Codigo UNSPSC");
   const abierto = (e) => /public|present|abiert|convocad|borrador|evaluaci/i.test(e || "");
+  // Solo se arman paquetes NUEVOS de procesos que todavia reciben ofertas: en
+  // un proceso cerrado ya no se prepara nada, y es justo ahi donde la entidad
+  // sube las ofertas de todos los proponentes (ZIPs enormes que agotaban la
+  // memoria el 28-30/11/2026). Si ya tenia paquete, lo conserva.
+  const recibeOfertas = (it) => {
+    if (!/public|present|abiert|convocad|borrador/i.test(it.estado || "")) return false;
+    const cierre = (it.fecha_cierre || "").slice(0, 10);
+    return !cierre || cierre >= hoy;
+  };
 
   // Prioridad: abiertos primero, palabra clave antes que reserva UNSPSC, mayor valor primero.
   // PAQUETES_SOLO=id1,id2 limita la corrida (para pruebas locales).
@@ -478,7 +502,7 @@ async function main() {
     );
 
   const manifiesto = {};
-  let armados = 0, sinCambios = 0, pendientes = 0, sinDocs = 0;
+  let armados = 0, sinCambios = 0, pendientes = 0, sinDocs = 0, cerrados = 0;
 
   const resumen = (paq) => ({
     hash: sha(paq.partes.join("\u0000")).slice(0, 12),
@@ -491,6 +515,28 @@ async function main() {
     // observaciones, pliego definitivo...). El tablero lo marca en la tarjeta.
     docs_nuevos: paq.docs_nuevos || undefined,
   });
+
+  // El indice arranca con lo que ya hay en disco y se guarda a medida que
+  // avanza: si la corrida se cae a mitad (memoria, tiempo), el tablero no se
+  // queda sin paquetes, como paso del 28 al 30/11/2026.
+  for (const id of porId.keys()) {
+    const archivo = path.join(dirPaq, `${id}.json`);
+    if (!existsSync(archivo)) continue;
+    try {
+      const p = JSON.parse(readFileSync(archivo, "utf8"));
+      if (p.partes?.length) manifiesto[id] = resumen(p);
+    } catch {}
+  }
+  let ultimoGuardado = 0;
+  const guardarManifiesto = (forzar = false) => {
+    if (!forzar && Date.now() - ultimoGuardado < 15000) return;
+    ultimoGuardado = Date.now();
+    datos.paquetes = manifiesto;
+    const tmp = datosPath + ".tmp";
+    writeFileSync(tmp, JSON.stringify(datos, null, 2));
+    renameSync(tmp, datosPath);
+  };
+  guardarManifiesto(true);
 
   let i = 0;
   const trabajador = async () => {
@@ -513,7 +559,11 @@ async function main() {
         continue;
       }
       const firma = sha(docs.map((d) => `${d.nombre}|${d.bytes}|${d.fecha}`).sort().join("\n"));
-      if (previo && previo.firma === firma) {
+      if (!recibeOfertas(it) && !previo) {
+        cerrados++;
+        continue;
+      }
+      if (previo && (previo.firma === firma || !recibeOfertas(it))) {
         previo.ultima_vez_en_radar = hoy;
         if (!previo.todos) previo.todos = [...new Set(docs.map((d) => d.nombre))];
         writeFileSync(archivo, JSON.stringify(previo));
@@ -542,6 +592,7 @@ async function main() {
         writeFileSync(archivo, JSON.stringify(paq));
         if (paq.partes.length) manifiesto[it.id_proceso] = resumen(paq);
         armados++;
+        guardarManifiesto();
         console.log(
           `  ${it.id_proceso}: ${paq.documentos.length} documentos, ${paq.partes.length} parte(s), ` +
             `${manifiesto[it.id_proceso]?.kb ?? 0} KB` +
@@ -570,10 +621,10 @@ async function main() {
     } catch {}
   }
 
-  datos.paquetes = manifiesto;
-  writeFileSync(datosPath, JSON.stringify(datos, null, 2));
+  guardarManifiesto(true);
   console.log(
     `Paquetes: ${Object.keys(manifiesto).length} listos · ${armados} armados hoy · ${sinCambios} sin cambios · ` +
+      `${cerrados} cerrados sin paquete · ` +
       `${sinDocs} sin documentos · ${pendientes} pendientes para la proxima corrida · ${podados} podados · ` +
       `${paginasOcr} paginas por OCR · ${Math.round((Date.now() - INICIO) / 1000)} s`,
   );
