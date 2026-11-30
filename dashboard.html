@@ -1146,6 +1146,74 @@
   }
   .chip .chip-n { font-family: 'IBM Plex Mono', monospace; font-size: 11px; opacity: .7; margin-left: 2px; }
   .resumen .stat.cero { border-color: var(--line); }
+
+  /* ---------- indicadores, cronograma, cambios, preguntas, observaciones ---------- */
+  .indicadores {
+    border: 2px solid var(--accent);
+    border-radius: 10px;
+    background: var(--surface);
+    padding: 12px 14px;
+    margin: 12px 0;
+  }
+  .indicadores.vacios { border-style: dashed; border-width: 1px; }
+  .indicadores h5 { margin: 0 0 8px; font-size: 13.5px; }
+  .indicadores p { margin: 0; font-size: 13px; }
+  .indicadores table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  .indicadores th { text-align: left; font-size: 11.5px; color: var(--ink-muted); font-weight: 600; padding: 4px 6px; border-bottom: 1px solid var(--line); }
+  .indicadores td { padding: 6px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  .indicadores td .ia-extra { display: block; }
+  .indicadores tr.cita-fila td { padding-top: 0; }
+  .indicadores tr.cita-fila blockquote { margin: 0; }
+  .por-verificar {
+    display: inline-block;
+    background: var(--warn-bg);
+    color: var(--warn);
+    border-radius: 999px;
+    padding: 1px 8px;
+    font-size: 11.5px;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+  .crono li.pasado { opacity: .55; }
+  .crono li.pasado b { text-decoration: line-through; }
+  .crono li.proximo b { color: var(--accent); }
+  .detalle-tabs .marca.alerta { color: var(--warn); }
+  .antes-despues { display: flex; flex-wrap: wrap; gap: 6px; align-items: baseline; margin: 4px 0; font-size: 13px; }
+  .antes-despues .antes { color: var(--ink-muted); text-decoration: line-through; }
+  .antes-despues .despues { font-weight: 600; }
+  .antes-despues .flecha { color: var(--accent); }
+  .cambios-lista { padding-left: 16px; }
+  .qa {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 12px 14px;
+    margin-top: 12px;
+  }
+  .qa-p { margin: 0 0 6px; font-weight: 600; }
+  .qa-r { white-space: pre-wrap; font-size: 13.5px; }
+  .qa-r.sin { color: var(--ink-muted); }
+  .obs {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 12px 14px;
+    margin-top: 12px;
+  }
+  .obs-cab { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+  .obs-texto {
+    width: 100%;
+    margin-top: 4px;
+    background: var(--surface-2);
+    border: 1px solid var(--line);
+    border-radius: 7px;
+    padding: 8px 10px;
+    color: var(--ink);
+    font: inherit;
+    font-size: 13px;
+    line-height: 1.5;
+    resize: vertical;
+  }
 </style>
 
 <div class="wrap">
@@ -2472,7 +2540,7 @@ async function iniciarSeguimiento() {
 //
 // Costo: cada consulta usa la cuenta de Claude de quien hace clic.
 
-const IA_PROMPT_PARTE = "Eres analista de licitaciones de ARIA PSW, empresa colombiana de software (TIBCO, Teradata, Liferay, BI y analítica, IA, fábrica de software, integración y bus de servicios, portales).\n\nVas a leer la PARTE {{PARTE}} de {{TOTAL}} de los documentos del proceso SECOP {{ID}} ({{ENTIDAD}}; modalidad: {{MODALIDAD}}; valor: {{VALOR}}). Las otras partes las lee otra consulta; después se consolidan. Extrae TODO lo que esta parte diga sobre lo que un oferente necesita para decidir y preparar la oferta. Si esta parte no trae algo, deja la lista vacía: no lo inventes ni lo completes con \"lo usual\".\n\nDocumentos del proceso (en orden de autoridad; los de arriba mandan sobre los de abajo):\n{{INDICE}}\n\nReglas:\n1. Cada dato lleva `fuente` (nombre exacto del documento, como aparece tras \"##### DOCUMENTO:\"), `pagina` (el número de la marca \"[pág. N]\" anterior más cercana; null si no hay) y `cita`: fragmento COPIADO TEXTUAL del documento, de 20 a 300 caracteres, sin parafrasear ni corregir. Si no puedes copiar una cita textual, no incluyas el dato.\n2. Habilitante (cumple / no cumple) es distinto de factor de puntaje (da puntos).\n3. Conserva unidades originales (SMMLV, pesos, %). Indicadores con umbral y sentido (≥, ≤).\n4. Experiencia: número máximo de contratos, valor mínimo, códigos UNSPSC, cuántos códigos se exigen, antigüedad, reglas para consorcios y % de participación.\n5. Señala en `riesgos_y_alertas` contradicciones internas, plazos imposibles, requisitos que restringen la competencia (marca, canal autorizado, ubicación) o textos heredados de otra plantilla.\n6. `puede_ofertar_tercero`: \"no\" si es contratación directa con un contratista ya escogido, proveedor exclusivo, o si se exige una condición que solo un tipo de proveedor tiene; \"si\" si es convocatoria abierta; \"dudoso\" si esta parte no alcanza para saberlo.\n\nResponde SOLO con un objeto JSON con esta forma (listas vacías si no aplica):\n{\"cronograma\":[{\"hito\":\"\",\"fecha\":\"\",\"fuente\":\"\",\"pagina\":null,\"cita\":\"\"}],\n\"habilitantes\":{\"juridicos\":[{\"requisito\":\"\",\"fuente\":\"\",\"pagina\":null,\"cita\":\"\"}],\n\"experiencia\":[{\"requisito\":\"\",\"max_contratos\":null,\"valor_minimo\":\"\",\"unspsc\":[],\"minimo_codigos\":null,\"fuente\":\"\",\"pagina\":null,\"cita\":\"\"}],\n\"financieros\":[{\"indicador\":\"\",\"umbral\":\"\",\"fuente\":\"\",\"pagina\":null,\"cita\":\"\"}],\n\"organizacionales\":[{\"indicador\":\"\",\"umbral\":\"\",\"fuente\":\"\",\"pagina\":null,\"cita\":\"\"}],\n\"tecnicos\":[{\"requisito\":\"\",\"fuente\":\"\",\"pagina\":null,\"cita\":\"\"}]},\n\"equipo_minimo\":[{\"rol\":\"\",\"perfil\":\"\",\"experiencia\":\"\",\"dedicacion\":\"\",\"fuente\":\"\",\"pagina\":null,\"cita\":\"\"}],\n\"factores_puntaje\":[{\"factor\":\"\",\"puntos\":\"\",\"como_se_obtiene\":\"\",\"fuente\":\"\",\"pagina\":null,\"cita\":\"\"}],\n\"garantias\":[{\"tipo\":\"\",\"valor\":\"\",\"vigencia\":\"\",\"fuente\":\"\",\"pagina\":null,\"cita\":\"\"}],\n\"formatos_a_diligenciar\":[{\"formato\":\"\",\"archivo\":\"\"}],\n\"riesgos_y_alertas\":[{\"alerta\":\"\",\"por_que_importa\":\"\",\"fuente\":\"\",\"pagina\":null,\"cita\":\"\"}],\n\"cambios_detectados\":[{\"que_cambio\":\"\",\"fuente\":\"\"}],\n\"puede_ofertar_tercero\":{\"respuesta\":\"si|no|dudoso\",\"razon\":\"\",\"fuente\":\"\",\"pagina\":null,\"cita\":\"\"},\n\"resumen\":{\"objeto\":\"\",\"presupuesto\":\"\",\"plazo_ejecucion\":\"\",\"lugar\":\"\"},\n\"encaje_aria\":{\"veredicto\":\"encaja|parcial|no encaja\",\"razon\":\"\",\"productos_o_capacidades\":[]},\n\"no_encontrado\":[]}\n\n===== DOCUMENTOS (PARTE {{PARTE}} DE {{TOTAL}}) =====\n{{TEXTO}}\n";
+const IA_PROMPT_PARTE = "Eres analista de licitaciones de ARIA PSW, empresa colombiana de software (TIBCO, Teradata, Liferay, BI y analítica, IA, fábrica de software, integración y bus de servicios, portales).\n\nVas a leer la PARTE {{PARTE}} de {{TOTAL}} de los documentos del proceso SECOP {{ID}} ({{ENTIDAD}}; modalidad: {{MODALIDAD}}; valor: {{VALOR}}). Las otras partes las lee otra consulta; después se consolidan. Extrae TODO lo que esta parte diga sobre lo que un oferente necesita para decidir y preparar la oferta. Si esta parte no trae algo, deja la lista vacía: no lo inventes ni lo completes con \"lo usual\".\n\nDocumentos del proceso (en orden de autoridad; los de arriba mandan sobre los de abajo):\n{{INDICE}}\n\nReglas:\n1. Cada dato lleva `fuente` (nombre exacto del documento, como aparece tras \"##### DOCUMENTO:\"), `pagina` (el número de la marca \"[pág. N]\" anterior más cercana; null si no hay) y `cita`: fragmento COPIADO TEXTUAL del documento, de 20 a 300 caracteres, sin parafrasear ni corregir. Si no puedes copiar una cita textual, no incluyas el dato.\n2. Habilitante (cumple / no cumple) es distinto de factor de puntaje (da puntos).\n3. Conserva unidades originales (SMMLV, pesos, %). Indicadores con umbral y sentido (≥, ≤); además, en `operador` el signo (≥, ≤, >, <) y en `valor` el número del umbral (por ejemplo 1.2 o 0.7). Si el umbral depende del presupuesto (capital de trabajo, patrimonio), deja la fórmula en `umbral` y `valor` en null. En el cronograma, `fecha_iso` en formato AAAA-MM-DD cuando la fecha sea exacta; vacío si no.\n4. Experiencia: número máximo de contratos, valor mínimo, códigos UNSPSC, cuántos códigos se exigen, antigüedad, reglas para consorcios y % de participación.\n5. Señala en `riesgos_y_alertas` contradicciones internas, plazos imposibles, requisitos que restringen la competencia (marca, canal autorizado, ubicación) o textos heredados de otra plantilla.\n6. `puede_ofertar_tercero`: \"no\" si es contratación directa con un contratista ya escogido, proveedor exclusivo, o si se exige una condición que solo un tipo de proveedor tiene; \"si\" si es convocatoria abierta; \"dudoso\" si esta parte no alcanza para saberlo.\n\nResponde SOLO con un objeto JSON con esta forma (listas vacías si no aplica):\n{\"cronograma\":[{\"hito\":\"\",\"fecha\":\"\",\"fecha_iso\":\"\",\"fuente\":\"\",\"pagina\":null,\"cita\":\"\"}],\n\"habilitantes\":{\"juridicos\":[{\"requisito\":\"\",\"fuente\":\"\",\"pagina\":null,\"cita\":\"\"}],\n\"experiencia\":[{\"requisito\":\"\",\"max_contratos\":null,\"valor_minimo\":\"\",\"unspsc\":[],\"minimo_codigos\":null,\"fuente\":\"\",\"pagina\":null,\"cita\":\"\"}],\n\"financieros\":[{\"indicador\":\"\",\"umbral\":\"\",\"operador\":\"\",\"valor\":null,\"fuente\":\"\",\"pagina\":null,\"cita\":\"\"}],\n\"organizacionales\":[{\"indicador\":\"\",\"umbral\":\"\",\"operador\":\"\",\"valor\":null,\"fuente\":\"\",\"pagina\":null,\"cita\":\"\"}],\n\"tecnicos\":[{\"requisito\":\"\",\"fuente\":\"\",\"pagina\":null,\"cita\":\"\"}]},\n\"equipo_minimo\":[{\"rol\":\"\",\"perfil\":\"\",\"experiencia\":\"\",\"dedicacion\":\"\",\"fuente\":\"\",\"pagina\":null,\"cita\":\"\"}],\n\"factores_puntaje\":[{\"factor\":\"\",\"puntos\":\"\",\"como_se_obtiene\":\"\",\"fuente\":\"\",\"pagina\":null,\"cita\":\"\"}],\n\"garantias\":[{\"tipo\":\"\",\"valor\":\"\",\"vigencia\":\"\",\"fuente\":\"\",\"pagina\":null,\"cita\":\"\"}],\n\"formatos_a_diligenciar\":[{\"formato\":\"\",\"archivo\":\"\"}],\n\"riesgos_y_alertas\":[{\"alerta\":\"\",\"por_que_importa\":\"\",\"fuente\":\"\",\"pagina\":null,\"cita\":\"\"}],\n\"cambios_detectados\":[{\"que_cambio\":\"\",\"fuente\":\"\"}],\n\"puede_ofertar_tercero\":{\"respuesta\":\"si|no|dudoso\",\"razon\":\"\",\"fuente\":\"\",\"pagina\":null,\"cita\":\"\"},\n\"resumen\":{\"objeto\":\"\",\"presupuesto\":\"\",\"plazo_ejecucion\":\"\",\"lugar\":\"\"},\n\"encaje_aria\":{\"veredicto\":\"encaja|parcial|no encaja\",\"razon\":\"\",\"productos_o_capacidades\":[]},\n\"no_encontrado\":[]}\n\n===== DOCUMENTOS (PARTE {{PARTE}} DE {{TOTAL}}) =====\n{{TEXTO}}\n";
 const IA_PROMPT_CONSOLIDAR = "Eres analista de licitaciones de ARIA PSW, empresa colombiana de software (TIBCO, Teradata, Liferay, BI y analítica, IA, fábrica de software, integración y bus de servicios, portales).\n\nOtras consultas leyeron completos los documentos del proceso SECOP {{ID}} ({{ENTIDAD}}; modalidad: {{MODALIDAD}}; valor: {{VALOR}}), repartidos en {{TOTAL}} partes, y extrajeron lo de cada parte. Tu trabajo es consolidar en UNA ficha.\n\nDocumentos (en orden de autoridad; los de arriba mandan sobre los de abajo):\n{{INDICE}}\n\nReglas:\n1. No agregues datos nuevos: solo puedes usar los de las extracciones, con sus citas tal cual (fuente, pagina y cita sin tocar).\n2. Si dos partes dicen lo mismo, deja uno (el del documento de mayor autoridad).\n3. Si se contradicen, deja el del documento de mayor autoridad (adenda > respuesta a observaciones > pliego definitivo > invitación > estudios previos > anexos > proyecto de pliego) y registra la diferencia en `cambios_detectados`, o en `riesgos_y_alertas` si es una contradicción no resuelta por el propio proceso.\n4. `puede_ofertar_tercero`: el veredicto mejor sustentado entre las partes.\n5. Agrega `encaje_aria`: {\"veredicto\":\"encaja|parcial|no encaja\",\"razon\":\"\",\"productos_o_capacidades\":[]} según el objeto y los requisitos frente al portafolio de ARIA.\n6. Agrega `no_encontrado`: lista de lo que un oferente necesitaría y ninguna parte trajo (cronograma, indicadores, experiencia, puntaje, garantías...).\n\nResponde SOLO con el JSON consolidado, con las mismas llaves de las extracciones más `encaje_aria` y `no_encontrado`.\n\n===== EXTRACCIONES =====\n{{EXTRACCIONES}}\n";
 const IA_ANALISIS = new Map(); // id_proceso -> documento del db
 const IA_CORRIENDO = new Map(); // id_proceso -> {fase, ctl}
@@ -2591,6 +2659,7 @@ async function iaIniciar() {
       },
       () => {},
     );
+    iaMasSuscribir();
     // Quien esta analizando que, para que dos personas no paguen el mismo proceso.
     db.collection("analisis_en_curso").onSnapshot(
       (snap) => {
@@ -2703,6 +2772,7 @@ async function iaAnalizar(id) {
       problemas: paq.problemas || [],
       citas: conteo,
       ficha,
+      historial: (IA_ANALISIS.get(id) || {}).historial || [],
     };
     IA_ANALISIS.set(id, doc);
     // Quien solo puede ver el tablero no puede escribir en el db: el analisis
@@ -2874,6 +2944,7 @@ function iaFichaHtml(a) {
     (r.objeto || r.presupuesto || r.plazo_ejecucion
       ? `<p class="ia-resumen">${esc(unir(r.presupuesto && "Presupuesto: " + r.presupuesto, r.plazo_ejecucion && "Plazo: " + r.plazo_ejecucion, r.lugar))}</p>`
       : "") +
+    iaIndicadoresHtml(a) +
     iaLista("Alertas", f.riesgos_y_alertas, (o) => o.alerta, (o) => o.por_que_importa) +
     iaLista("Experiencia exigida", h.experiencia, (o) => o.requisito, (o) =>
       unir(
@@ -2883,14 +2954,12 @@ function iaFichaHtml(a) {
         o.minimo_codigos && "Mínimo " + o.minimo_codigos + " códigos",
       ),
     ) +
-    iaLista("Capacidad financiera", h.financieros, (o) => `${o.indicador}: ${o.umbral}`) +
-    iaLista("Capacidad organizacional", h.organizacionales, (o) => `${o.indicador}: ${o.umbral}`) +
     iaLista("Requisitos técnicos", h.tecnicos, (o) => o.requisito) +
     iaLista("Requisitos jurídicos", h.juridicos, (o) => o.requisito) +
     iaLista("Equipo mínimo", f.equipo_minimo, (o) => o.rol, (o) => unir(o.perfil, o.experiencia, o.dedicacion)) +
     iaLista("Factores de puntaje", f.factores_puntaje, (o) => `${o.factor}${o.puntos ? ` (${o.puntos})` : ""}`, (o) => o.como_se_obtiene) +
     iaLista("Garantías", f.garantias, (o) => o.tipo, (o) => unir(o.valor, o.vigencia)) +
-    iaLista("Cronograma", f.cronograma, (o) => `${o.hito}: ${o.fecha}`) +
+    iaCronogramaHtml(f.cronograma) +
     (Array.isArray(f.formatos_a_diligenciar) && f.formatos_a_diligenciar.length
       ? `<div class="ia-sec"><h5>Formatos a diligenciar</h5><ul>${f.formatos_a_diligenciar
           .map((o) => `<li><div>${esc(o.formato)}${o.archivo ? `<span class="ia-extra">${esc(o.archivo)}</span>` : ""}</div></li>`)
@@ -2945,9 +3014,10 @@ function iaContenido(it) {
       `<span class="sello duda">?</span> ${esc(c.sin_confirmar || 0)}</div>` +
       (viejo
         ? `<div class="conclusion duda"><span class="titulo">El proceso tiene documentos nuevos desde este análisis.</span>` +
-          `Puede haber adendas o respuestas a observaciones que cambien lo de abajo.` +
-          (docsNuevos(it) ? ` Llegaron: ${esc(docsNuevos(it).nombres.join(" · "))}.` : "") +
-          ` ${boton("Volver a analizar")}</div>`
+          `Puede haber adendas o respuestas a observaciones que cambien lo de abajo. ` +
+          (iaTareaEstadoHtml(id, "delta") ||
+            `<button type="button" class="ia-btn" data-dpestana="cambios">Ver qué llegó y actualizar la ficha</button>`) +
+          `</div>`
         : "") +
       (error ? `<p class="ia-error">${esc(error)}</p>` : "") +
       iaCumplimientoHtml(a, it) +
@@ -3001,6 +3071,7 @@ function iaPanelHtml(it) {
 }
 
 function iaClick(e) {
+  if (iaMasClick(e)) return;
   if (prepClick(e)) return;
   const tog = e.target.closest("[data-ia]");
   if (tog) {
@@ -3022,6 +3093,675 @@ function iaClick(e) {
   }
   const det = e.target.closest("[data-ia-detener]");
   if (det) IA_CORRIENDO.get(det.dataset.iaDetener)?.ctl.abort();
+}
+
+// ---------- mas funciones de IA sobre el pliego ----------
+// Todo bajo demanda y con la cuenta de quien hace clic. Lo que se guarda en el
+// db (preguntas, observaciones, historial de cambios) lo ve todo el equipo.
+
+const IA_PROMPT_DELTA = "Eres analista de licitaciones de ARIA PSW, empresa colombiana de software (TIBCO, Teradata, Liferay, BI y analítica, IA, fábrica de software, integración y bus de servicios, portales).\n\nEl proceso SECOP {{ID}} ({{ENTIDAD}}) ya tiene una FICHA extraída de sus documentos. Después llegaron DOCUMENTOS NUEVOS (adendas, respuestas a observaciones, pliego definitivo, anexos). Tu trabajo: actualizar la ficha con lo que dicen los documentos nuevos y decir qué cambió.\n\nDocumentos del proceso, en orden de autoridad (los de arriba mandan sobre los de abajo):\n{{INDICE}}\n\nReglas:\n1. Lo que un documento nuevo modifica, aclara o agrega reemplaza lo de la ficha. Lo que no toca queda IGUAL, con sus campos tal cual (fuente, pagina, cita y verificacion sin tocar).\n2. Cada dato nuevo o modificado lleva `fuente` (nombre exacto del documento nuevo, como aparece tras \"##### DOCUMENTO:\"), `pagina` (la marca \"[pág. N]\" anterior más cercana, o null) y `cita` COPIADA TEXTUAL de 20 a 300 caracteres. Si no puedes copiar una cita textual, no cambies el dato.\n3. En `cambios`, un elemento por cada cambio que le importe a un oferente: fechas del cronograma, requisitos habilitantes (experiencia, indicadores, jurídicos, técnicos), equipo mínimo, factores de puntaje, garantías, presupuesto, plazo, forma de pago. `antes` es lo que decía la ficha (\"no estaba\" si es nuevo); `despues`, lo que dice ahora; `impacto`, en una frase, por qué le importa a ARIA. Si los documentos nuevos no cambian nada de eso, `cambios` es [].\n4. Indicadores financieros y organizacionales: conserva `operador` (≥, ≤, >, <) y `valor` numérico. Cronograma: `fecha_iso` en formato AAAA-MM-DD cuando la fecha sea exacta.\n5. Responde SOLO con JSON: {\"ficha\": {la ficha completa actualizada, con las mismas llaves}, \"cambios\": [{\"tema\":\"\",\"antes\":\"\",\"despues\":\"\",\"impacto\":\"\",\"fuente\":\"\",\"pagina\":null,\"cita\":\"\"}]}\n\n===== FICHA ACTUAL =====\n{{FICHA}}\n\n===== DOCUMENTOS NUEVOS =====\n{{TEXTO}}\n";
+const IA_PROMPT_PREGUNTA = "Eres analista de licitaciones de ARIA PSW, empresa colombiana de software. Responde una pregunta sobre el proceso SECOP {{ID}} ({{ENTIDAD}}) usando SOLO el texto de abajo, que corresponde a {{ALCANCE}}.\n\nDocumentos del proceso, en orden de autoridad (si dos se contradicen, manda el de arriba; una adenda manda sobre el pliego):\n{{INDICE}}\n\nPregunta: {{PREGUNTA}}\n\nReglas:\n1. Responde en español claro, directo y breve (máximo 8 líneas). Si la respuesta tiene condiciones o excepciones, dilas.\n2. Respalda la respuesta con 1 a 4 citas COPIADAS TEXTUALES del texto (de 20 a 300 caracteres, sin parafrasear), cada una con `fuente` (solo el nombre exacto del documento, como aparece tras \"##### DOCUMENTO:\", sin la página) y `pagina` (el número de la marca \"[pág. N]\" más cercana anterior, o null).\n3. Si el texto no trae la respuesta, `encontrado` es false y en `respuesta` di en una frase qué encontraste relacionado, si algo. No inventes ni completes con \"lo usual\".\n4. Responde SOLO con JSON: {\"respuesta\":\"\",\"encontrado\":true,\"citas\":[{\"fuente\":\"\",\"pagina\":null,\"cita\":\"\"}]}\n\n===== TEXTO =====\n{{TEXTO}}\n";
+const IA_PROMPT_OBSERVACIONES = "Eres abogado y analista de licitaciones de ARIA PSW, empresa colombiana de software (TIBCO, Teradata, Liferay, BI y analítica, IA, fábrica de software, integración y bus de servicios, portales). Vas a proponer OBSERVACIONES al pliego del proceso SECOP {{ID}} ({{ENTIDAD}}; modalidad: {{MODALIDAD}}; valor: {{VALOR}}) para que ARIA las radique en SECOP II.\n\nDatos de ARIA: {{RUP}}\n\nBusca en la ficha requisitos que:\na) dejen por fuera a ARIA, o a empresas como ARIA, sin justificación: experiencia desproporcionada frente al objeto o el valor, códigos UNSPSC que no corresponden al objeto, número de contratos o años excesivos;\nb) restrinjan la competencia: marca o fabricante único sin justificación técnica, canal o partner exclusivo, ubicación geográfica, certificaciones que solo tiene un proveedor;\nc) sean ambiguos o contradictorios, o pongan plazos o condiciones imposibles de cumplir;\nd) fijen indicadores financieros u organizacionales desproporcionados para el tamaño del contrato.\n\nNo propongas observaciones de forma ni de redacción menor. Máximo 6, las más útiles primero. Si nada lo amerita, deja la lista vacía y explica por qué en `sin_observaciones`.\n\nPara cada una:\n- `tema`: título corto.\n- `problema`: qué pasa y por qué afecta a ARIA o a la pluralidad de oferentes, en 2 o 3 frases.\n- `cita`, `fuente`, `pagina`: copia EXACTA de la cita de la ficha que contiene el requisito (no la reescribas).\n- `prioridad`: \"alta\" si sin el cambio ARIA no puede presentarse, \"media\" si la pone en desventaja, \"baja\" si es una aclaración.\n- `texto_para_secop`: la observación lista para pegar, formal y respetuosa, en primera persona plural (\"De manera respetuosa solicitamos a la entidad…\"). Identifica el numeral o el documento, explica el problema, propone una redacción alternativa concreta y cierra con la solicitud. Solo puedes fundamentar en estas normas, sin citar otros artículos y sin inventar jurisprudencia ni conceptos: el deber de selección objetiva (artículo 5 de la Ley 1150 de 2007); los principios de transparencia y economía (artículos 24 y 25 de la Ley 80 de 1993); que los requisitos habilitantes sean adecuados y proporcionales a la naturaleza y el valor del contrato (artículo 2.2.1.1.1.6.2 del Decreto 1082 de 2015); el Manual para determinar y verificar los requisitos habilitantes de Colombia Compra Eficiente. Si no estás seguro, apela al principio sin citar el artículo. No pongas nombres ni firmas.\n\nResponde SOLO con JSON: {\"observaciones\":[{\"tema\":\"\",\"problema\":\"\",\"prioridad\":\"alta|media|baja\",\"fuente\":\"\",\"pagina\":null,\"cita\":\"\",\"texto_para_secop\":\"\"}],\"sin_observaciones\":\"\"}\n\n===== FICHA DEL PROCESO =====\n{{FICHA}}\n";
+
+const IA_TAREAS = new Map(); // "id|tipo" -> {fase, ctl}
+const IA_TAREA_ERROR = new Map(); // "id|tipo" -> mensaje
+const PREGUNTAS = new Map(); // docId -> {id_proceso, pregunta, respuesta...}
+const OBSERVACIONES = new Map(); // id_proceso -> doc
+const IA_PAQUETES = new Map(); // "id|hash" -> paquete
+
+async function iaCargarPaquete(id) {
+  const man = IA_MANIFIESTO()[id];
+  if (!man) throw { code: "sin_paquete" };
+  const clave = `${id}|${man.hash}`;
+  if (IA_PAQUETES.has(clave)) return IA_PAQUETES.get(clave);
+  const r = await fetch(`paquetes/${encodeURIComponent(id)}.json?v=${man.hash}`);
+  if (!r.ok) throw { code: "sin_paquete" };
+  const paq = await r.json();
+  IA_PAQUETES.set(clave, paq);
+  return paq;
+}
+
+function iaMensajeError(e) {
+  const code = e && e.code;
+  if (code === "sin_paquete")
+    return "Los documentos de este proceso todavía no están publicados junto al tablero. Deberían quedar en la próxima actualización.";
+  if (code === "sin_analisis") return "Primero hay que analizar el proceso con IA.";
+  if (code === "delta_completo") return "Hay que releer el pliego completo.";
+  return IA_ERRORES[code] || "Falló la consulta por un error de conexión. Puede volver a intentarlo.";
+}
+
+// Ejecuta una tarea de IA con su estado visible y su error.
+async function iaTarea(id, tipo, fn) {
+  const k = `${id}|${tipo}`;
+  if (IA_TAREAS.has(k) || !iaSample) return;
+  const ctl = new AbortController();
+  const fase = (texto) => {
+    IA_TAREAS.set(k, { fase: texto, ctl });
+    iaRepintar(id);
+  };
+  IA_TAREA_ERROR.delete(k);
+  try {
+    await fn(fase, ctl.signal);
+  } catch (e) {
+    IA_TAREA_ERROR.set(k, iaMensajeError(e));
+  } finally {
+    IA_TAREAS.delete(k);
+    iaRepintar(id);
+  }
+}
+
+function iaTareaEstadoHtml(id, tipo) {
+  const k = `${id}|${tipo}`;
+  const t = IA_TAREAS.get(k);
+  if (t)
+    return (
+      `<div class="ia-progreso"><span class="ia-giro" aria-hidden="true"></span><span>${esc(t.fase)}</span>` +
+      `<button type="button" class="ia-btn sec" data-tarea-detener="${esc(k)}">Detener</button></div>`
+    );
+  const e = IA_TAREA_ERROR.get(k);
+  return e ? `<p class="ia-error">${esc(e)}</p>` : "";
+}
+
+const iaSinIa = () =>
+  iaDisponible === false ? `<p class="aviso" style="margin:0">Esto solo funciona abriendo el tablero dentro de Claude.</p>` : "";
+
+// ---------- fechas del cronograma ----------
+const MESES = { enero: 1, febrero: 2, marzo: 3, abril: 4, mayo: 5, junio: 6, julio: 7, agosto: 8, septiembre: 9, setiembre: 9, octubre: 10, noviembre: 11, diciembre: 12 };
+function iaFechaHito(o) {
+  const iso = String(o.fecha_iso || "").match(/^(\d{4})-(\d{2})-(\d{2})/);
+  if (iso) return `${iso[1]}-${iso[2]}-${iso[3]}`;
+  const f = iaNorm(o.fecha || "");
+  let m = f.match(/\b(\d{1,2}) (\d{1,2}) (\d{4})\b/);
+  if (m) return `${m[3]}-${m[2].padStart(2, "0")}-${m[1].padStart(2, "0")}`;
+  m = f.match(/\b(\d{1,2}) (?:de )?([a-z]+) (?:de |del )?(\d{4})\b/);
+  if (m && MESES[m[2]]) return `${m[3]}-${String(MESES[m[2]]).padStart(2, "0")}-${m[1].padStart(2, "0")}`;
+  // "Noviembre 13 de 2026"
+  m = f.match(/\b([a-z]+) (\d{1,2}) (?:de |del )?(\d{4})\b/);
+  if (m && MESES[m[1]]) return `${m[3]}-${String(MESES[m[1]]).padStart(2, "0")}-${m[2].padStart(2, "0")}`;
+  m = f.match(/\b(\d{4}) (\d{1,2}) (\d{1,2})\b/);
+  if (m) return `${m[1]}-${m[2].padStart(2, "0")}-${m[3].padStart(2, "0")}`;
+  return null;
+}
+
+function iaCronogramaHtml(lista, compacto) {
+  if (!Array.isArray(lista) || !lista.length) return "";
+  const hoy = diaBogota(new Date());
+  const filas = lista.map((o) => ({ o, dia: iaFechaHito(o) }));
+  const proximo = filas.filter((x) => x.dia && x.dia >= hoy).sort((a, b) => a.dia.localeCompare(b.dia))[0];
+  const mostrar = compacto ? filas.filter((x) => !x.dia || x.dia >= hoy).slice(0, 5) : filas;
+  if (!mostrar.length) return "";
+  return (
+    `<div class="ia-sec"><h5>Cronograma</h5><ul class="crono">` +
+    mostrar
+      .map(({ o, dia }) => {
+        const cls = !dia ? "" : dia < hoy ? "pasado" : proximo && dia === proximo.dia ? "proximo" : "";
+        const falta = dia && dia >= hoy ? diasEntre(hoy, dia) : null;
+        return (
+          `<li class="${cls}"><div><b>${esc(o.hito)}</b>: ${esc(o.fecha)}` +
+          (falta !== null ? `<span class="ia-extra">${falta === 0 ? "hoy" : falta === 1 ? "mañana" : `en ${falta} días`}</span>` : "") +
+          `</div>${compacto ? "" : iaCitaHtml(o)}</li>`
+        );
+      })
+      .join("") +
+    `</ul></div>`
+  );
+}
+
+// ---------- indicadores financieros y organizacionales ----------
+// ARIA todavia no cargo sus indicadores: aqui se muestra con claridad que pide
+// el pliego, y cada uno queda "por verificar" hasta que esten.
+function iaIndicadoresHtml(a, compacto) {
+  const h = a.ficha?.habilitantes || {};
+  const filas = [
+    ...(h.financieros || []).map((o) => ({ ...o, grupo: "Financiero" })),
+    ...(h.organizacionales || []).map((o) => ({ ...o, grupo: "Organizacional" })),
+  ].filter((o) => o.indicador);
+  const noEncontrado = (a.ficha?.no_encontrado || []).some((x) => /indicador|financ|organizac/i.test(String(x)));
+  if (!filas.length) {
+    return (
+      `<div class="indicadores vacios"><h5>Capacidad financiera y organizacional</h5>` +
+      `<p>${
+        noEncontrado
+          ? "La IA no encontró indicadores en los documentos. Revise el pliego: puede que estén en un anexo que no se publicó o en un documento escaneado."
+          : "El pliego no fija indicadores financieros ni organizacionales."
+      }</p></div>`
+    );
+  }
+  const exige = (o) => [o.operador, o.valor !== null && o.valor !== undefined && o.valor !== "" ? o.valor : null].filter(Boolean).join(" ") || o.umbral;
+  return (
+    `<div class="indicadores"><h5>Capacidad financiera y organizacional que exige el pliego</h5>` +
+    `<table><thead><tr><th>Indicador</th><th>Exige</th><th>ARIA</th></tr></thead><tbody>` +
+    filas
+      .map(
+        (o) =>
+          `<tr><td><b>${esc(o.indicador)}</b><span class="ia-extra">${esc(o.grupo)}</span></td>` +
+          `<td>${esc(exige(o))}${o.umbral && exige(o) !== o.umbral ? `<span class="ia-extra">${esc(o.umbral)}</span>` : ""}</td>` +
+          `<td><span class="por-verificar">Por verificar</span></td></tr>` +
+          (compacto ? "" : `<tr class="cita-fila"><td colspan="3">${iaCitaHtml(o)}</td></tr>`),
+      )
+      .join("") +
+    `</tbody></table>` +
+    `<p class="nota" style="margin:8px 0 0">Los indicadores de ARIA todavía no están cargados en el tablero: compare a mano con el RUP vigente.</p></div>`
+  );
+}
+
+// ---------- actualizar con los documentos nuevos (adendas) ----------
+// En vez de releer todo el pliego, la IA recibe la ficha actual y solo los
+// documentos que llegaron despues; devuelve la ficha actualizada y que cambio.
+function iaTrozosPorDocumento(paq) {
+  const porDoc = new Map();
+  for (const parte of paq.partes) {
+    for (const tr of parte.split(/\n\n##### DOCUMENTO: /)) {
+      const m = tr.match(/^(.*?) \((tipo: [^)]*|continuación)\)\n([\s\S]*)$/);
+      if (!m) continue;
+      porDoc.set(m[1], (porDoc.get(m[1]) || "") + (porDoc.has(m[1]) ? "\n" : "") + m[3]);
+    }
+  }
+  return porDoc;
+}
+
+function iaDocsNuevosDelPaquete(paq, a) {
+  const antes = new Set(a.documentos || []);
+  return paq.documentos.filter((d) => !antes.has(d.nombre));
+}
+
+const IA_DELTA_MAX = 240 * 1024;
+
+async function iaActualizarConNuevos(id) {
+  const it = iaItem(id) || { id_proceso: id };
+  const a = IA_ANALISIS.get(id);
+  if (!a || IA_CORRIENDO.has(id) || iaBloqueoVigente(id) !== null) return;
+  const bloqueo = db ? db.doc("analisis_en_curso/" + idDoc(id)) : null;
+  await iaTarea(id, "delta", async (fase, signal) => {
+    if (bloqueo) await bloqueo.set({ id_proceso: id, inicio: new Date().toISOString() }).catch(() => {});
+    try {
+      fase("Descargando los documentos…");
+      const paq = await iaCargarPaquete(id);
+      const nuevos = iaDocsNuevosDelPaquete(paq, a);
+      const trozos = iaTrozosPorDocumento(paq);
+      const texto = nuevos
+        .map((d) => `##### DOCUMENTO: ${d.nombre} (tipo: ${d.tipo})\n${trozos.get(d.nombre) || ""}`)
+        .join("\n\n");
+      if (!nuevos.length || new Blob([texto]).size > IA_DELTA_MAX) {
+        // Sin documentos nuevos identificables, o demasiado texto: se relee todo.
+        throw { code: "delta_completo" };
+      }
+      fase(`Leyendo ${nuevos.length} documento${nuevos.length === 1 ? "" : "s"} nuevo${nuevos.length === 1 ? "" : "s"}…`);
+      const r = await iaSample.json(
+        iaLlenar(IA_PROMPT_DELTA, {
+          ID: id,
+          ENTIDAD: it.entidad || "",
+          FICHA: JSON.stringify(a.ficha),
+          INDICE: paq.documentos.map((d) => `- ${d.nombre} (${d.tipo})`).join("\n"),
+          TEXTO: texto,
+        }),
+        { signal },
+      );
+      if (!r || typeof r !== "object" || !r.ficha) throw { code: "invalid_json" };
+      fase("Verificando las citas…");
+      const textos = iaTextosDePaquete(paq);
+      const conteo = { textual: 0, tabla: 0, sin_confirmar: 0 };
+      iaRecorrerCitas(r.ficha, (o) => {
+        o.verificacion = iaVerificar(o.cita, o.fuente, textos);
+        conteo[o.verificacion]++;
+      });
+      const cambios = (Array.isArray(r.cambios) ? r.cambios : []).map((c) => ({
+        ...c,
+        verificacion: c.cita ? iaVerificar(c.cita, c.fuente, textos) : null,
+      }));
+      const doc = {
+        ...a,
+        hash_paquete: IA_MANIFIESTO()[id].hash,
+        actualizado_en: new Date().toISOString(),
+        documentos: paq.documentos.map((d) => d.nombre),
+        problemas: paq.problemas || [],
+        citas: conteo,
+        ficha: r.ficha,
+        historial: [
+          ...(a.historial || []),
+          { fecha: new Date().toISOString(), documentos: nuevos.map((d) => d.nombre), cambios, sin_cambios: !cambios.length },
+        ].slice(-20),
+      };
+      delete doc.no_guardado;
+      IA_ANALISIS.set(id, doc);
+      if (db) {
+        try {
+          await db.doc("analisis/" + idDoc(id)).set(doc);
+        } catch (e) {
+          doc.no_guardado = true;
+        }
+      } else doc.no_guardado = true;
+    } finally {
+      if (bloqueo) await bloqueo.delete().catch(() => {});
+    }
+  }).then(() => {
+    // Si no se pudo por delta, el analisis completo es el camino.
+    const k = `${id}|delta`;
+    if (IA_TAREA_ERROR.get(k) === iaMensajeError({ code: "delta_completo" })) {
+      IA_TAREA_ERROR.delete(k);
+      iaAnalizar(id);
+    }
+  });
+}
+
+function iaCambiosHtml(it) {
+  const id = it.id_proceso;
+  const a = IA_ANALISIS.get(id);
+  const man = IA_MANIFIESTO()[id];
+  const n = docsNuevos(it);
+  let html = "";
+  if (a && man && a.hash_paquete !== man.hash) {
+    html +=
+      `<div class="conclusion duda"><span class="titulo">Hay documentos nuevos desde el último análisis.</span>` +
+      (n ? `Llegaron el ${esc(fmtDiaCorto(n.fecha))}: ${esc(n.nombres.join(" · "))}. ` : "") +
+      `La IA puede leer solo lo nuevo y decirle qué cambió frente a la ficha actual (más rápido y barato que releer todo).` +
+      (iaTareaEstadoHtml(id, "delta") ||
+        (iaSample && iaBloqueoVigente(id) === null && !IA_CORRIENDO.has(id)
+          ? `<div style="margin-top:8px;display:flex;gap:8px;flex-wrap:wrap"><button type="button" class="ia-btn" data-delta="${esc(id)}">Actualizar con los documentos nuevos</button>` +
+            `<button type="button" class="ia-btn sec" data-ia-analizar="${esc(id)}">Volver a analizar todo</button></div>`
+          : iaSinIa())) +
+      `</div>`;
+  } else if (n) {
+    html += `<div class="conclusion duda"><span class="titulo">Documentos nuevos el ${esc(fmtDiaCorto(n.fecha))}</span>${esc(n.nombres.join(" · "))}</div>`;
+  }
+  const hist = (a?.historial || []).slice().reverse();
+  for (const h of hist) {
+    html +=
+      `<div class="ia-sec"><h5>Actualización del ${esc(fmtDia(h.fecha.slice(0, 10)))}</h5>` +
+      `<p class="nota" style="margin:0 0 6px">Documentos leídos: ${esc(h.documentos.join(" · "))}</p>` +
+      (h.cambios.length
+        ? `<ul class="cambios-lista">${h.cambios
+            .map(
+              (c) =>
+                `<li><div><b>${esc(c.tema || "Cambio")}</b>` +
+                (c.antes || c.despues
+                  ? `<div class="antes-despues"><span class="antes">${esc(c.antes || "—")}</span><span class="flecha">→</span><span class="despues">${esc(c.despues || "—")}</span></div>`
+                  : "") +
+                (c.impacto ? `<span class="ia-extra">${esc(c.impacto)}</span>` : "") +
+                `</div>${iaCitaHtml(c)}</li>`,
+            )
+            .join("")}</ul>`
+        : `<p style="margin:0">Los documentos nuevos no cambian requisitos, fechas ni condiciones de la ficha.</p>`) +
+      `</div>`;
+  }
+  const entre = a?.ficha?.cambios_detectados || [];
+  if (entre.length) {
+    html +=
+      `<div class="ia-sec"><h5>Diferencias entre documentos del proceso</h5><ul>${entre
+        .map((o) => `<li><div>${esc(o.que_cambio)}<span class="ia-extra">${esc(o.fuente || "")}</span></div></li>`)
+        .join("")}</ul></div>`;
+  }
+  if (!html) {
+    html = a
+      ? `<div class="vacio">No han llegado documentos nuevos desde el análisis. Cuando lleguen (adendas, respuestas a observaciones, pliego definitivo), aquí aparece qué cambió.</div>`
+      : `<div class="vacio">Cuando el proceso tenga análisis con IA y lleguen documentos nuevos, aquí aparece qué cambió frente a la ficha.</div>`;
+  }
+  return html;
+}
+
+// ---------- preguntas al pliego ----------
+// Si el pliego cabe en una consulta, va completo. Si no, se buscan aqui los
+// fragmentos mas relevantes y solo esos van a Claude; si ahi no esta la
+// respuesta, se puede pedir que busque en todo el pliego.
+const IA_PREGUNTA_MAX = 70 * 1024;
+const VACIAS = new Set(
+  "de la el los las y o a en del al que por para con se un una su sus es son como mas pero si no lo le este esta estos estas cual cuales cuanto cuantos donde cuando hay debe deben ser sera proceso pliego".split(
+    " ",
+  ),
+);
+
+function iaFragmentos(paq) {
+  const frags = [];
+  for (const parte of paq.partes) {
+    for (const tr of parte.split(/\n\n##### DOCUMENTO: /)) {
+      const m = tr.match(/^(.*?) \((tipo: [^)]*|continuación)\)\n([\s\S]*)$/);
+      if (!m) continue;
+      const doc = m[1];
+      let pag = null;
+      let buf = [];
+      let largo = 0;
+      let pagIni = null;
+      const cerrar = () => {
+        if (largo > 40) frags.push({ doc, pagina: pagIni, texto: buf.join("\n") });
+        buf = [];
+        largo = 0;
+        pagIni = null;
+      };
+      for (const linea of m[3].split("\n")) {
+        const mp = linea.match(/^\[pág\. (\d+)\]$/);
+        if (mp) {
+          pag = Number(mp[1]);
+          if (largo > 900) cerrar();
+          continue;
+        }
+        if (pagIni === null) pagIni = pag;
+        buf.push(linea);
+        largo += linea.length + 1;
+        if (largo > 1400) cerrar();
+      }
+      cerrar();
+    }
+  }
+  return frags;
+}
+
+function iaPalabras(s) {
+  return iaNorm(s)
+    .split(" ")
+    .filter((w) => w.length > 2 && !VACIAS.has(w));
+}
+
+function iaBuscarFragmentos(paq, pregunta) {
+  const frags = iaFragmentos(paq);
+  const q = [...new Set(iaPalabras(pregunta))];
+  const df = new Map(q.map((w) => [w, 0]));
+  const normados = frags.map((f) => {
+    const n = " " + iaNorm(f.texto) + " ";
+    for (const w of q) if (n.includes(w)) df.set(w, df.get(w) + 1);
+    return n;
+  });
+  const N = frags.length || 1;
+  const puntaje = normados.map((n) => {
+    let s = 0;
+    for (const w of q) {
+      const veces = n.split(w).length - 1;
+      if (veces) s += (1 + Math.log(veces)) * Math.log(1 + N / (1 + df.get(w)));
+    }
+    return s;
+  });
+  const orden = frags.map((_, i) => i).filter((i) => puntaje[i] > 0).sort((a, b) => puntaje[b] - puntaje[a]);
+  const elegidos = [];
+  let total = 0;
+  for (const i of orden) {
+    const b = frags[i].texto.length + 80;
+    if (total + b > IA_PREGUNTA_MAX) break;
+    elegidos.push(i);
+    total += b;
+  }
+  elegidos.sort((a, b) => a - b);
+  return elegidos.map((i) => frags[i]);
+}
+
+function iaTextoDeFragmentos(frags) {
+  return frags.map((f) => `##### DOCUMENTO: ${f.doc}${f.pagina ? ` · [pág. ${f.pagina}]` : ""}\n${f.texto}`).join("\n\n");
+}
+
+const preguntaDocId = (id) => idDoc(id) + "__" + Date.now().toString(36);
+
+async function iaPreguntar(id, todo) {
+  const input = document.getElementById(`pregunta-${id}`);
+  const pregunta = (input?.value || "").trim() || (todo ? todo.pregunta : "");
+  if (!pregunta) return;
+  const it = iaItem(id) || { id_proceso: id };
+  await iaTarea(id, "pregunta", async (fase, signal) => {
+    fase("Buscando en los documentos…");
+    const paq = await iaCargarPaquete(id);
+    const indice = paq.documentos.map((d) => `- ${d.nombre} (${d.tipo})`).join("\n");
+    const preguntarA = async (texto, alcance) =>
+      iaSample.json(iaLlenar(IA_PROMPT_PREGUNTA, { ID: id, ENTIDAD: it.entidad || "", INDICE: indice, PREGUNTA: pregunta, ALCANCE: alcance, TEXTO: texto }), {
+        signal,
+      });
+    let r;
+    let modo;
+    if (paq.partes.length === 1 && !todo) {
+      modo = "completo";
+      fase("Claude está leyendo el pliego completo…");
+      r = await preguntarA(paq.partes[0], "todos los documentos del proceso");
+    } else if (!todo) {
+      modo = "fragmentos";
+      const frags = iaBuscarFragmentos(paq, pregunta);
+      if (!frags.length) {
+        r = { respuesta: "", encontrado: false, citas: [] };
+      } else {
+        fase(`Claude está leyendo los ${frags.length} fragmentos más relacionados…`);
+        r = await preguntarA(iaTextoDeFragmentos(frags), "fragmentos del pliego seleccionados por relevancia (no es el pliego completo)");
+      }
+    } else {
+      modo = "todo";
+      const respuestas = [];
+      for (let k = 0; k < paq.partes.length; k++) {
+        fase(`Buscando en todo el pliego: parte ${k + 1} de ${paq.partes.length}…`);
+        const x = await preguntarA(paq.partes[k], `la parte ${k + 1} de ${paq.partes.length} de los documentos`);
+        if (x && x.encontrado) respuestas.push(x);
+      }
+      r =
+        respuestas.length <= 1
+          ? respuestas[0] || { respuesta: "", encontrado: false, citas: [] }
+          : {
+              respuesta: respuestas.map((x) => x.respuesta).join("\n\n"),
+              encontrado: true,
+              citas: respuestas.flatMap((x) => x.citas || []),
+            };
+    }
+    if (!r || typeof r !== "object") throw { code: "invalid_json" };
+    const textos = iaTextosDePaquete(paq);
+    const citas = (Array.isArray(r.citas) ? r.citas : []).slice(0, 8).map((c) => ({ ...c, verificacion: iaVerificar(c.cita, c.fuente, textos) }));
+    const doc = {
+      id_proceso: id,
+      pregunta,
+      respuesta: String(r.respuesta || ""),
+      encontrado: !!r.encontrado,
+      citas,
+      modo,
+      partes: paq.partes.length,
+      creado_en: new Date().toISOString(),
+    };
+    const docId = todo ? todo.docId : preguntaDocId(id);
+    doc.doc_id = docId;
+    PREGUNTAS.set(docId, doc);
+    if (input) input.value = "";
+    if (db) await db.doc("preguntas/" + docId).set(doc).catch(() => {});
+  });
+}
+
+function iaPreguntasHtml(it) {
+  const id = it.id_proceso;
+  if (!IA_MANIFIESTO()[id]) return `<div class="vacio">Los documentos de este proceso todavía no están preparados para consultarlos.</div>`;
+  const lista = [...PREGUNTAS.entries()]
+    .filter(([, p]) => p.id_proceso === id)
+    .sort((a, b) => (b[1].creado_en || "").localeCompare(a[1].creado_en || ""));
+  const corriendo = IA_TAREAS.has(`${id}|pregunta`);
+  return (
+    `<p class="nota" style="margin:0 0 10px">Pregunte lo que necesite del pliego; la respuesta trae la cita del documento. ` +
+    `Las preguntas y respuestas quedan para todo el equipo.</p>` +
+    (iaDisponible === false
+      ? iaSinIa()
+      : `<div class="prep-agregar"><input type="text" id="pregunta-${esc(id)}" maxlength="300" ` +
+        `placeholder="Por ejemplo: ¿se puede presentar en consorcio? ¿qué certificaciones piden al equipo?"${corriendo ? " disabled" : ""}>` +
+        `<button type="button" class="ia-btn" data-preguntar="${esc(id)}"${corriendo ? " disabled" : ""}>Preguntar</button></div>`) +
+    iaTareaEstadoHtml(id, "pregunta") +
+    lista
+      .map(
+        ([docId, p]) =>
+          `<div class="qa"><p class="qa-p">${esc(p.pregunta)}</p>` +
+          (p.encontrado
+            ? `<div class="qa-r">${esc(p.respuesta)}</div>${(p.citas || []).map(iaCitaHtml).join("")}`
+            : `<div class="qa-r sin">No se encontró en ${p.modo === "fragmentos" ? "los fragmentos revisados" : "los documentos"}.${
+                p.respuesta ? ` ${esc(p.respuesta)}` : ""
+              }</div>`) +
+          `<p class="nota" style="margin:6px 0 0">${esc(fmtDate(p.creado_en))} · ${
+            p.modo === "fragmentos" ? "buscó en los fragmentos más relacionados" : p.modo === "todo" ? "buscó en todo el pliego" : "leyó el pliego completo"
+          }` +
+          (p.modo === "fragmentos" && iaSample && !corriendo
+            ? ` · <button type="button" class="ver-todos" data-pregunta-todo="${esc(docId)}">Buscar en todo el pliego (${esc(p.partes)} consultas)</button>`
+            : "") +
+          `</p></div>`,
+      )
+      .join("")
+  );
+}
+
+// ---------- observaciones al pliego ----------
+function iaPlazoObservaciones(a) {
+  return (a?.ficha?.cronograma || []).find((o) => /observaci/i.test(o.hito || "") && !/respuesta/i.test(o.hito || ""));
+}
+
+async function iaGenerarObservaciones(id) {
+  const it = iaItem(id) || { id_proceso: id };
+  const a = IA_ANALISIS.get(id);
+  if (!a) return;
+  await iaTarea(id, "observaciones", async (fase, signal) => {
+    fase("Revisando la ficha y redactando…");
+    const f = a.ficha || {};
+    const ficha = {
+      habilitantes: f.habilitantes,
+      equipo_minimo: f.equipo_minimo,
+      factores_puntaje: f.factores_puntaje,
+      garantias: f.garantias,
+      riesgos_y_alertas: f.riesgos_y_alertas,
+      cronograma: f.cronograma,
+      resumen: f.resumen,
+    };
+    const rup = RUP?.codigos
+      ? `Códigos UNSPSC inscritos en el RUP (6 dígitos): ${Object.keys(RUP.codigos).join(", ")}. Contratos acreditables: ${(RUP.contratos || []).length}; el mayor vale ${Math.round(
+          Math.max(0, ...(RUP.contratos || []).map((c) => c.smmlv)),
+        )} SMMLV.`
+      : "No hay datos del RUP cargados.";
+    const r = await iaSample.json(
+      iaLlenar(IA_PROMPT_OBSERVACIONES, {
+        ID: id,
+        ENTIDAD: it.entidad || "",
+        MODALIDAD: it.modalidad || "",
+        VALOR: fmtCOP(it.valor),
+        RUP: rup,
+        FICHA: JSON.stringify(ficha),
+      }),
+      { signal },
+    );
+    if (!r || !Array.isArray(r.observaciones)) throw { code: "invalid_json" };
+    const paq = await iaCargarPaquete(id).catch(() => null);
+    const textos = paq ? iaTextosDePaquete(paq) : [];
+    const doc = {
+      id_proceso: id,
+      creado_en: new Date().toISOString(),
+      hash_paquete: a.hash_paquete,
+      observaciones: r.observaciones.slice(0, 12).map((o) => ({
+        ...o,
+        verificacion: o.cita && textos.length ? iaVerificar(o.cita, o.fuente, textos) : null,
+      })),
+      sin_observaciones: r.sin_observaciones || "",
+    };
+    OBSERVACIONES.set(id, doc);
+    if (db) await db.doc("observaciones/" + idDoc(id)).set(doc).catch(() => {});
+  });
+}
+
+function iaObservacionesHtml(it) {
+  const id = it.id_proceso;
+  const a = IA_ANALISIS.get(id);
+  if (!a) {
+    return (
+      `<div class="vacio">Las observaciones se proponen a partir del análisis con IA: la IA revisa qué requisitos dejan por fuera a ARIA o restringen la participación ` +
+      `y redacta la observación para radicar en SECOP.<div style="margin-top:10px"><button type="button" class="ia-btn" data-dpestana="ia">Ir al análisis con IA</button></div></div>`
+    );
+  }
+  const plazo = iaPlazoObservaciones(a);
+  const dia = plazo ? iaFechaHito(plazo) : null;
+  const falta = dia ? diasEntre(diaBogota(new Date()), dia) : null;
+  const o = OBSERVACIONES.get(id);
+  const corriendo = IA_TAREAS.has(`${id}|observaciones`);
+  const plazoHtml = plazo
+    ? `<div class="conclusion ${falta !== null && falta < 0 ? "no" : "duda"}"><span class="titulo">Plazo para observaciones: ${esc(plazo.fecha)}${
+        falta === null ? "" : falta < 0 ? " · ya venció" : falta === 0 ? " · vence hoy" : ` · faltan ${falta} días`
+      }</span>${falta !== null && falta < 0 ? "La entidad no está obligada a responder observaciones presentadas fuera del plazo." : ""}</div>`
+    : `<p class="nota">El análisis no trae la fecha límite de observaciones: confírmela en el cronograma del proceso.</p>`;
+  const boton =
+    iaDisponible === false
+      ? iaSinIa()
+      : corriendo
+        ? ""
+        : `<button type="button" class="ia-btn${o ? " sec" : ""}" data-obs-generar="${esc(id)}">${o ? "Volver a proponer" : "Proponer observaciones"}</button>`;
+  let lista = "";
+  if (o) {
+    lista = o.observaciones.length
+      ? o.observaciones
+          .map(
+            (x, i) =>
+              `<div class="obs"><div class="obs-cab"><b>${esc(x.tema || "Observación")}</b>` +
+              (x.prioridad ? `<span class="badge ${x.prioridad === "alta" ? "docs-nuevos" : "kw"}">Prioridad ${esc(x.prioridad)}</span>` : "") +
+              `</div>` +
+              (x.problema ? `<p style="margin:4px 0">${esc(x.problema)}</p>` : "") +
+              iaCitaHtml(x) +
+              `<label class="nota" for="obs-${esc(id)}-${i}">Texto para radicar (puede editarlo; queda guardado para el equipo):</label>` +
+              `<textarea class="obs-texto" id="obs-${esc(id)}-${i}" data-obs="${esc(id)}" data-obs-i="${i}" rows="7">${esc(x.texto_editado ?? x.texto_para_secop ?? "")}</textarea>` +
+              `<div style="display:flex;gap:8px;align-items:center;margin-top:6px"><button type="button" class="ia-btn sec" data-copiar="obs-${esc(id)}-${i}">Copiar</button><span class="nota copiado" id="copiado-obs-${esc(id)}-${i}"></span></div>` +
+              `</div>`,
+          )
+          .join("")
+      : `<div class="vacio">${esc(o.sin_observaciones || "La IA no encontró requisitos que valga la pena observar.")}</div>`;
+    lista += `<p class="nota">Propuestas el ${esc(fmtDate(o.creado_en))}. Son borradores: revíselos con el área jurídica antes de radicarlos.</p>`;
+    if (o.hash_paquete !== a.hash_paquete) lista = `<p class="aviso">La ficha cambió después de proponer estas observaciones; conviene volver a proponerlas.</p>` + lista;
+  }
+  return (
+    plazoHtml +
+    `<p class="nota" style="margin:8px 0 10px">La IA revisa qué requisitos dejan por fuera a ARIA, son desproporcionados frente al objeto y el valor, o restringen la competencia (marca, ubicación, certificaciones de un solo fabricante), y redacta una observación por cada uno.</p>` +
+    boton +
+    iaTareaEstadoHtml(id, "observaciones") +
+    lista
+  );
+}
+
+async function iaGuardarObservacion(id, i, texto) {
+  const o = OBSERVACIONES.get(id);
+  if (!o || !o.observaciones[i]) return;
+  o.observaciones[i].texto_editado = texto;
+  if (db) await db.doc("observaciones/" + idDoc(id)).set(o).catch(() => {});
+}
+
+async function iaCopiar(idCampo) {
+  const ta = document.getElementById(idCampo);
+  const aviso = document.getElementById("copiado-" + idCampo);
+  if (!ta) return;
+  try {
+    await navigator.clipboard.writeText(ta.value);
+    if (aviso) aviso.textContent = "Copiado.";
+  } catch (e) {
+    ta.select();
+    if (aviso) aviso.textContent = "Quedó seleccionado: cópielo con Ctrl+C o Cmd+C.";
+  }
+}
+
+function iaMasClick(e) {
+  const t = (sel) => e.target.closest(sel);
+  let b;
+  if ((b = t("[data-delta]"))) return iaActualizarConNuevos(b.dataset.delta), true;
+  if ((b = t("[data-preguntar]"))) return iaPreguntar(b.dataset.preguntar), true;
+  if ((b = t("[data-pregunta-todo]"))) {
+    const docId = b.dataset.preguntaTodo;
+    const p = PREGUNTAS.get(docId);
+    if (p) iaPreguntar(p.id_proceso, { pregunta: p.pregunta, docId });
+    return true;
+  }
+  if ((b = t("[data-obs-generar]"))) return iaGenerarObservaciones(b.dataset.obsGenerar), true;
+  if ((b = t("[data-copiar]"))) return iaCopiar(b.dataset.copiar), true;
+  if ((b = t("[data-tarea-detener]"))) return IA_TAREAS.get(b.dataset.tareaDetener)?.ctl.abort(), true;
+  return false;
+}
+
+function iaMasSuscribir() {
+  if (!db) return;
+  db.collection("preguntas").onSnapshot(
+    (snap) => {
+      PREGUNTAS.clear();
+      for (const d of snap.docs) {
+        const b = d.data();
+        if (b && b.id_proceso && b.doc_id) PREGUNTAS.set(b.doc_id, b);
+      }
+      if (DETALLE.id) renderDetalle(false);
+    },
+    () => {},
+  );
+  db.collection("observaciones").onSnapshot(
+    (snap) => {
+      OBSERVACIONES.clear();
+      for (const d of snap.docs) {
+        const b = d.data();
+        if (b && b.id_proceso) OBSERVACIONES.set(b.id_proceso, b);
+      }
+      if (DETALLE.id) renderDetalle(false);
+    },
+    () => {},
+  );
 }
 
 // ---------- preparacion de la oferta (checklist) ----------
@@ -3481,6 +4221,9 @@ const PESTANAS_DETALLE = [
   ["resumen", "Resumen"],
   ["ia", "Análisis con IA"],
   ["prep", "Preparación"],
+  ["cambios", "Cambios"],
+  ["preguntas", "Preguntas"],
+  ["observaciones", "Observaciones"],
   ["pliego", "Lectura automática"],
 ];
 
@@ -3565,6 +4308,7 @@ function detalleResumenHtml(it) {
         kws.map((k) => `<span class="badge kw">${esc(k)}</span>`).join("") +
         `</div></div>`
       : "") +
+    (a ? `<div class="seccion-ficha">${iaIndicadoresHtml(a, true)}</div>` + iaCronogramaHtml(a.ficha?.cronograma, true) : "") +
     (it.fuera_de_ventana
       ? `<div class="fuera-nota">Ya no aparece en la ventana de ${esc(DATA.window_days)} días. Lo último que se supo de este proceso es del ${esc(fmtDia(doc && doc.visto_en))}.</div>`
       : "") +
@@ -3631,10 +4375,16 @@ function renderDetalle(forzar) {
     return;
   }
   const idFoco = activo && el.contains(activo) ? activo.id : "";
+  // Lo que alguien tenga escrito en un campo sobrevive al repintado.
+  const escrito = new Map();
+  el.querySelectorAll("input[id], textarea[id]").forEach((x) => {
+    if (x.value) escrito.set(x.id, x.value);
+  });
   const id = it.id_proceso;
   const sigue = SEGUIMIENTO.has(id);
   const a = IA_ANALISIS.get(id);
   const r = prepActivo(id) ? prepResumen(id) : null;
+  const nPreg = [...PREGUNTAS.values()].filter((p) => p.id_proceso === id).length;
   const marca = (p) =>
     p === "ia" && a
       ? `<span class="marca">✓</span>`
@@ -3642,11 +4392,20 @@ function renderDetalle(forzar) {
         ? `<span class="marca">…</span>`
         : p === "prep" && r
           ? `<span class="marca prep">${r.listos}/${r.total - r.noAplica}</span>`
-          : "";
+          : p === "cambios" && a && IA_MANIFIESTO()[id] && a.hash_paquete !== IA_MANIFIESTO()[id].hash
+            ? `<span class="marca alerta">●</span>`
+            : p === "preguntas" && nPreg
+              ? `<span class="marca">${nPreg}</span>`
+              : p === "observaciones" && OBSERVACIONES.get(id)?.observaciones?.length
+                ? `<span class="marca">${OBSERVACIONES.get(id).observaciones.length}</span>`
+                : "";
   let cuerpo;
   if (DETALLE.pestana === "ia") cuerpo = `<div class="req ia" id="ia-${esc(id)}">${iaContenido(it)}</div>`;
   else if (DETALLE.pestana === "prep") cuerpo = detallePrepHtml(it);
   else if (DETALLE.pestana === "pliego") cuerpo = detallePliegoHtml(it);
+  else if (DETALLE.pestana === "cambios") cuerpo = iaCambiosHtml(it);
+  else if (DETALLE.pestana === "preguntas") cuerpo = iaPreguntasHtml(it);
+  else if (DETALLE.pestana === "observaciones") cuerpo = iaObservacionesHtml(it);
   else cuerpo = detalleResumenHtml(it);
   const scroll = el.querySelector(".detalle-cuerpo")?.scrollTop || 0;
   const mismaPestana = el.dataset.vista === `${id}|${DETALLE.pestana}`;
@@ -3673,6 +4432,10 @@ function renderDetalle(forzar) {
   el.dataset.vista = `${id}|${DETALLE.pestana}`;
   el.hidden = false;
   if (mismaPestana) el.querySelector(".detalle-cuerpo").scrollTop = scroll;
+  for (const [k, v] of escrito) {
+    const x = document.getElementById(k);
+    if (x && x.tagName === "INPUT" && !x.disabled) x.value = v;
+  }
   if (idFoco) document.getElementById(idFoco)?.focus();
 }
 
@@ -3728,6 +4491,10 @@ function alTeclear(e) {
     prepAgregar(e.target.id.slice("prep-nueva-".length));
     return;
   }
+  if (e.key === "Enter" && e.target.id && e.target.id.startsWith("pregunta-")) {
+    iaPreguntar(e.target.id.slice("pregunta-".length));
+    return;
+  }
   // Flechas entre pestañas, como en cualquier lista de pestañas.
   const tab = e.target.closest && e.target.closest("#tabs [data-vista]");
   if (tab && (e.key === "ArrowRight" || e.key === "ArrowLeft")) {
@@ -3748,6 +4515,13 @@ document.getElementById("search").addEventListener("input", (e) => {
 cablearFiltros();
 document.addEventListener("click", alClic);
 document.addEventListener("keydown", alTeclear);
-document.getElementById("detalle").addEventListener("change", prepCambio);
+document.getElementById("detalle").addEventListener("change", (e) => {
+  const ta = e.target.closest("textarea[data-obs]");
+  if (ta) {
+    iaGuardarObservacion(ta.dataset.obs, Number(ta.dataset.obsI), ta.value);
+    return;
+  }
+  prepCambio(e);
+});
 iniciarSeguimiento();
 </script>
