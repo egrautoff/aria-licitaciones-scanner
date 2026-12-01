@@ -23,7 +23,12 @@ const RULES = CFG.reglas.map((r) => ({
   group: r.grupo,
   ...(r.cualquiera ? { any: r.cualquiera } : { all: r.todas }),
   ...(r.debil ? { weak: true } : {}),
+  // Piso de valor propio de la regla: para frases muy comunes ("inteligencia
+  // artificial") que sin piso traen cursos, capacitaciones y contratos de
+  // persona natural. Un proceso sin valor publicado no pasa el piso.
+  ...(r.valor_min ? { valorMin: r.valor_min } : {}),
 }));
+const SECOP_ATRASO_AVISO_HORAS = CFG.secop_atraso_aviso_horas || 84;
 
 function norm(s) {
   return (s || "")
@@ -40,10 +45,11 @@ function hasPhrase(normalizedText, phrase) {
   return normalizedText.includes(p);
 }
 
-function matchRules(text) {
+function matchRules(text, valor) {
   const t = norm(text);
   const matched = [];
   for (const rule of RULES) {
+    if (rule.valorMin && !((valor || 0) >= rule.valorMin)) continue;
     const hit = rule.any
       ? rule.any.some((p) => hasPhrase(t, p))
       : rule.all.every((p) => hasPhrase(t, p));
@@ -125,6 +131,32 @@ async function fetchByUnspsc() {
     await sleep(250);
   }
   return byId;
+}
+
+// Hasta donde llegan los datos abiertos de SECOP II. El dataset se carga con 2
+// a 3 dias de atraso frente a lo que ya esta publicado en SECOP, y a veces
+// mas (fines de semana). Sin esta cifra el radar se ve igual de normal con
+// datos de hace una semana: todas las corridas terminan sin error.
+// fecha_de_publicacion_del viene en hora de Bogota, sin zona.
+async function fetchCorteSecop() {
+  try {
+    const res = await fetch(`${DATASET_URL}?$select=max(fecha_de_publicacion_del) as corte`);
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    const [fila] = await res.json();
+    const corte = fila && fila.corte ? fila.corte : null;
+    if (!corte) return { secop_corte: null, secop_atraso_horas: null, secop_atrasado: false };
+    const corteMs = Date.parse(`${corte.slice(0, 19)}-05:00`);
+    const horas = Math.round((Date.now() - corteMs) / 3600000);
+    return {
+      secop_corte: corte.slice(0, 19),
+      secop_atraso_horas: horas,
+      secop_atrasado: horas > SECOP_ATRASO_AVISO_HORAS,
+      secop_atraso_aviso_horas: SECOP_ATRASO_AVISO_HORAS,
+    };
+  } catch (err) {
+    console.warn(`Aviso: no se pudo consultar el corte de SECOP (${err.message}).`);
+    return { secop_corte: null, secop_atraso_horas: null, secop_atrasado: false };
+  }
 }
 
 function toItem(row, matched) {
@@ -248,6 +280,7 @@ function aplicarHistorial(lista, registro, hoy) {
 }
 
 async function main() {
+  const corte = await fetchCorteSecop();
   const coreById = await fetchByTerms(uniqueSearchTerms());
   const seen = new Set();
   const items = [];
@@ -257,7 +290,7 @@ async function main() {
     if (!id || seen.has(id)) continue;
 
     const text = `${row.nombre_del_procedimiento || ""} ${row.descripci_n_del_procedimiento || ""}`;
-    const matched = matchRules(text);
+    const matched = matchRules(text, row.precio_base ? Number(row.precio_base) : 0);
     if (matched.length === 0) continue;
 
     seen.add(id);
@@ -315,6 +348,7 @@ async function main() {
     dia: hoy,
     window_days: WINDOW_DAYS,
     source_dataset: "datos.gov.co / p6dx-8zbt (SECOP II)",
+    ...corte,
     total_scanned: coreById.size + broadById.size + porUnspsc.size,
     total_matched: items.length,
     total_destacados: items.filter((it) => it.destacado).length,
@@ -337,6 +371,10 @@ async function main() {
   registro.actualizado = output.generated_at;
   await fs.writeFile(new URL("seen.json", dataDir), JSON.stringify(registro, null, 2));
 
+  console.log(
+    `Datos de SECOP hasta ${corte.secop_corte || "?"} (hora Colombia), ${corte.secop_atraso_horas ?? "?"} h de atraso` +
+      (corte.secop_atrasado ? " --- MAS DE LO NORMAL" : ""),
+  );
   console.log(
     `Escaneados: ${output.total_scanned} | Coinciden: ${items.length} (${total_nuevos} nuevos) | Exploratorios: ${candidatos_exploratorios.length}`,
   );

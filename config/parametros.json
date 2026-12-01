@@ -1,7 +1,8 @@
 {
   "_leeme": "Parametros de busqueda del radar SECOP. Este archivo manda: scripts/fetch-secop.mjs solo los lee. Se edita desde el boton Parametros de busqueda del tablero, o aqui directamente.",
-  "version": "2026-11-06",
+  "version": "2026-12-01",
   "ventana_dias": 15,
+  "secop_atraso_aviso_horas": 84,
   "destacado_valor_min": 1000000000,
   "exploratorio_valor_min": 30000000,
   "exploratorio_max_items": 40,
@@ -256,6 +257,16 @@
     {
       "grupo": "IA / Agentes",
       "cualquiera": [
+        "inteligencia artificial",
+        "ia generativa",
+        "notebooklm",
+        "analisis documental"
+      ],
+      "valor_min": 100000000
+    },
+    {
+      "grupo": "IA / Agentes",
+      "cualquiera": [
         "modelos de lenguaje",
         "llm"
       ]
@@ -410,5 +421,6 @@
     "concurrencia": 4,
     "retencion_dias": 30,
     "max_paginas_ocr": 200
-  }
+  },
+  "_leeme_atraso": "Los datos abiertos de SECOP II llegan normalmente con 2 a 3 dias de atraso. secop_atraso_aviso_horas: si el proceso mas reciente del dataset es mas viejo que esto, el tablero y el correo avisan que SECOP no se ha actualizado."
 }

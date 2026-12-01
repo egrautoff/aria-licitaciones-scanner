@@ -36,6 +36,10 @@ const DATA = {
   dia: d.dia,
   window_days: d.window_days,
   source_dataset: d.source_dataset,
+  // Corte de los datos abiertos de SECOP (ver fetchCorteSecop en fetch-secop.mjs).
+  secop_corte: d.secop_corte ?? null,
+  secop_atraso_horas: d.secop_atraso_horas ?? null,
+  secop_atrasado: !!d.secop_atrasado,
   total_scanned: d.total_scanned,
   total_matched: d.total_matched,
   total_destacados: d.total_destacados,

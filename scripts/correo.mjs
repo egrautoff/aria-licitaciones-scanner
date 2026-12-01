@@ -85,9 +85,25 @@ const intro = !nuevos.length
     ? `Desde el reporte anterior entraron ${nuevos.length} procesos nuevos al radar. Estos ${elegidos.length} son los más relevantes para ARIA por afinidad con nuestro portafolio y valor del contrato (${rfp} RFP, ${rfi} RFI).`
     : `Desde el reporte anterior entraron ${nuevos.length} procesos nuevos al radar, pero ninguno es relevante para ARIA (ya adjudicados, contratos con personas naturales o fuera de nuestro portafolio).`;
 
+// Hasta donde llegan los datos abiertos de SECOP II (fetch-secop.mjs). Lo
+// normal son 2 a 3 dias de atraso; si pasa del umbral se avisa en rojo, porque
+// las corridas terminan sin error aunque el dataset lleve dias sin cargarse.
+const fechaCorte = (iso) => {
+  if (!iso) return null;
+  const [f, h] = iso.split("T");
+  const [a, m, dd] = f.split("-");
+  return `${dd}/${m}/${a} a las ${(h || "").slice(0, 5)}`;
+};
+const corte = fechaCorte(d.secop_corte);
+const lineaCorte = !corte
+  ? ""
+  : d.secop_atrasado
+    ? `<p style="color:#b00020"><b>Atención: SECOP no ha actualizado sus datos abiertos.</b> Lo más reciente que hay es del ${esc(corte)} (hora Colombia), hace ${Math.round(d.secop_atraso_horas / 24)} días; lo normal son 2 a 3. Los procesos publicados después todavía no aparecen en el radar.</p>`
+    : `<p style="color:#666">Datos de SECOP II hasta el ${esc(corte)} (hora Colombia). SECOP los publica con 2 a 3 días de atraso.</p>`;
+
 const cuerpo =
   `<div style="font-family:Arial,sans-serif;font-size:13px;color:#222">` +
-  `<p>Radar SECOP · dato del ${esc(d.dia)}</p><p>${intro}</p>` +
+  `<p>Radar SECOP · dato del ${esc(d.dia)}</p>${lineaCorte}<p>${intro}</p>` +
   (elegidos.length
     ? `<table border="1" cellpadding="6" cellspacing="0" style="border-collapse:collapse;border-color:#ddd;font-size:12px"><tr>${["Tipo", "Entidad", "Objeto", "Palabras clave", "Monto", "Link", "Publicación"].map(th).join("")}</tr>` +
       elegidos.map(fila).join("") +
@@ -96,5 +112,8 @@ const cuerpo =
   `<p>El detalle de todos los procesos (${d.items.length} en el radar) está en el tablero: <a href="${TABLERO}">${TABLERO}</a></p></div>`;
 
 fs.writeFileSync(salida, cuerpo);
-console.log(`ASUNTO: Radar SECOP ${d.dia}: ${elegidos.length} relevantes de ${nuevos.length} nuevos`);
+console.log(
+  `ASUNTO: Radar SECOP ${d.dia}: ${elegidos.length} relevantes de ${nuevos.length} nuevos` +
+    (d.secop_atrasado ? " (SECOP sin actualizar)" : ""),
+);
 console.log(`OK: ${elegidos.length} procesos en el correo, ${cuerpo.length} caracteres.`);

@@ -31,15 +31,19 @@ const hoy = new Date().toLocaleDateString("en-CA", { timeZone: "America/Bogota" 
 
 // --- Reglas del portafolio (las mismas del radar) ---------------------------
 const norm = (s) => (s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
-const REGLAS = CFG.reglas.map((r) => ({ grupo: r.grupo, any: r.cualquiera, all: r.todas }));
+const REGLAS = CFG.reglas.map((r) => ({ grupo: r.grupo, any: r.cualquiera, all: r.todas, min: r.valor_min || 0 }));
 const tiene = (t, p) => {
   const n = norm(p);
   return n.length <= 4 ? new RegExp(`\\b${n}\\b`).test(t) : t.includes(n);
 };
-function grupos(texto) {
+// valor: el del proceso o contrato, para las reglas que tienen piso propio.
+function grupos(texto, valor) {
   const t = norm(texto);
   const g = new Set();
-  for (const r of REGLAS) if (r.any ? r.any.some((p) => tiene(t, p)) : r.all.every((p) => tiene(t, p))) g.add(r.grupo);
+  for (const r of REGLAS) {
+    if (r.min && !((valor || 0) >= r.min)) continue;
+    if (r.any ? r.any.some((p) => tiene(t, p)) : r.all.every((p) => tiene(t, p))) g.add(r.grupo);
+  }
   return [...g];
 }
 
@@ -118,7 +122,7 @@ async function adjudicaciones() {
       fecha: (r.fecha_adjudicacion || "").slice(0, 10),
       mod: r.modalidad_de_contratacion,
       desc: corto(r.descripci_n_del_procedimiento, 150),
-      grupos: grupos(r.descripci_n_del_procedimiento),
+      grupos: grupos(r.descripci_n_del_procedimiento, base || valor),
       ntc: aviso(r.urlproceso),
     };
   });
@@ -153,7 +157,7 @@ async function vencen() {
         objeto: corto(r.objeto_del_contrato || r.descripcion_del_proceso, 260),
         mod: r.modalidad_de_contratacion,
         prorrogable: r.el_contrato_puede_ser_prorrogado === "Si" || undefined,
-        grupos: grupos(texto),
+        grupos: grupos(texto, num(r.valor_del_contrato)),
         ntc: aviso(r.urlproceso),
       };
     })
@@ -193,7 +197,7 @@ async function paa() {
     const clave = norm(`${r.nombre_entidad}|${r.descripcion}|${r.valor_total_esperado}`);
     if (vistos.has(clave)) continue;
     vistos.add(clave);
-    const g = grupos(r.descripcion);
+    const g = grupos(r.descripcion, Number(r.valor_total_esperado) || 0);
     if (!g.length) continue;
     out.push({
       id: r.id,

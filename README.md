@@ -46,6 +46,16 @@ Además del aviso quedan tres defensas: la rutina espera hasta 4 horas si arranc
 
 Se editan con `RemoteTrigger action:update` desde Claude Code.
 
+### Atraso de SECOP II
+
+El dataset abierto `p6dx-8zbt` no es SECOP en vivo: se carga con **2 a 3 días de atraso** frente a lo publicado en community.secop.gov.co, y más en fines de semana. Un proceso que abre el lunes aparece en el radar hacia el miércoles o el jueves. Ninguna corrida falla por eso, así que el radar lo hace visible:
+
+- `fetch-secop.mjs` consulta `max(fecha_de_publicacion_del)` (viene en hora de Bogotá) y escribe en `latest.json` `secop_corte`, `secop_atraso_horas` y `secop_atrasado`.
+- `secop_atrasado` se enciende cuando el atraso pasa de `secop_atraso_aviso_horas` (84 h en `config/parametros.json`).
+- El tablero muestra siempre "datos de SECOP hasta…" en el encabezado y, si está atrasado, un aviso rojo. El correo lleva la misma línea y agrega "(SECOP sin actualizar)" al asunto.
+
+Las entidades con régimen propio (UNAD y otras universidades públicas) no publican sus invitaciones abiertas en SECOP II: las suben ya adjudicadas, con el nombre del contratista como título. Para esas hace falta otra fuente.
+
 ## Novedades y seguimiento
 
 Hay dos cosas distintas y conviene no confundirlas.
@@ -162,7 +172,10 @@ Sintaxis de una regla, igual a como se ven las etiquetas en las tarjetas:
 liferay, dxp              basta con que aparezca cualquiera de las dos
 portal web + desarrollo   tienen que aparecer todas
 interoperabilidad [debil] cuenta, pero no alcanza para marcar "destacado"
+inteligencia artificial [desde 100000000]   solo procesos de ese valor o más
 ```
+
+`[desde N]` se guarda como `valor_min` en la regla. Sirve para frases muy comunes: "inteligencia artificial" sola trae cursos, diplomados y contratos de persona natural (unos 90 en 15 días); con piso de $100M quedan unos 10, casi todos plataformas y servicios de IA. Se agregó el 01/12/2026 porque el radar no habría visto la Invitación Pública 14 de la UNAD ("herramientas de inteligencia artificial... tipo NotebookLM", $3.149M): la única regla de IA sin compañía exigía "agentes" o "analítica de datos".
 
 Agregar un grupo nuevo exige además tocar `dashboard.html` (tokens `--cat-*` en los tres bloques de tema, `CAT_CLASS`, `CAT_STAT_CLASS`, `CATS`, la regla del chip y la del badge).
 
