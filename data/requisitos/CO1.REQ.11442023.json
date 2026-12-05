@@ -1,11 +1,31 @@
 {
   "id_proceso": "CO1.REQ.11442023",
-  "revisado_en": "2026-12-04",
-  "documentos_en_el_proceso": 0,
-  "estado_analisis": "sin_documentos",
-  "documentos": [],
-  "texto": "",
-  "unspsc_exigidos": [],
+  "entidad": "METRO DE BOGOTA SA",
+  "revisado_en": "2026-12-05",
+  "documentos_en_el_proceso": 7,
+  "estado_analisis": "ok",
+  "documentos": [
+    {
+      "nombre": "2. Estudio Previo y anexos.pdf",
+      "extension": "pdf",
+      "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=901661427&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
+    },
+    {
+      "nombre": "2.2. Anexo Tecnico.pdf",
+      "extension": "pdf",
+      "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=901661428&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
+    }
+  ],
+  "texto": "1. Ejecutar integralmente el objeto y alcance contractual, cumpliendo las especificaciones, actividades,\n entregables, criterios de aceptación, cronograma, Acuerdos de Nivel de Servicio (ANS), requisitos de calidad\n y demás condiciones establecidas en el Anexo de Especificaciones Técnicas, el cual forma parte integral del\n contrato.\n 2. Diseñar, implementar y poner en funcionamiento el Núcleo Integral de Datos, incluyendo el diagnóstico e\n inventario de las fuentes; arquitectura y modelo canónico; normalización de la información priorizada;\n integración de las fuentes habilitadas; gestión de calidad, metadatos, linaje, seguridad y trazabilidad; y\n habilitación de los servicios de consulta, en las condiciones y magnitudes establecidas en el Anexo Técnico.\n 3. Diseñar, desarrollar, implementar, documentar y mantener las integraciones y procesos de tratamiento de\n información requeridos para las fuentes definidas por la EMB S.A., aplicando mecanismos seguros,\n versionados, reproducibles y trazables, incluida la gestión de errores, excepciones, duplicados y\n conciliaciones, conforme con las condiciones establecidas en el Anexo Técnico.\n 4. Disponer y mantener durante la ejecución el equipo de trabajo requerido, acreditando las condiciones de\n formación, experiencia, idoneidad y dedicación previstas, efectuando los reemplazos que correspondan\n dentro de los tiempos establecidos y dando cumplimiento a las condiciones de inclusión y vinculación\n aplicables.\n 5. Gestionar y documentar la ejecución del proyecto, manteniendo actualizado el plan de trabajo, cronograma,\n tablero de seguimiento, informes, riesgos, dependencias y demás evidencias requeridas; participar en los\n comités de seguimiento y comunicar oportunamente a la supervisión cualquier situación que pueda afectar\n el alcance, plazo, productos, seguridad o cumplimiento contractual.\nLa EMB está comprometida con el medio ambiente; no imprima este documento. Si este documento se encuentra impreso se considera “Copia\nno Controlada”. La versión vigente se encuentra publicada en aplicativo oficial de la Entidad.\n\nCon el fin de dar cumplimiento a la citada norma, la EMB analizó la oportunidad y conveniencia de incluir para este\nproceso una obligación dirigida a fomentar la participación de población en pobreza extrema, desplazados por la\nviolencia, personas en proceso de reintegración o reincorporación y sujetos de especial protección constitucional.\nEl objeto contractual comprende actividades especializadas de dirección, arquitectura, gobierno, ingeniería y\ncalidad de datos, seguridad de la información, desarrollo de software, análisis funcional, documentación y\noperación tecnológica. La propuesta prevé un equipo de trabajo conformado por doce roles y una dedicación\nestimada de 2.847 horas, distribuida entre los cuatro entregables. Estas condiciones permiten incorporar la medida\nrespecto de actividades y perfiles compatibles con la formación, experiencia, competencias e idoneidad exigidas\npara la ejecución, sin reducir los requisitos técnicos ni afectar los criterios de aceptación de los productos.",
+  "unspsc_exigidos": [
+    "81000000",
+    "81110000",
+    "81112000",
+    "81112002",
+    "81112007"
+  ],
+  "minimo_codigos": null,
+  "max_contratos": null,
   "smmlv": [],
-  "ultima_vez_en_radar": "2026-12-04"
+  "ultima_vez_en_radar": "2026-12-05"
 }
