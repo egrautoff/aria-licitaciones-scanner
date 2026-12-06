@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-06T11:01:32.566Z",
+  "generated_at": "2026-12-06T20:01:03.094Z",
   "dia": "2026-12-06",
   "window_days": 15,
   "source_dataset": "datos.gov.co / p6dx-8zbt (SECOP II)",
   "secop_corte": "2026-12-02T20:50:21",
-  "secop_atraso_horas": 81,
-  "secop_atrasado": false,
+  "secop_atraso_horas": 90,
+  "secop_atrasado": true,
   "secop_atraso_aviso_horas": 84,
-  "total_scanned": 1684,
-  "total_matched": 294,
+  "total_scanned": 2284,
+  "total_matched": 291,
   "total_destacados": 3,
   "total_nuevos": 0,
   "items": [
@@ -452,10 +452,10 @@
       "modalidad": "Mínima cuantía",
       "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11312464",
       "matched_groups": [
-        "Codigo UNSPSC"
+        "Desarrollo / Fabrica"
       ],
       "matched_keywords": [
-        "81.11 servicios informaticos"
+        "mantenimiento de aplicaciones"
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
@@ -7300,81 +7300,6 @@
       "primera_vez_visto": "2026-11-25",
       "dias_en_radar": 12,
       "es_nuevo": false
-    },
-    {
-      "id_proceso": "CO1.REQ.11408605",
-      "fuente": "SECOP II",
-      "entidad": "DEPARTAMENTO DE SANTANDER",
-      "unspsc": "V1.43231500",
-      "id_portafolio": "CO1.BDOS.11141504",
-      "fecha_cierre": "2026-11-23T15:00:00.000",
-      "lotes": 0,
-      "fecha_publicacion": "2026-11-21T15:17:19.975",
-      "descripcion": "PRESTACIÓN DE SERVICIOS PARA EL FORTALECIMIENTO DEL SISTEMA DE INFORMACIÓN DEL\nGRUPO DE HISTORIAS LABORALES DENTRO DEL MARCO DEL PROYECTO DENOMINADO\nIMPLEMENTACIÓN DE ACCIONES ARCHIVÍSTICAS Y TECNOLÓGICAS EN LAS FASES CENTRAL Y GESTIÓN DEL CICLO VITAL DE LA SERIE DOCUMENTAL HISTORIAS LABORALES DE LOS DOCENTES Y DIRECTIVOS DOCENTES ADSCRITOS A LA SECRETARÍA DE EDUCACIÓN DEL DEPARTAMENTO DE SANTANDER",
-      "valor": 650000000,
-      "estado": "Seleccionado",
-      "modalidad": "Selección Abreviada de Menor Cuantía",
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11261831",
-      "matched_groups": [
-        "Codigo UNSPSC"
-      ],
-      "matched_keywords": [
-        "43.23 software"
-      ],
-      "destacado": false,
-      "primera_vez_visto": "2026-11-28",
-      "dias_en_radar": 9,
-      "es_nuevo": false
-    },
-    {
-      "id_proceso": "CO1.REQ.11408510",
-      "fuente": "SECOP II",
-      "entidad": "INSTITUCIÓN UNIVERSITARIA DE EL ESPINAL - UNIESPINAL",
-      "unspsc": "V1.43232500",
-      "id_portafolio": "CO1.BDOS.11217213",
-      "fecha_cierre": "2026-12-04T10:00:00.000",
-      "lotes": 0,
-      "fecha_publicacion": "2026-11-21T14:47:47.151",
-      "descripcion": "RENOVACIÓN DE ACCESO A SOFTWARE EDUCATIVO QUE PUEDA CONTRIBUIR LAS COMPETENCIAS COMUNICATIVAS DEL IDIOMA INGLÉS EN LOS ESTUDIANTES Y LOS DOCENTES DE LA INSTITUCIÓN UNIVERSITARIA DE EL ESPINAL - UNIESPINAL",
-      "valor": 244139805,
-      "estado": "Evaluación",
-      "modalidad": "Selección abreviada subasta inversa",
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11261924",
-      "matched_groups": [
-        "Codigo UNSPSC"
-      ],
-      "matched_keywords": [
-        "43.23 software"
-      ],
-      "destacado": false,
-      "primera_vez_visto": "2026-11-28",
-      "dias_en_radar": 9,
-      "es_nuevo": false
-    },
-    {
-      "id_proceso": "CO1.REQ.11408421",
-      "fuente": "SECOP II",
-      "entidad": "TERMINALES DE TRANSPORTE DE MEDELLIN S.A.",
-      "unspsc": "V1.43231500",
-      "id_portafolio": "CO1.BDOS.11217114",
-      "fecha_cierre": null,
-      "lotes": 0,
-      "fecha_publicacion": "2026-11-21T14:47:34.711",
-      "descripcion": "ADQUISICION, INSTALACIÓN, CONFIGURACIÓN Y PUESTA EN MARCHA DE PANTALLAS DIGITALES EN LAS SALAS DE ABORDAJE Y PUNTOS DE INFORMACIÓN DE LAS TERMINALES DE TRANSPORTE DE MEDELLÍN S.A.",
-      "valor": 1296450890,
-      "estado": "Publicado",
-      "modalidad": "Contratación régimen especial",
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11261739",
-      "matched_groups": [
-        "Codigo UNSPSC"
-      ],
-      "matched_keywords": [
-        "43.23 software"
-      ],
-      "destacado": false,
-      "primera_vez_visto": "2026-11-28",
-      "dias_en_radar": 9,
-      "es_nuevo": false
     }
   ],
   "candidatos_exploratorios": [
@@ -7961,6 +7886,14 @@
       "ocr": true,
       "generado": "2026-12-05"
     },
+    "CO1.REQ.11458652": {
+      "hash": "6a623f01f2f6",
+      "partes": 2,
+      "kb": 264,
+      "documentos": 10,
+      "ocr": true,
+      "generado": "2026-12-06"
+    },
     "CO1.REQ.11460810": {
       "hash": "43688ac24cfc",
       "partes": 4,
@@ -7968,12 +7901,26 @@
       "documentos": 13,
       "generado": "2026-12-05"
     },
+    "CO1.REQ.11459796": {
+      "hash": "c669b8a0380b",
+      "partes": 2,
+      "kb": 370,
+      "documentos": 13,
+      "generado": "2026-12-06"
+    },
     "CO1.REQ.11459448": {
       "hash": "9789cdc896b4",
       "partes": 2,
       "kb": 254,
       "documentos": 14,
       "generado": "2026-12-05"
+    },
+    "CO1.REQ.11455019": {
+      "hash": "2c804ae433c9",
+      "partes": 3,
+      "kb": 479,
+      "documentos": 15,
+      "generado": "2026-12-06"
     },
     "CO1.REQ.11415323": {
       "hash": "72d8d9eb8b60",
@@ -8394,6 +8341,13 @@
       "documentos": 6,
       "generado": "2026-12-01"
     },
+    "CO1.REQ.11298833": {
+      "hash": "06106132ea35",
+      "partes": 1,
+      "kb": 111,
+      "documentos": 6,
+      "generado": "2026-12-06"
+    },
     "CO1.REQ.11413320": {
       "hash": "9c087b9f79df",
       "partes": 5,
@@ -8433,48 +8387,12 @@
       "ocr": true,
       "generado": "2026-11-26"
     },
-    "CO1.REQ.11408421": {
-      "hash": "c41e07965865",
-      "partes": 1,
-      "kb": 21,
-      "documentos": 2,
-      "generado": "2026-12-01"
-    },
     "CO1.REQ.11426920": {
       "hash": "996b7cbdd7bc",
       "partes": 1,
       "kb": 117,
       "documentos": 1,
       "generado": "2026-12-01"
-    },
-    "CO1.REQ.11458652": {
-      "hash": "6a623f01f2f6",
-      "partes": 2,
-      "kb": 264,
-      "documentos": 10,
-      "ocr": true,
-      "generado": "2026-12-06"
-    },
-    "CO1.REQ.11298833": {
-      "hash": "06106132ea35",
-      "partes": 1,
-      "kb": 111,
-      "documentos": 6,
-      "generado": "2026-12-06"
-    },
-    "CO1.REQ.11459796": {
-      "hash": "c669b8a0380b",
-      "partes": 2,
-      "kb": 370,
-      "documentos": 13,
-      "generado": "2026-12-06"
-    },
-    "CO1.REQ.11455019": {
-      "hash": "2c804ae433c9",
-      "partes": 3,
-      "kb": 479,
-      "documentos": 15,
-      "generado": "2026-12-06"
     }
   },
   "requisitos": {
@@ -9000,83 +8918,6 @@
       ],
       "minimo_codigos": null,
       "max_contratos": 3,
-      "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-06",
-      "recortado": true
-    },
-    "CO1.REQ.11408421": {
-      "id_proceso": "CO1.REQ.11408421",
-      "entidad": "TERMINALES DE TRANSPORTE DE MEDELLIN S.A.",
-      "revisado_en": "2026-12-05",
-      "documentos_en_el_proceso": 11,
-      "estado_analisis": "documentos_escaneados",
-      "documentos": [],
-      "texto": "",
-      "unspsc_exigidos": [],
-      "minimo_codigos": null,
-      "max_contratos": null,
-      "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-06",
-      "recortado": false
-    },
-    "CO1.REQ.11408510": {
-      "id_proceso": "CO1.REQ.11408510",
-      "entidad": "INSTITUCIÓN UNIVERSITARIA DE EL ESPINAL - UNIESPINAL",
-      "revisado_en": "2026-12-05",
-      "documentos_en_el_proceso": 21,
-      "estado_analisis": "ok",
-      "documentos": [
-        {
-          "nombre": "Anexo Complementario - Pliego Definitivo.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=900542242&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "Estudios Previos - Inglés.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=894868373&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        }
-      ],
-      "texto": "Sin perjuicio del cumplimiento de los requisitos establecidos en el presente pliego, deben presentar\nel Certificado de Existencia y Representación que en el país de origen les permite acreditar tal\ncalidad, expedido dentro de los treinta (30) días anteriores a la fecha de cierre del proceso de\nselección. La entidad verificará directamente la información sobre la capacidad jurídica y las\ncondiciones de experiencia, capacidad financiera y de organización del artículo 2.2.1.1.1.5.3 Decreto\n1082 de 2015.\n\nEl proponente deberá acreditar experiencia de un (1) contrato de venta o suministro de licencia o\nacceso a plataforma de aprendizaje de idioma inglés. El contrato con el cual pretenda acreditar la\nexperiencia deberá estar inscrito en el RUP de conformidad con lo establecido en el acápite anterior,\nademás deberá estar ejecutado, terminado y liquidado, y su valor deberá ser igual o mayor al 100%\ndel valor del presupuesto oficial en SMMLV y estar debidamente certificado en el Registro Único de\nProponentes y encontrarse clasificado en alguno de los códigos de la clasificación general del\npresente proceso de selección.\n\nEl proponente deberá acreditar experiencia de máximo dos (02) contratos de venta o suministro de\nlicencia o acceso a plataforma de aprendizaje de idioma inglés. Los contratos con los cuales se\npretenda acreditar la experiencia deberán estar inscritos en el RUP de conformidad con lo\nestablecido en el acápite anterior, además deberán estar ejecutados, terminados y liquidados, y su\nvalor en sumatoria deberá ser igual o mayor al 100% del valor del presupuesto oficial en SMMLV y\nestar debidamente certificados en el Registro Único de Proponentes y encontrarse clasificado en\nalguno de los códigos de la clasificación general del presente proceso de selección.\n\nInstituci\n\n[...]",
-      "unspsc_exigidos": [],
-      "minimo_codigos": null,
-      "max_contratos": 2,
-      "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-06",
-      "recortado": true
-    },
-    "CO1.REQ.11408605": {
-      "id_proceso": "CO1.REQ.11408605",
-      "entidad": "DEPARTAMENTO DE SANTANDER",
-      "revisado_en": "2026-12-03",
-      "documentos_en_el_proceso": 32,
-      "estado_analisis": "ok",
-      "documentos": [
-        {
-          "nombre": "PLIEGO  DE CONDICIONES DEFINITIVO HISTORIAS LABORALES.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=893260166&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "ESTUDIO PREVIO HISTORIAS LABORALES.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=893260161&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        }
-      ],
-      "texto": "De conformidad con el artículo 5 de la Ley 1150 de 2007, es objetiva la selección en la cual la escogencia se haga al\n ofrecimiento más favorable a la Entidad y a los fines que ella busca, sin tener en consideración factores de afecto o de\n interés y, en general, cualquier clase de motivación subjetiva. Es así, que la capacidad jurídica y las condiciones de\n experiencia, capacidad financiera y de organización de los proponentes serán objeto de verificación de cumplimiento\n como requisitos habilitantes para la participación en el proceso de selección y no otorgarán puntaje. La exigencia de\n tales condiciones debe ser adecuada y proporcional a la naturaleza del contrato a suscribir y a su valor.\n\fRepublica de Colombia CÓDIGO AP-CCP-RG-69\n\nPara acreditar esta experiencia, la Entidad solicita la presentación de hasta dos (2) contratos ejecutados y terminados\n con entidades públicas o privadas en cuyo objeto se evidencie las actividades en procesos de gestión documental y\n Digitalización de Documentos, en donde el valor ejecutado sumado sea igual o superior al 100% del presupuesto oficial\n del presente proceso de selección. Cada uno de los contratos debe estar identificado con el Clasificador de Bienes y\n Servicios de Naciones Unidas (UNSPSC) con la totalidad de los códigos UNSPSC que se relacionan a continuación y\n demostrándose esta condición mediante el Certificado de Registro Único de proponentes en firme:\n\nNOTA 3: Cuando el proponente sea una persona jurídica, que tenga menos de tres (3) años de constituida, puede\n acreditar la experiencia de sus accionistas, socios o constituyentes.\n\nNOTA 6: Los proponentes extranjeros, personas naturales o jurídicas, o los integrantes de los proponentes plurales,\n ya sea personas naturales extranjeras o personas jurídicas extranjeras,\n\n[...]",
-      "unspsc_exigidos": [
-        "43231500",
-        "43232200",
-        "43232300",
-        "78131800",
-        "80111600",
-        "81111800",
-        "81112000",
-        "83121600",
-        "43211700"
-      ],
-      "minimo_codigos": null,
-      "max_contratos": 2,
       "smmlv": [],
       "ultima_vez_en_radar": "2026-12-06",
       "recortado": true
