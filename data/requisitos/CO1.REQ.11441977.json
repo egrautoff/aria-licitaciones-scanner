@@ -1,14 +1,29 @@
 {
   "id_proceso": "CO1.REQ.11441977",
   "entidad": "INSTITUTO COLOMBIANO DE CREDITO EDUCATIVO Y ESTUDIO TÉCNICOS EN EL EXTERIOR MARIANO OSPINA PEREZ.",
-  "revisado_en": "2026-12-01",
-  "documentos_en_el_proceso": 5,
+  "revisado_en": "2026-12-06",
+  "documentos_en_el_proceso": 12,
   "estado_analisis": "sin_seccion_identificable",
-  "documentos": [],
+  "documentos": [
+    {
+      "nombre": "F451 Estudio previo simplificado V5 - GoAnyWhere_RV_VF.pdf",
+      "extension": "pdf",
+      "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=899294824&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
+    },
+    {
+      "nombre": "F507 Formato Invitacion a ofertar V3 (6) (1).pdf",
+      "extension": "pdf",
+      "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=903799096&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
+    }
+  ],
   "texto": "",
-  "unspsc_exigidos": [],
+  "unspsc_exigidos": [
+    "43233701",
+    "81161501",
+    "43231500"
+  ],
   "minimo_codigos": null,
-  "max_contratos": null,
+  "max_contratos": 3,
   "smmlv": [],
-  "ultima_vez_en_radar": "2026-12-05"
+  "ultima_vez_en_radar": "2026-12-06"
 }
