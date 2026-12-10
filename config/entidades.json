@@ -1,0 +1,405 @@
+{
+  "_leeme": "Entidades que ARIA sigue de cerca (vista Planes del tablero). Con NIT se consulta su plan anual de adquisiciones en SECOP II (dataset 9sue-ezhx) todos los días; sin NIT la entidad no publica en SECOP y queda listada aparte. Para agregar una entidad basta una línea con nombre, sector y, si publica en SECOP, el NIT sin dígito de verificación. Origen: carpeta Licitaciones de Outlook, entidades marcadas 'Portal de Origen: No SECOP' (Entidades_no_SECOP/entidades_no_secop.xlsx, 10/12/2026).",
+  "version": "2026-12-10",
+  "valor_min": 20000000,
+  "procesos_valor_min": 50000000,
+  "_leeme_procesos": "Búsqueda diaria: los procesos de TI de estas entidades entran al radar con la etiqueta 'Entidad seguida' aunque no toquen las palabras clave, si valen procesos_valor_min o más. Los sondeos de mercado (solicitud de información) entran sin importar el valor, porque casi nunca lo publican.",
+  "_leeme_ti": "Una línea del plan cuenta como TI si toca una regla del radar (portafolio ARIA), si su código UNSPSC principal (el primero) empieza por alguno de unspsc_ti (4323 software, 8111 servicios informáticos, 8116 servicios de TI) o si su descripción tiene alguna de palabras_ti. Las líneas de TI por debajo de valor_min solo se muestran si tocan el portafolio.",
+  "unspsc_ti": [
+    "4323",
+    "8111",
+    "8116"
+  ],
+  "palabras_ti": [
+    "software",
+    "licencia de uso",
+    "licencias de uso",
+    "licenciamiento",
+    "plataforma tecnologica",
+    "plataforma digital",
+    "sistema de informacion",
+    "sistemas de informacion",
+    "aplicativo",
+    "inteligencia artificial",
+    "analitica",
+    "analisis de datos",
+    "gobierno de datos",
+    "bodega de datos",
+    "nube",
+    "cloud",
+    "saas",
+    "ciberseguridad",
+    "seguridad de la informacion",
+    "seguridad informatica",
+    "transformacion digital",
+    "interoperabilidad",
+    "infraestructura tecnologica",
+    "mesa de ayuda",
+    "mesa de servicio",
+    "erp",
+    "crm",
+    "portal web",
+    "pagina web",
+    "sitio web",
+    "automatizacion",
+    "chatbot",
+    "business intelligence",
+    "power bi",
+    "hosting",
+    "centro de datos",
+    "data center",
+    "servidores",
+    "base de datos",
+    "bases de datos",
+    "desarrollo de software",
+    "fabrica de software",
+    "tecnologias de la informacion",
+    "tic",
+    "ti"
+  ],
+  "entidades": [
+    {
+      "n": 1,
+      "nombre": "Banca de las Oportunidades",
+      "sector": "Banca y finanzas"
+    },
+    {
+      "n": 2,
+      "nombre": "Banco Agrario",
+      "sector": "Banca y finanzas",
+      "nit": "800037800"
+    },
+    {
+      "n": 3,
+      "nombre": "Banco Interamericano de Desarrollo",
+      "sector": "Banca y finanzas"
+    },
+    {
+      "n": 4,
+      "nombre": "Banco Mundial",
+      "sector": "Banca y finanzas"
+    },
+    {
+      "n": 5,
+      "nombre": "CAF – Corporación Andina de Fomento",
+      "sector": "Banca y finanzas"
+    },
+    {
+      "n": 6,
+      "nombre": "Fiduciaria La Previsora S.A.",
+      "sector": "Banca y finanzas",
+      "nit": "860525148"
+    },
+    {
+      "n": 7,
+      "nombre": "Fiducoldex",
+      "sector": "Banca y finanzas",
+      "nit": "800178148"
+    },
+    {
+      "n": 8,
+      "nombre": "Financiera de Desarrollo Nacional",
+      "sector": "Banca y finanzas",
+      "nit": "860509022"
+    },
+    {
+      "n": 9,
+      "nombre": "La Previsora Compañía de Seguros",
+      "sector": "Banca y finanzas",
+      "nit": "860002400"
+    },
+    {
+      "n": 10,
+      "nombre": "Comfenalco Tolima",
+      "sector": "Cámaras de comercio y cajas"
+    },
+    {
+      "n": 11,
+      "nombre": "Compensar",
+      "sector": "Cámaras de comercio y cajas"
+    },
+    {
+      "n": 12,
+      "nombre": "Cámara de Comercio de Bogotá",
+      "sector": "Cámaras de comercio y cajas"
+    },
+    {
+      "n": 13,
+      "nombre": "Cámara de Comercio de Bucaramanga",
+      "sector": "Cámaras de comercio y cajas"
+    },
+    {
+      "n": 14,
+      "nombre": "Cámara de Comercio de Cúcuta",
+      "sector": "Cámaras de comercio y cajas"
+    },
+    {
+      "n": 15,
+      "nombre": "DIAN",
+      "sector": "Gobierno",
+      "nit": "800197268"
+    },
+    {
+      "n": 16,
+      "nombre": "Lotería de Medellín",
+      "sector": "Gobierno",
+      "nit": "890980058"
+    },
+    {
+      "n": 17,
+      "nombre": "Ministerio de Hacienda y Crédito Público",
+      "sector": "Gobierno",
+      "nit": "899999090"
+    },
+    {
+      "n": 18,
+      "nombre": "Consejo Noruego para Refugiados",
+      "sector": "Organismos internacionales y ONG"
+    },
+    {
+      "n": 19,
+      "nombre": "Cruz Roja Colombiana",
+      "sector": "Organismos internacionales y ONG"
+    },
+    {
+      "n": 20,
+      "nombre": "Mercy Corps",
+      "sector": "Organismos internacionales y ONG"
+    },
+    {
+      "n": 21,
+      "nombre": "ONU Colombia",
+      "sector": "Organismos internacionales y ONG"
+    },
+    {
+      "n": 22,
+      "nombre": "OPS – Organización Panamericana de la Salud",
+      "sector": "Organismos internacionales y ONG"
+    },
+    {
+      "n": 23,
+      "nombre": "Organización de Estados Iberoamericanos",
+      "sector": "Organismos internacionales y ONG"
+    },
+    {
+      "n": 24,
+      "nombre": "PNUD – Programa de las Naciones Unidas para el Desarrollo",
+      "sector": "Organismos internacionales y ONG"
+    },
+    {
+      "n": 25,
+      "nombre": "UNICEF Colombia",
+      "sector": "Organismos internacionales y ONG"
+    },
+    {
+      "n": 26,
+      "nombre": "Asociación de Usuarios del Distrito (Espinal)",
+      "sector": "Otros"
+    },
+    {
+      "n": 27,
+      "nombre": "Federación Nacional de Avicultores",
+      "sector": "Otros"
+    },
+    {
+      "n": 28,
+      "nombre": "Fondo Mixto de Etnocultura y Desarrollo (Fonpacífico)",
+      "sector": "Otros",
+      "nit": "901039684"
+    },
+    {
+      "n": 29,
+      "nombre": "Opción Legal",
+      "sector": "Otros"
+    },
+    {
+      "n": 30,
+      "nombre": "Patrimonio Natural",
+      "sector": "Otros"
+    },
+    {
+      "n": 31,
+      "nombre": "Puerta de Oro",
+      "sector": "Otros",
+      "nit": "900249143"
+    },
+    {
+      "n": 32,
+      "nombre": "Red Adelco",
+      "sector": "Otros"
+    },
+    {
+      "n": 33,
+      "nombre": "CENIT Transporte y Logística",
+      "sector": "Petróleo y transporte",
+      "nit": "900531210"
+    },
+    {
+      "n": 34,
+      "nombre": "Ecopetrol",
+      "sector": "Petróleo y transporte",
+      "nit": "899999068"
+    },
+    {
+      "n": 35,
+      "nombre": "Metro de Medellín",
+      "sector": "Petróleo y transporte",
+      "nit": "890923668"
+    },
+    {
+      "n": 36,
+      "nombre": "SATENA",
+      "sector": "Petróleo y transporte",
+      "nit": "899999143"
+    },
+    {
+      "n": 37,
+      "nombre": "Hospital Manuel Uribe Ángel",
+      "sector": "Salud",
+      "nit": "890906347"
+    },
+    {
+      "n": 38,
+      "nombre": "Hospital Universitario Nacional",
+      "sector": "Salud"
+    },
+    {
+      "n": 39,
+      "nombre": "CHEC – Central Hidroeléctrica de Caldas",
+      "sector": "Servicios públicos y energía",
+      "nit": "890800128"
+    },
+    {
+      "n": 40,
+      "nombre": "Afinia (Caribemar de la Costa)",
+      "sector": "Servicios públicos y energía",
+      "nit": "901380949"
+    },
+    {
+      "n": 41,
+      "nombre": "Aguas de Cartagena (Acuacar)",
+      "sector": "Servicios públicos y energía"
+    },
+    {
+      "n": 42,
+      "nombre": "Aguas de Manizales",
+      "sector": "Servicios públicos y energía",
+      "nit": "810000598"
+    },
+    {
+      "n": 43,
+      "nombre": "Empresa de Energía de Pereira",
+      "sector": "Servicios públicos y energía",
+      "nit": "816002019"
+    },
+    {
+      "n": 44,
+      "nombre": "Sociedad de Acueducto, Alcantarillado y Aseo (nombre incompleto)",
+      "sector": "Servicios públicos y energía"
+    },
+    {
+      "n": 45,
+      "nombre": "EMSA – Electrificadora del Meta",
+      "sector": "Servicios públicos y energía",
+      "nit": "892002210"
+    },
+    {
+      "n": 46,
+      "nombre": "CENS – Centrales Eléctricas del Norte de Santander",
+      "sector": "Servicios públicos y energía",
+      "nit": "890500514"
+    },
+    {
+      "n": 47,
+      "nombre": "ESP de Acueducto y Alcantarillado de Líbano",
+      "sector": "Servicios públicos y energía"
+    },
+    {
+      "n": 48,
+      "nombre": "Grupo Energía Bogotá",
+      "sector": "Servicios públicos y energía",
+      "nit": "899999082"
+    },
+    {
+      "n": 49,
+      "nombre": "Empresa de Telecomunicaciones (nombre incompleto)",
+      "sector": "Telecomunicaciones"
+    },
+    {
+      "n": 50,
+      "nombre": "UNE EPM Telecomunicaciones",
+      "sector": "Telecomunicaciones",
+      "nit": "900092385"
+    },
+    {
+      "n": 51,
+      "nombre": "Fundación Universidad de Antioquia",
+      "sector": "Universidades y educación"
+    },
+    {
+      "n": 52,
+      "nombre": "SINCHI – Instituto Amazónico de Investigaciones Científicas",
+      "sector": "Universidades y educación",
+      "nit": "860061110"
+    },
+    {
+      "n": 53,
+      "nombre": "Universidad del Valle",
+      "sector": "Universidades y educación",
+      "nit": "890399010"
+    },
+    {
+      "n": 54,
+      "nombre": "Universidad Colegio Mayor de Cundinamarca",
+      "sector": "Universidades y educación",
+      "nit": "800144829"
+    },
+    {
+      "n": 55,
+      "nombre": "Universidad Industrial de Santander",
+      "sector": "Universidades y educación",
+      "nit": "890201213"
+    },
+    {
+      "n": 56,
+      "nombre": "UNAD – Universidad Nacional Abierta y a Distancia",
+      "sector": "Universidades y educación",
+      "nit": "860512780"
+    },
+    {
+      "n": 57,
+      "nombre": "Universidad de Antioquia",
+      "sector": "Universidades y educación",
+      "nit": "890980040"
+    },
+    {
+      "n": 58,
+      "nombre": "Universidad de Cundinamarca",
+      "sector": "Universidades y educación",
+      "nit": "890680062"
+    },
+    {
+      "n": 59,
+      "nombre": "Universidad de Córdoba",
+      "sector": "Universidades y educación",
+      "nit": "891080031"
+    },
+    {
+      "n": 60,
+      "nombre": "Universidad de Manizales",
+      "sector": "Universidades y educación"
+    },
+    {
+      "n": 61,
+      "nombre": "Universidad del Cauca",
+      "sector": "Universidades y educación",
+      "nit": "891500319"
+    },
+    {
+      "n": 62,
+      "nombre": "Universidad del Tolima",
+      "sector": "Universidades y educación",
+      "nit": "890700640"
+    }
+  ]
+}

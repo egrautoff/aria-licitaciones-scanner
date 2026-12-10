@@ -29,6 +29,8 @@
     --cat-nube-bg: #E5EDF1;
     --cat-unspsc: #5B6577;
     --cat-unspsc-bg: #E9EDF0;
+    --cat-seguida: #0E7C6B;
+    --cat-seguida-bg: #E0F2EE;
     --explore: #2E6E8E;
     --explore-bg: #E4EEF3;
     --seguimiento: #6B4E9E;
@@ -67,6 +69,8 @@
       --cat-nube-bg: #1E2B33;
       --cat-unspsc: #97A1AF;
       --cat-unspsc-bg: #232A33;
+      --cat-seguida: #5CC7B2;
+      --cat-seguida-bg: #16302B;
       --explore: #6BAFD1;
       --explore-bg: #1B2E38;
       --seguimiento: #B49AE0;
@@ -104,6 +108,8 @@
     --cat-nube-bg: #1E2B33;
     --cat-unspsc: #97A1AF;
     --cat-unspsc-bg: #232A33;
+    --cat-seguida: #5CC7B2;
+    --cat-seguida-bg: #16302B;
     --explore: #6BAFD1;
     --explore-bg: #1B2E38;
     --seguimiento: #B49AE0;
@@ -217,6 +223,7 @@
   .stat.cat-bi .n { color: var(--cat-bi); }
   .stat.cat-nube .n { color: var(--cat-nube); }
   .stat.cat-unspsc .n { color: var(--cat-unspsc); }
+  .stat.cat-seguida .n { color: var(--cat-seguida); }
   .stat.nuevos { border-color: var(--ink); }
   .stat.destacados { border-color: var(--accent); }
   .stat.destacados .n { color: var(--accent); }
@@ -335,6 +342,7 @@
   .chip[data-cat="Analitica / BI"][aria-pressed="true"] { background: var(--cat-bi); border-color: var(--cat-bi); color: #fff; }
   .chip[data-cat="Nube / Plataforma"][aria-pressed="true"] { background: var(--cat-nube); border-color: var(--cat-nube); color: #fff; }
   .chip[data-cat="Codigo UNSPSC"][aria-pressed="true"] { background: var(--cat-unspsc); border-color: var(--cat-unspsc); color: #fff; }
+  .chip[data-cat="Entidad seguida"][aria-pressed="true"] { background: var(--cat-seguida); border-color: var(--cat-seguida); color: #fff; }
   .chip[data-cat="Otras oportunidades"][aria-pressed="true"] { background: var(--explore); border-color: var(--explore); color: #fff; }
 
   .chip.filtros {
@@ -553,6 +561,7 @@
   .badge.g-bi { background: var(--cat-bi-bg); color: var(--cat-bi); }
   .badge.g-nube { background: var(--cat-nube-bg); color: var(--cat-nube); }
   .badge.g-unspsc { background: var(--cat-unspsc-bg); color: var(--cat-unspsc); }
+  .badge.g-seguida { background: var(--cat-seguida-bg); color: var(--cat-seguida); }
   .badge.cambio {
     background: var(--seguimiento);
     color: #fff;
@@ -1232,6 +1241,28 @@
   .enlace { border: none; background: none; padding: 0; font: inherit; color: var(--ink); text-align: left; cursor: pointer; font-weight: 500; }
   .enlace:hover { color: var(--accent); text-decoration: underline; }
   @media (max-width: 640px) { .merc-dos { grid-template-columns: 1fr; } }
+
+  /* ---------- planes de compra ---------- */
+  .plan-ent { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; margin-bottom: 10px; }
+  .plan-cab {
+    display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; width: 100%; padding: 12px 14px;
+    border: none; background: none; font: inherit; color: var(--ink); text-align: left; cursor: pointer;
+  }
+  .plan-cab:hover .plan-nombre { color: var(--accent); }
+  .plan-cab:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; border-radius: 10px; }
+  .plan-nombre { font-weight: 600; font-size: 14.5px; }
+  .plan-nombre::before { content: "▸ "; color: var(--ink-muted); }
+  .plan-ent.abierta .plan-nombre::before { content: "▾ "; }
+  .plan-meta { color: var(--ink-muted); font-size: 12.5px; }
+  .plan-meta b { color: var(--ink); font-weight: 600; }
+  .plan-ent .tabla-scroll { border: none; border-top: 1px solid var(--line); border-radius: 0 0 10px 10px; }
+  .plan-nuevo { display: inline-block; font-size: 10.5px; font-weight: 700; letter-spacing: .02em; color: #fff; background: var(--accent); border-radius: 4px; padding: 1px 5px; margin-right: 6px; vertical-align: 1px; }
+  .plan-aria { display: inline-block; font-size: 11px; color: var(--cat-ia); border: 1px solid currentColor; border-radius: 4px; padding: 0 5px; margin-right: 6px; }
+  .tabla tr.pasado td { color: var(--ink-muted); opacity: .75; }
+  .plan-cambios { margin: 0; padding-left: 18px; font-size: 13px; }
+  .plan-cambios li { margin: 3px 0; }
+  .plan-sin { columns: 2 260px; margin: 6px 0 0; padding-left: 18px; font-size: 13px; }
+  .plan-sin li { break-inside: avoid; margin: 2px 0; }
 </style>
 
 <div class="wrap">
@@ -1248,6 +1279,7 @@
     <button type="button" role="tab" data-vista="procesos" aria-controls="vista-procesos">Procesos<span class="n" id="n-procesos"></span></button>
     <button type="button" role="tab" data-vista="embudo" aria-controls="vista-embudo">Embudo<span class="n" id="n-embudo"></span></button>
     <button type="button" role="tab" data-vista="anticipados" aria-controls="vista-anticipados">Anticipados<span class="n" id="n-anticipados"></span></button>
+    <button type="button" role="tab" data-vista="planes" aria-controls="vista-planes">Planes<span class="n" id="n-planes"></span></button>
     <button type="button" role="tab" data-vista="mercado" aria-controls="vista-mercado">Mercado</button>
     <button type="button" role="tab" data-vista="config" aria-controls="vista-config">ARIA y búsqueda</button>
   </nav>
@@ -1345,6 +1377,10 @@
     <div id="anticipados"></div>
   </section>
 
+  <section class="vista" id="vista-planes" role="tabpanel" aria-label="Planes de compra" hidden>
+    <div id="planes"></div>
+  </section>
+
   <section class="vista" id="vista-mercado" role="tabpanel" aria-label="Mercado" hidden>
     <div id="mercado"></div>
   </section>
@@ -1424,6 +1460,7 @@ const CAT_CLASS = {
   "Analitica / BI": "g-bi",
   "Nube / Plataforma": "g-nube",
   "Codigo UNSPSC": "g-unspsc",
+  "Entidad seguida": "g-seguida",
 };
 const CAT_STAT_CLASS = {
   "Liferay / Portal": "cat-portal",
@@ -1433,6 +1470,7 @@ const CAT_STAT_CLASS = {
   "Analitica / BI": "cat-bi",
   "Nube / Plataforma": "cat-nube",
   "Codigo UNSPSC": "cat-unspsc",
+  "Entidad seguida": "cat-seguida",
 };
 const CATS = [
   "Liferay / Portal",
@@ -1441,6 +1479,7 @@ const CATS = [
   "Integracion / BUS",
   "IA / Agentes",
   "Nube / Plataforma",
+  "Entidad seguida",
   "Codigo UNSPSC",
 ];
 // ---------- lo que trae el dato del dia ----------
@@ -4238,9 +4277,180 @@ function renderAnticipados() {
     rfiHtml;
 }
 
+// ---------- planes de compra ----------
+// Plan anual de adquisiciones de las entidades que ARIA sigue (config/entidades.json):
+// lineas de TI de la ultima version publicada en SECOP II, con lo nuevo frente a la
+// version anterior. Vive en mercado.json (llave "planes").
+const PLAN = { porVenir: false, novedades: false, abiertas: new Set(), tocadas: false, firma: "" };
+const MES_N = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"];
+
+function renderPlanes() {
+  const host = document.getElementById("planes");
+  if (!host) return;
+  if (MERCADO_ESTADO !== "listo") {
+    host.innerHTML = mercadoEstadoHtml();
+    return;
+  }
+  const pl = MERCADO.planes;
+  if (!pl) {
+    host.innerHTML = `<div class="vacio">Los planes de compra se generan en la próxima actualización del radar.</div>`;
+    return;
+  }
+  const hoy = diaBogota(new Date());
+  const anioHoy = Number(hoy.slice(0, 4));
+  const mesHoy = Number(hoy.slice(5, 7));
+  const hace14 = (() => {
+    const d = new Date(hoy + "T12:00:00");
+    d.setDate(d.getDate() - 14);
+    return d.toISOString().slice(0, 10);
+  })();
+  const pasado = (l) => l.anio < anioHoy || (l.anio === anioHoy && MES_N.indexOf(l.mes) >= 0 && MES_N.indexOf(l.mes) + 1 < mesHoy);
+  const esNueva = (l) => !!l.desde && l.desde >= hace14;
+  const q = norm(MERC.buscar).trim();
+  const ents = new Map((pl.entidades || []).map((e) => [e.n, e]));
+  const lineas = (pl.lineas || []).filter((l) => {
+    if (MERC.aria && !(l.grupos || []).length) return false;
+    if (PLAN.porVenir && pasado(l)) return false;
+    if (PLAN.novedades && !esNueva(l)) return false;
+    if (!q) return true;
+    const e = ents.get(l.n) || {};
+    return [l.desc, e.nombre, e.nombre_secop, l.contacto, l.relacionado].some((t) => norm(t || "").includes(q));
+  });
+  const porEnt = agrupar(lineas, "n")
+    .map(([n, xs]) => ({ e: ents.get(Number(n)) || {}, xs }))
+    .sort(
+      (a, b) =>
+        b.xs.filter(esNueva).length - a.xs.filter(esNueva).length ||
+        b.xs.filter((l) => (l.grupos || []).length).length - a.xs.filter((l) => (l.grupos || []).length).length ||
+        b.xs.reduce((s, l) => s + (l.valor || 0), 0) - a.xs.reduce((s, l) => s + (l.valor || 0), 0),
+    );
+  const filtrando = !!(q || MERC.aria || PLAN.novedades);
+  // Al cambiar un filtro se vuelve a abrir lo que tiene sentido para ese filtro.
+  const firma = [q, MERC.aria, PLAN.porVenir, PLAN.novedades].join("|");
+  if (firma !== PLAN.firma) {
+    PLAN.firma = firma;
+    PLAN.tocadas = false;
+    PLAN.abiertas.clear();
+  }
+  const conPlan = (pl.entidades || []).filter((e) => e.anios && e.anios.length);
+  const cambios = (pl.cambios || []).filter((c) => c.fecha >= hace14);
+  const nuevas = (pl.lineas || []).filter(esNueva).length;
+
+  const fila = (l) => {
+    const nueva = esNueva(l);
+    const mes = l.mes ? l.mes[0].toUpperCase() + l.mes.slice(1) : "—";
+    return (
+      `<tr class="${pasado(l) ? "pasado" : ""}"><td class="fecha"><b>${esc(mes)}</b> ${esc(l.anio)}` +
+      (l.mod ? `<span class="ia-extra">${esc(l.mod)}</span>` : "") +
+      `</td><td>${nueva ? `<span class="plan-nuevo" title="Apareció el ${esc(fmtDiaCorto(l.desde))}">NUEVA</span>` : ""}` +
+      (l.grupos || []).map((g) => `<span class="plan-aria">${esc(g)}</span>`).join("") +
+      `${esc(l.desc)}` +
+      (l.veces ? `<span class="ia-extra">Aparece ${l.veces} veces en el plan</span>` : "") +
+      (l.relacionado ? `<span class="ia-extra">Proceso relacionado: ${esc(l.relacionado)}</span>` : "") +
+      `</td><td class="num">${esc(millones(l.valor))}` +
+      (l.valor_antes !== undefined && l.valor_antes !== null ? `<span class="ia-extra">antes ${esc(millones(l.valor_antes))}</span>` : "") +
+      `</td><td>${esc(l.contacto || "")}` +
+      (l.correo && /^[^\s@<>"]+@[^\s@<>"]+$/.test(l.correo) ? `<span class="ia-extra"><a href="mailto:${esc(l.correo)}">${esc(l.correo)}</a></span>` : "") +
+      (l.telefono ? `<span class="ia-extra">${esc(l.telefono)}</span>` : "") +
+      `</td></tr>`
+    );
+  };
+  const bloqueEnt = ({ e, xs }) => {
+    const abierta = PLAN.tocadas ? PLAN.abiertas.has(e.n) : filtrando || xs.some(esNueva);
+    const aria = xs.filter((l) => (l.grupos || []).length).length;
+    const nv = xs.filter(esNueva).length;
+    const anios = (e.anios || []).map((a) => `plan ${a.anio} v${esc(a.version)} del ${esc(fmtDiaCorto(a.fecha))}`).join(" · ");
+    return (
+      `<div class="plan-ent${abierta ? " abierta" : ""}">` +
+      `<button type="button" class="plan-cab" data-plan-ent="${e.n}" aria-expanded="${abierta}">` +
+      `<span class="plan-nombre">${esc(e.nombre || "")}</span>` +
+      `<span class="plan-meta"><b>${xs.length}</b> línea${xs.length === 1 ? "" : "s"} de TI · ${esc(millones(xs.reduce((s, l) => s + (l.valor || 0), 0)))}` +
+      (aria ? ` · <b>${aria}</b> del portafolio` : "") +
+      (nv ? ` · <b style="color:var(--accent)">${nv} nueva${nv === 1 ? "" : "s"}</b>` : "") +
+      `</span><span class="plan-meta" style="width:100%">${anios}${e.viejo ? " · no respondió hoy, es lo de la vez anterior" : ""}</span></button>` +
+      (abierta
+        ? `<div class="tabla-scroll"><table class="tabla"><thead><tr><th>Mes esperado</th><th>Necesidad</th><th class="num">Valor</th><th>Contacto</th></tr></thead><tbody>` +
+          xs.map(fila).join("") +
+          `</tbody></table></div>`
+        : "") +
+      `</div>`
+    );
+  };
+  const textoCambio = (c) =>
+    c.de === null
+      ? `<b>${esc(c.ent)}</b> publicó su plan ${esc(c.anio)}: ${c.nuevas} línea${c.nuevas === 1 ? "" : "s"} de TI.`
+      : `<b>${esc(c.ent)}</b> actualizó su plan ${esc(c.anio)} (versión ${esc(c.de)} → ${esc(c.a)})` +
+        (c.nuevas || c.quitadas
+          ? `: ${[c.nuevas ? `${c.nuevas} línea${c.nuevas === 1 ? "" : "s"} nueva${c.nuevas === 1 ? "" : "s"} de TI` : "", c.quitadas ? `${c.quitadas} quitada${c.quitadas === 1 ? "" : "s"}` : ""].filter(Boolean).join(", ")}.`
+          : ", sin cambios en TI.");
+  const sinPlan = (pl.entidades || []).filter((e) => e.nit && !(e.anios && e.anios.length));
+  const fuera = (pl.entidades || []).filter((e) => !e.nit);
+  const porSector = agrupar(fuera, "sector");
+
+  host.innerHTML =
+    `<div class="controls">` +
+    `<input type="search" class="merc-buscar" value="${esc(MERC.buscar)}" placeholder="Buscar entidad, necesidad o contacto…" aria-label="Buscar en los planes">` +
+    `<button type="button" class="chip" data-merc-aria aria-pressed="${!MERC.aria}">Todo TI</button>` +
+    `<button type="button" class="chip" data-merc-aria aria-pressed="${MERC.aria}">Solo portafolio ARIA</button>` +
+    `<button type="button" class="chip" data-plan-filtro="porVenir" aria-pressed="${PLAN.porVenir}">Solo lo que viene</button>` +
+    `<button type="button" class="chip" data-plan-filtro="novedades" aria-pressed="${PLAN.novedades}">Solo nuevas</button>` +
+    `</div>` +
+    `<p class="nota" style="margin:0 0 12px">Plan anual de adquisiciones de las ${(pl.entidades || []).length} entidades que ARIA sigue, en su última versión publicada en SECOP II (este año y el próximo, que se publica a más tardar el 31 de enero). Solo líneas de TI; lo que toca el portafolio va marcado. Se revisa todos los días y se marca lo que aparece frente a la versión anterior. Actualizado el ${esc(fmtDate(MERCADO.generado))}.</p>` +
+    `<div class="resumen">` +
+    `<div class="stat"><div class="n">${conPlan.length}<span style="font-size:14px;color:var(--ink-muted)"> de ${(pl.entidades || []).length}</span></div><div class="l">Entidades con plan en SECOP</div></div>` +
+    `<div class="stat"><div class="n">${lineas.length}</div><div class="l">Líneas de TI con el filtro</div></div>` +
+    `<div class="stat"><div class="n">${esc(millones(lineas.reduce((s, l) => s + (l.valor || 0), 0)))}</div><div class="l">Valor planeado</div></div>` +
+    `<div class="stat${nuevas ? " destacados" : ""}"><div class="n">${nuevas}</div><div class="l">Líneas nuevas en 14 días</div></div>` +
+    `</div>` +
+    (cambios.length
+      ? `<section class="grupo"><div class="grupo-cab"><h2>Cambios en los planes<span class="cuenta">${cambios.length}</span></h2><p>Últimos 14 días.</p></div>` +
+        `<ul class="plan-cambios">${cambios.map((c) => `<li>${esc(fmtDiaCorto(c.fecha))} · ${textoCambio(c)}</li>`).join("")}</ul></section>`
+      : "") +
+    `<section class="grupo"><div class="grupo-cab"><h2>Planes por entidad<span class="cuenta">${porEnt.length}</span></h2>` +
+    `<p>Toque una entidad para ver sus líneas. Los meses que ya pasaron van en gris: si la línea no muestra proceso relacionado, puede que la entidad aún no la haya contratado.</p></div>` +
+    (porEnt.length ? porEnt.map(bloqueEnt).join("") : `<div class="vacio">Ninguna línea cumple el filtro.</div>`) +
+    `</section>` +
+    `<section class="grupo"><div class="grupo-cab"><h2>Sin plan en SECOP<span class="cuenta">${sinPlan.length + fuera.length}</span></h2>` +
+    `<p>Para estas hay que revisar su sitio web.</p></div>` +
+    (sinPlan.length
+      ? `<p class="nota" style="margin:4px 0 0"><b>Publican procesos en SECOP II pero no su plan anual</b> (si lo publican, aparece aquí solo):</p><ul class="plan-sin">${sinPlan.map((e) => `<li>${esc(e.nombre)}</li>`).join("")}</ul>`
+      : "") +
+    (fuera.length
+      ? `<p class="nota" style="margin:12px 0 0"><b>No publican en SECOP</b> (organismos internacionales, entidades privadas y de régimen propio):</p>` +
+        porSector.map(([sec, xs]) => `<p class="nota" style="margin:8px 0 0">${esc(sec)}</p><ul class="plan-sin">${xs.map((e) => `<li>${esc(e.nombre)}</li>`).join("")}</ul>`).join("")
+      : "") +
+    `</section>`;
+}
+
+function planesClick(e) {
+  const cab = e.target.closest("[data-plan-ent]");
+  if (cab) {
+    // La primera vez que alguien abre o cierra, se fija lo que se ve en pantalla.
+    if (!PLAN.tocadas) {
+      PLAN.tocadas = true;
+      document.querySelectorAll("#planes .plan-ent.abierta [data-plan-ent]").forEach((b) => PLAN.abiertas.add(Number(b.dataset.planEnt)));
+    }
+    const n = Number(cab.dataset.planEnt);
+    if (PLAN.abiertas.has(n)) PLAN.abiertas.delete(n);
+    else PLAN.abiertas.add(n);
+    renderPlanes();
+    const otra = document.querySelector(`#planes [data-plan-ent="${n}"]`);
+    if (otra) otra.focus();
+    return true;
+  }
+  const f = e.target.closest("[data-plan-filtro]");
+  if (f) {
+    PLAN[f.dataset.planFiltro] = !PLAN[f.dataset.planFiltro];
+    renderPlanes();
+    return true;
+  }
+  return false;
+}
+
 function renderMercadoVistas() {
   if (VISTA === "mercado") renderMercado();
   if (VISTA === "anticipados") renderAnticipados();
+  if (VISTA === "planes") renderPlanes();
 }
 
 // Pestaña Competencia de la ficha: que pasa en la entidad del proceso.
@@ -4252,6 +4462,13 @@ function competenciaHtml(it) {
   const adj = (MERCADO.adjudicaciones || []).filter((a) => mismaEntidad(a.ent, it.entidad));
   const vencen = (MERCADO.vencen || []).filter((c) => mismaEntidad(c.ent, it.entidad));
   const paa = (MERCADO.paa || []).filter((p) => mismaEntidad(p.ent, it.entidad));
+  // Si la entidad esta en la lista que seguimos, su plan completo de TI.
+  const delPlan = MERCADO.planes
+    ? (MERCADO.planes.entidades || [])
+        .filter((e) => e.nombre_secop && mismaEntidad(e.nombre_secop, it.entidad))
+        .flatMap((e) => (MERCADO.planes.lineas || []).filter((l) => l.n === e.n))
+    : [];
+  for (const l of delPlan) if (!paa.some((p) => norm(p.desc) === norm(l.desc))) paa.push(l);
   const grupos = (it.matched_groups || []).filter((g) => g !== "Codigo UNSPSC");
   const delTema = grupos.length ? (MERCADO.adjudicaciones || []).filter((a) => (a.grupos || []).some((g) => grupos.includes(g))) : [];
   const ganadoresTema = agrupar(delTema, "prov")
@@ -4300,6 +4517,7 @@ function competenciaHtml(it) {
 }
 
 function mercadoClick(e) {
+  if (planesClick(e)) return true;
   const b = e.target.closest("[data-merc-aria]");
   if (b) {
     MERC.aria = b.textContent.includes("ARIA");
@@ -4344,7 +4562,7 @@ function mercadoInput(e) {
 // explorar todo (Procesos), trabajar lo escogido (Embudo) y configurar (ARIA).
 // Cada proceso se abre en una ficha lateral con pestañas; las funciones nuevas
 // llegan como pestañas de la ficha o como vistas, sin crecer las filas.
-const VISTAS = ["hoy", "procesos", "embudo", "anticipados", "mercado", "config"];
+const VISTAS = ["hoy", "procesos", "embudo", "anticipados", "planes", "mercado", "config"];
 let VISTA = "hoy";
 try {
   const v = localStorage.getItem("radar.vista");
@@ -4365,7 +4583,7 @@ function mostrarVista(v) {
   try {
     localStorage.setItem("radar.vista", v);
   } catch (e) {}
-  if (v === "mercado" || v === "anticipados") {
+  if (v === "mercado" || v === "anticipados" || v === "planes") {
     cargarMercado();
     renderMercadoVistas();
   }
@@ -4565,6 +4783,11 @@ function renderPestanas() {
   document.getElementById("n-embudo").textContent = SEGUIMIENTO.size ? String(SEGUIMIENTO.size) : "";
   const anticipados = DATA.mercado ? (DATA.mercado.vencen || 0) + (DATA.mercado.paa || 0) : 0;
   document.getElementById("n-anticipados").textContent = anticipados ? String(anticipados) : "";
+  const novPlanes = DATA.mercado && DATA.mercado.planes ? DATA.mercado.planes.novedades_14d || 0 : 0;
+  const nPlanes = document.getElementById("n-planes");
+  nPlanes.textContent = novPlanes ? String(novPlanes) : "";
+  nPlanes.classList.toggle("alerta", novPlanes > 0);
+  nPlanes.title = novPlanes ? "Líneas nuevas de TI en los planes en los últimos 14 días" : "";
 }
 
 // ---------- ficha del proceso ----------

@@ -219,6 +219,219 @@ async function paa() {
   return out.sort((a, b) => a.anio - b.anio || MESES.indexOf(a.mes) - MESES.indexOf(b.mes) || (b.valor || 0) - (a.valor || 0));
 }
 
+// --- Planes de compra de las entidades que seguimos -------------------------
+// La lista vive en config/entidades.json. Para cada entidad con NIT se trae la
+// ultima version de su plan anual (este ano y el siguiente) y se dejan las
+// lineas de TI. Comparando con la corrida anterior se marca lo nuevo: lineas que
+// aparecen, planes que se publican por primera vez y cambios de version. Es lo
+// que habria mostrado meses antes la linea "tipo NotebookLM" del plan 2026 de la
+// UNAD que luego salio como Invitacion Publica 14.
+const ENT = JSON.parse(readFileSync(path.join(raiz, "config/entidades.json"), "utf8"));
+const DIAS_CAMBIOS = 60;
+// Si cambia la lista o el filtro de TI, los planes se recalculan aunque el resto
+// del mercado este fresco.
+const firmaPlanes = () =>
+  JSON.stringify([ENT.entidades.map((e) => [e.n, e.nit || ""]), ENT.unspsc_ti, ENT.palabras_ti, ENT.valor_min, CFG.reglas]);
+
+function lineaTI(desc, unspsc, valor) {
+  const g = grupos(desc, valor);
+  if (g.length) return g;
+  // Solo el codigo principal: las lineas de "equipos varios" traen decenas de
+  // codigos y alguno casi siempre cae en TI.
+  const principal = (String(unspsc || "").match(/\d{8}/) || [])[0] || "";
+  if (principal && ENT.unspsc_ti.some((p) => principal.startsWith(p))) return [];
+  const t = norm(desc);
+  return ENT.palabras_ti.some((p) => tiene(t, p)) ? [] : null;
+}
+
+// El NIT llega a veces con digito de verificacion pegado: se busca por prefijo y
+// se descartan NIT mas largos que ese prefijo mas un digito.
+const nitDe = (e) => `starts_with(nit_entidad, '${e.nit}')`;
+const nitOk = (e, r) => String(r.nit_entidad || "").length <= e.nit.length + 1;
+
+async function planEntidad(e, anios) {
+  const versiones = (
+    await traer("9sue-ezhx", {
+      $select: "nit_entidad,nombre_entidad,annio,version_del_paa,max(fecha_version) as fv,count(*) as n",
+      $where: `${nitDe(e)} AND annio in (${anios.map((a) => `'${a}'`).join(",")})`,
+      $group: "nit_entidad,nombre_entidad,annio,version_del_paa",
+    })
+  ).filter((r) => nitOk(e, r));
+  // Por ano, la version publicada mas reciente (por fecha; el numero es texto).
+  const ultima = new Map();
+  for (const r of versiones) {
+    const a = Number(r.annio);
+    const prev = ultima.get(a);
+    if (!prev || r.fv > prev.fv || (r.fv === prev.fv && Number(r.version_del_paa) > Number(prev.version_del_paa))) ultima.set(a, r);
+  }
+  const anioInfo = [];
+  const lineas = [];
+  let nombreSecop = null;
+  for (const [a, v] of [...ultima].sort((x, y) => x[0] - y[0])) {
+    nombreSecop = v.nombre_entidad;
+    const filas = (
+      await traer(
+        "9sue-ezhx",
+        {
+          $select:
+            "nit_entidad,descripcion,valor_total_esperado,fecha_esperada_de_recepcion,fecha_esperada_de_inicio,modalidad," +
+            "categorias_unspsc,nombre_del_contacto,correo_del_contacto,telefono_del_contacto,procesos_relacionados",
+          $where: `${nitDe(e)} AND annio = '${a}' AND version_del_paa = '${v.version_del_paa}'`,
+        },
+        30000,
+      )
+    ).filter((r) => nitOk(e, r));
+    // Algunas entidades repiten la misma linea (una por dependencia o por
+    // codigo): se deja una sola y se cuenta cuantas veces aparece.
+    const iguales = new Map();
+    let ti = 0;
+    for (const r of filas) {
+      const valor = num(r.valor_total_esperado);
+      const g = lineaTI(r.descripcion, r.categorias_unspsc, valor || 0);
+      if (!g || (!g.length && (valor || 0) < ENT.valor_min)) continue;
+      const igual = `${norm(r.descripcion)}|${valor}|${norm(r.fecha_esperada_de_recepcion)}`;
+      if (iguales.has(igual)) {
+        iguales.get(igual).veces++;
+        continue;
+      }
+      const linea = {
+        anio: a,
+        desc: corto(r.descripcion, 300),
+        valor,
+        mes: (r.fecha_esperada_de_recepcion || "").toLowerCase(),
+        mod: definido(r.modalidad),
+        contacto: definido(r.nombre_del_contacto),
+        correo: definido(r.correo_del_contacto),
+        telefono: definido(r.telefono_del_contacto),
+        relacionado: definido(r.procesos_relacionados),
+        grupos: g,
+        veces: 1,
+      };
+      iguales.set(igual, linea);
+      lineas.push(linea);
+      ti++;
+    }
+    for (const l of iguales.values()) if (l.veces === 1) delete l.veces;
+    anioInfo.push({ anio: a, version: String(v.version_del_paa), fecha: (v.fv || "").slice(0, 10), total: filas.length, ti });
+  }
+  return { nombreSecop, anios: anioInfo, lineas };
+}
+
+async function enParalelo(lista, n, fn) {
+  const out = new Array(lista.length);
+  let i = 0;
+  await Promise.all(
+    Array.from({ length: n }, async () => {
+      while (i < lista.length) {
+        const k = i++;
+        out[k] = await fn(lista[k]);
+      }
+    }),
+  );
+  return out;
+}
+
+async function planes(previo) {
+  const anio = Number(hoy.slice(0, 4));
+  const prev = previo?.planes || null;
+  // Una entidad que no estaba consultada antes (primera corrida o recien
+  // agregada) entra como base: sus lineas no se cuentan como novedad.
+  const prevEnt = new Map((prev?.entidades || []).filter((e) => e.anios).map((e) => [e.n, e]));
+  const prevLin = new Map((prev?.lineas || []).map((l) => [l.clave, l]));
+  const limite = new Date(Date.now() - DIAS_CAMBIOS * 86400000).toISOString().slice(0, 10);
+  const cambios = (prev?.cambios || []).filter((c) => c.fecha >= limite && c.fecha !== hoy);
+  const entidades = [];
+  const lineas = [];
+  let fallas = 0;
+  const resultados = await enParalelo(ENT.entidades, 4, async (e) => {
+    if (!e.nit) return { e };
+    try {
+      return { e, r: await planEntidad(e, [anio, anio + 1]) };
+    } catch (err) {
+      return { e, err };
+    }
+  });
+  for (const { e, r, err } of resultados) {
+    const base = { n: e.n, nombre: e.nombre, sector: e.sector, nit: e.nit || null };
+    if (!e.nit) {
+      entidades.push(base);
+      continue;
+    }
+    if (err) {
+      // Se conserva lo de la vez anterior para no perder la entidad por un timeout.
+      fallas++;
+      console.warn(`  planes: ${e.nombre} fallo (${err.message}); se conserva lo anterior`);
+      const p = prevEnt.get(e.n);
+      entidades.push(p ? { ...p, viejo: true } : { ...base, viejo: true });
+      lineas.push(...(prev?.lineas || []).filter((l) => l.n === e.n));
+      continue;
+    }
+    const conocida = prevEnt.has(e.n);
+    const repetidas = new Map();
+    const nuevasPorAnio = new Map();
+    for (const l of r.lineas) {
+      let clave = `${e.n}|${l.anio}|${norm(l.desc).replace(/[^a-z0-9]/g, "").slice(0, 160)}`;
+      const k = (repetidas.get(clave) || 0) + 1;
+      repetidas.set(clave, k);
+      if (k > 1) clave += `#${k}`;
+      const p = prevLin.get(clave);
+      const desde = p ? p.desde : conocida ? hoy : null;
+      if (desde === hoy) nuevasPorAnio.set(l.anio, (nuevasPorAnio.get(l.anio) || 0) + 1);
+      const valor_antes = p && p.valor !== l.valor ? p.valor : p?.valor_antes;
+      lineas.push({ clave, n: e.n, ...l, desde, ...(valor_antes !== undefined && valor_antes !== l.valor ? { valor_antes } : {}) });
+    }
+    if (conocida) {
+      const antes = new Map((prevEnt.get(e.n).anios || []).map((a) => [a.anio, a.version]));
+      for (const a of r.anios) {
+        if (antes.get(a.anio) === a.version) continue;
+        const vivas = new Set(lineas.filter((l) => l.n === e.n && l.anio === a.anio).map((l) => l.clave));
+        const quitadas = (prev?.lineas || []).filter((l) => l.n === e.n && l.anio === a.anio && !vivas.has(l.clave)).length;
+        cambios.push({
+          n: e.n,
+          ent: e.nombre,
+          anio: a.anio,
+          de: antes.get(a.anio) ?? null,
+          a: a.version,
+          fecha: hoy,
+          nuevas: nuevasPorAnio.get(a.anio) || 0,
+          quitadas,
+        });
+      }
+    }
+    entidades.push({ ...base, nombre_secop: r.nombreSecop, anios: r.anios });
+  }
+  if (fallas === ENT.entidades.filter((e) => e.nit).length) throw new Error("ninguna entidad respondio");
+  lineas.sort(
+    (a, b) => a.n - b.n || a.anio - b.anio || MESES.indexOf(a.mes) - MESES.indexOf(b.mes) || (b.valor || 0) - (a.valor || 0),
+  );
+  cambios.sort((a, b) => (a.fecha < b.fecha ? 1 : a.fecha > b.fecha ? -1 : a.n - b.n));
+  return { firma: firmaPlanes(), dia: hoy, entidades, lineas, cambios };
+}
+
+// Resumen de planes para latest.json: conteos para el tablero y lo nuevo del
+// dia para el correo (que lo muestra solo la primera vez que lo ve).
+function resumenPlanes(pl) {
+  if (!pl) return null;
+  const nombre = new Map(pl.entidades.map((e) => [e.n, e.nombre]));
+  const nuevas = pl.lineas.filter((l) => l.desde === pl.dia);
+  const hace14 = new Date(Date.now() - 14 * 86400000).toISOString().slice(0, 10);
+  return {
+    dia: pl.dia,
+    entidades: pl.entidades.length,
+    con_plan: pl.entidades.filter((e) => e.anios && e.anios.length).length,
+    lineas: pl.lineas.length,
+    novedades_14d: pl.lineas.filter((l) => l.desde && l.desde >= hace14).length,
+    nuevas_hoy: nuevas.length,
+    nuevas: nuevas
+      .sort((a, b) => (b.grupos.length ? 1 : 0) - (a.grupos.length ? 1 : 0) || (b.valor || 0) - (a.valor || 0))
+      .slice(0, 8)
+      .map((l) => ({ ent: nombre.get(l.n), anio: l.anio, mes: l.mes, valor: l.valor, desc: corto(l.desc, 200), aria: l.grupos.length > 0 })),
+    planes_nuevos: pl.cambios
+      .filter((c) => c.fecha === pl.dia && c.de === null)
+      .map((c) => ({ ent: c.ent, anio: c.anio, nuevas: c.nuevas })),
+  };
+}
+
 async function main() {
   let previo = null;
   if (existsSync(salida)) {
@@ -226,18 +439,35 @@ async function main() {
       previo = JSON.parse(readFileSync(salida, "utf8"));
     } catch {}
   }
-  const horas = previo ? (Date.now() - Date.parse(previo.generado)) / 3600000 : Infinity;
+  // "completo" es la ultima vez que se consultaron todas las fuentes; "generado"
+  // cambia tambien cuando solo se recalculan los planes, y es lo que hace que la
+  // rutina vuelva a subir mercado.json al tablero.
+  const ultimaCompleta = previo ? Date.parse(previo.completo || previo.generado) : NaN;
+  const horas = previo ? (Date.now() - ultimaCompleta) / 3600000 : Infinity;
+  const completo = horas >= P.horas_cache || !!process.env.MERCADO_FORZAR;
+  const faltanPlanes = !previo?.planes || previo.planes.firma !== firmaPlanes();
   let mercado = previo;
-  if (horas >= P.horas_cache || process.env.MERCADO_FORZAR) {
-    const resultado = { generado: new Date().toISOString(), parametros: P };
+  if (completo || faltanPlanes) {
+    const ahora = new Date().toISOString();
+    const resultado = completo
+      ? { generado: ahora, completo: ahora, parametros: P }
+      : { ...previo, generado: ahora, completo: previo.completo || previo.generado };
+    const fuentes = [
+      ["adjudicaciones", adjudicaciones],
+      ["vencen", vencen],
+      ["paa", paa],
+      ["planes", planes],
+    ].filter(([llave]) => completo || llave === "planes");
     // Cada fuente por separado: si una falla, se conserva la de la vez anterior.
-    for (const [llave, fn] of [["adjudicaciones", adjudicaciones], ["vencen", vencen], ["paa", paa]]) {
+    for (const [llave, fn] of fuentes) {
       try {
-        resultado[llave] = await fn();
-        console.log(`  ${llave}: ${resultado[llave].length}`);
+        resultado[llave] = await fn(previo);
+        delete resultado[`${llave}_viejo`];
+        const x = resultado[llave];
+        console.log(`  ${llave}: ${Array.isArray(x) ? x.length : `${x.lineas.length} líneas de ${x.entidades.length} entidades`}`);
       } catch (e) {
         console.warn(`  ${llave}: fallo (${e.message}); se conserva lo anterior`);
-        resultado[llave] = previo?.[llave] || [];
+        resultado[llave] = previo?.[llave] || (llave === "planes" ? null : []);
         resultado[`${llave}_viejo`] = true;
       }
     }
@@ -250,18 +480,19 @@ async function main() {
   if (mercado) {
     const datos = JSON.parse(readFileSync(datosPath, "utf8"));
     // En el tablero va solo un resumen; el detalle (mercado.json) se publica como
-    // archivo aparte y la pagina lo descarga al abrir Mercado o Anticipados.
+    // archivo aparte y la pagina lo descarga al abrir Mercado, Anticipados o Planes.
     datos.mercado = {
       generado: mercado.generado,
       adjudicaciones: mercado.adjudicaciones.length,
       vencen: mercado.vencen.length,
       paa: mercado.paa.length,
+      planes: resumenPlanes(mercado.planes),
     };
     writeFileSync(datosPath + ".tmp", JSON.stringify(datos, null, 2));
     renameSync(datosPath + ".tmp", datosPath);
     console.log(
       `Mercado: ${mercado.adjudicaciones.length} adjudicaciones · ${mercado.vencen.length} contratos que vencen · ` +
-        `${mercado.paa.length} líneas del plan anual · ${Math.round(Buffer.byteLength(JSON.stringify(mercado)) / 1024)} KB`,
+        `${mercado.paa.length} líneas del plan anual · ${mercado.planes ? mercado.planes.lineas.length : 0} de planes de entidades seguidas · ${Math.round(Buffer.byteLength(JSON.stringify(mercado)) / 1024)} KB`,
     );
   }
 }

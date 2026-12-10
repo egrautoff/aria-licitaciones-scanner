@@ -179,6 +179,31 @@ inteligencia artificial [desde 100000000]   solo procesos de ese valor o más
 
 Agregar un grupo nuevo exige además tocar `dashboard.html` (tokens `--cat-*` en los tres bloques de tema, `CAT_CLASS`, `CAT_STAT_CLASS`, `CATS`, la regla del chip y la del badge).
 
+## Entidades seguidas en la búsqueda diaria
+
+Las mismas entidades de `config/entidades.json` entran a la búsqueda diaria con la categoría **Entidad seguida**. `fetch-secop.mjs` trae todos sus procesos de la ventana (unos 1.300 en 15 días, en una sola consulta) y:
+
+- a los que ya entraron por palabra clave o código les suma la etiqueta;
+- los demás entran si son de TI (mismo criterio de los planes: regla del radar, código UNSPSC 4323/8111/8116 o `palabras_ti`) y valen `procesos_valor_min` ($50M) o más. Los sondeos de mercado entran sin piso porque casi nunca publican valor.
+
+El 10/12/2026 sumó 15 procesos que el radar no veía (entre ellos la mesa de servicio TIC de la DIAN, $27.768M, y Qlik Sense y ArcGIS de CENS) y etiquetó 24 que ya estaban. Las entidades sin NIT no publican en SECOP: para esas falta una fuente propia.
+
+## Planes de compra (pestaña Planes)
+
+Las entidades que ARIA sigue de cerca están en `config/entidades.json`: 62, sacadas el 10/12/2026 de la carpeta Licitaciones de Outlook (las que llegan marcadas "Portal de Origen: No SECOP"; la hoja original queda fuera del repositorio). Cada día, `mercado.mjs` trae la última versión del plan anual de adquisiciones de cada una (SECOP II, dataset `9sue-ezhx`, este año y el próximo), deja las líneas de TI y las compara con la corrida anterior:
+
+- **Línea nueva**: aparece en el plan y no estaba ayer. Se marca NUEVA en el tablero 14 días y va en el primer correo del día.
+- **Plan publicado**: la entidad sube el plan de un año que no tenía (el del año siguiente llega a más tardar el 31 de enero).
+- **Cambio de versión**: cuántas líneas de TI entraron y salieron; si cambió el valor de una línea, se muestra el anterior.
+
+Una línea cuenta como TI si toca una regla del radar (se marca "portafolio"), si su código UNSPSC principal empieza por 4323, 8111 u 8116, o si su descripción tiene alguna de `palabras_ti`. Las que no tocan el portafolio y valen menos de `valor_min` ($20M) se omiten.
+
+Por qué existe: el plan 2026 de la UNAD ya traía "herramientas de inteligencia artificial avanzada orientadas al análisis documental de tipo NotebookLM", $3.300M para octubre, mucho antes de la Invitación Pública 14.
+
+Para agregar una entidad basta una línea con `nombre`, `sector` y, si publica en SECOP, el `nit` sin dígito de verificación (se busca por prefijo porque SECOP a veces lo trae pegado). Sin NIT, la entidad aparece en "No publican en SECOP". Con NIT pero sin plan, en "Publican procesos pero no su plan"; si algún día lo suben, aparece sola. Cambiar la lista o el filtro hace que los planes se recalculen en la siguiente corrida aunque el resto de Mercado esté fresco; una entidad recién agregada entra como base, sin marcar todo su plan como nuevo.
+
+Estado al 10/12/2026: 21 entidades con plan 2026 en SECOP II, 12 que publican procesos pero no su plan (Fiducoldex, FDN, MinHacienda —su último plan en SECOP es 2025—, Afinia, Aguas de Manizales, Energía de Pereira, EMSA, GEB, SINCHI, U. de Antioquia, U. de Cundinamarca y Colegio Mayor de Cundinamarca —los dos últimos sin plan 2026—) y 29 fuera de SECOP (organismos internacionales, cajas, cámaras de comercio, privadas). Dos nombres llegaron cortados y quedaron sin NIT: "Sociedad de Acueducto Al…" y "Empresa de Telecomunicaciones…".
+
 ## Ajustes
 
 Para cambiar las palabras clave, edita el arreglo `RULES` en `scripts/fetch-secop.mjs`. Los procesos con valor >= $1.000 millones que coincidan con una palabra clave "fuerte" se marcan `destacado: true` --- ajustable con `DESTACADO_VALOR_MIN` y el flag `weak` de cada regla.

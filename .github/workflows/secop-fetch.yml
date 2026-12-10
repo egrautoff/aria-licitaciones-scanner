@@ -93,10 +93,12 @@ jobs:
       # que vencen y plan anual de adquisiciones. Consulta SECOP una vez al dia;
       # las demas corridas reutilizan data/mercado.json. Si falla, el tablero
       # sigue con lo de la vez anterior.
+      # Tambien los planes de compra de las entidades de config/entidades.json
+      # (unas 35 consultas mas, 2 a 3 minutos).
       - name: Mercado y anticipados
         if: steps.guardia.outputs.saltar != 'si'
         continue-on-error: true
-        timeout-minutes: 15
+        timeout-minutes: 25
         run: node scripts/mercado.mjs
 
       - name: Commit updated data

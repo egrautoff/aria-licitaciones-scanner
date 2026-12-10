@@ -30,6 +30,14 @@ const RULES = CFG.reglas.map((r) => ({
 }));
 const SECOP_ATRASO_AVISO_HORAS = CFG.secop_atraso_aviso_horas || 84;
 
+// Entidades que ARIA sigue de cerca (config/entidades.json, las mismas de la
+// pestana Planes). Sus procesos de TI entran al radar aunque no usen las
+// palabras clave: la mayoria contrata por regimen especial con redacciones que
+// las reglas no tocan (Fiduprevisora: 167 procesos en 60 dias, 5 en el radar).
+const ENT = JSON.parse(readFileSync(new URL("../config/entidades.json", import.meta.url), "utf8"));
+const SEGUIDAS = ENT.entidades.filter((e) => e.nit);
+const SEGUIDA_GRUPO = "Entidad seguida";
+
 function norm(s) {
   return (s || "")
     .normalize("NFD")
@@ -156,6 +164,41 @@ async function fetchCorteSecop() {
   } catch (err) {
     console.warn(`Aviso: no se pudo consultar el corte de SECOP (${err.message}).`);
     return { secop_corte: null, secop_atraso_horas: null, secop_atrasado: false };
+  }
+}
+
+// Misma definicion de "TI" que los planes de compra (mercado.mjs).
+function esTI(row) {
+  const t = norm(`${row.nombre_del_procedimiento || ""} ${row.descripci_n_del_procedimiento || ""}`);
+  if (matchRules(t, row.precio_base ? Number(row.precio_base) : 0).length) return true;
+  const codigo = String(row.codigo_principal_de_categoria || "").replace(/\D/g, "");
+  if (ENT.unspsc_ti.some((p) => codigo.startsWith(p))) return true;
+  return ENT.palabras_ti.some((p) => hasPhrase(t, p));
+}
+
+// El NIT a veces llega con el digito de verificacion pegado: se compara por prefijo.
+function entidadSeguida(row) {
+  const nit = String(row.nit_entidad || "");
+  return SEGUIDAS.find((e) => nit.startsWith(e.nit) && nit.length <= e.nit.length + 1) || null;
+}
+
+// Todos los procesos de las entidades seguidas en la ventana: unos 1.300 en 15
+// dias, una sola consulta.
+async function fetchSeguidas() {
+  if (!SEGUIDAS.length) return [];
+  const since = new Date(Date.now() - WINDOW_DAYS * 24 * 60 * 60 * 1000).toISOString().slice(0, 19);
+  const params = new URLSearchParams({
+    "$where": `fecha_de_publicacion_del >= '${since}' AND (${SEGUIDAS.map((e) => `starts_with(nit_entidad,'${e.nit}')`).join(" OR ")})`,
+    "$order": "fecha_de_publicacion_del DESC",
+    "$limit": "10000",
+  });
+  try {
+    const res = await fetch(`${DATASET_URL}?${params.toString()}`, { signal: AbortSignal.timeout(240000) });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    return await res.json();
+  } catch (err) {
+    console.warn(`Aviso: no se pudieron traer los procesos de las entidades seguidas (${err.message}).`);
+    return [];
   }
 }
 
@@ -308,6 +351,37 @@ async function main() {
     items.push(toItem(row, [{ group: "Codigo UNSPSC", keyword: fam.nombre, weak: true }]));
   }
 
+  // Tercera pasada: entidades seguidas. Lo que ya entro se etiqueta; lo demas
+  // entra si es de TI y pasa el piso (los sondeos de mercado, sin piso).
+  const filasSeguidas = await fetchSeguidas();
+  const porId = new Map(items.map((it) => [it.id_proceso, it]));
+  let seguidasNuevas = 0;
+  for (const row of filasSeguidas) {
+    const id = row.id_del_proceso || row.referencia_del_proceso;
+    const e = entidadSeguida(row);
+    if (!id || !e) continue;
+    const ya = porId.get(id);
+    if (ya) {
+      if (!ya.matched_groups.includes(SEGUIDA_GRUPO)) ya.matched_groups.push(SEGUIDA_GRUPO);
+      ya.entidad_seguida = e.nombre;
+      continue;
+    }
+    const valor = row.precio_base ? Number(row.precio_base) : 0;
+    // Si toca una regla y la busqueda por texto no lo trajo, entra con sus grupos.
+    const reglas = matchRules(`${row.nombre_del_procedimiento || ""} ${row.descripci_n_del_procedimiento || ""}`, valor);
+    if (!reglas.length) {
+      if (!esTI(row)) continue;
+      const rfi = /solicitud de informaci/i.test(row.modalidad_de_contratacion || "");
+      if (!rfi && valor < (ENT.procesos_valor_min || 0)) continue;
+    }
+    const it = toItem(row, [...reglas, { group: SEGUIDA_GRUPO, keyword: e.nombre, weak: true }]);
+    it.entidad_seguida = e.nombre;
+    seen.add(id);
+    porId.set(id, it);
+    items.push(it);
+    seguidasNuevas++;
+  }
+
   items.sort((a, b) => (b.fecha_publicacion || "").localeCompare(a.fecha_publicacion || ""));
 
   // Segunda red, mas amplia: procesos que NO calzaron con RULES pero tocan
@@ -349,7 +423,7 @@ async function main() {
     window_days: WINDOW_DAYS,
     source_dataset: "datos.gov.co / p6dx-8zbt (SECOP II)",
     ...corte,
-    total_scanned: coreById.size + broadById.size + porUnspsc.size,
+    total_scanned: coreById.size + broadById.size + porUnspsc.size + filasSeguidas.length,
     total_matched: items.length,
     total_destacados: items.filter((it) => it.destacado).length,
     total_nuevos,
@@ -376,7 +450,8 @@ async function main() {
       (corte.secop_atrasado ? " --- MAS DE LO NORMAL" : ""),
   );
   console.log(
-    `Escaneados: ${output.total_scanned} | Coinciden: ${items.length} (${total_nuevos} nuevos) | Exploratorios: ${candidatos_exploratorios.length}`,
+    `Escaneados: ${output.total_scanned} | Coinciden: ${items.length} (${total_nuevos} nuevos) | Exploratorios: ${candidatos_exploratorios.length}` +
+      ` | Entidades seguidas: ${filasSeguidas.length} procesos, ${seguidasNuevas} de TI sumados`,
   );
 }
 

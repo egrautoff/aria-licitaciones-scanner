@@ -101,6 +101,32 @@ const lineaCorte = !corte
     ? `<p style="color:#b00020"><b>Atención: SECOP no ha actualizado sus datos abiertos.</b> Lo más reciente que hay es del ${esc(corte)} (hora Colombia), hace ${Math.round(d.secop_atraso_horas / 24)} días; lo normal son 2 a 3. Los procesos publicados después todavía no aparecen en el radar.</p>`
     : `<p style="color:#666">Datos de SECOP II hasta el ${esc(corte)} (hora Colombia). SECOP los publica con 2 a 3 días de atraso.</p>`;
 
+// Planes de compra de las entidades que seguimos (mercado.mjs). Se calculan una
+// vez al dia: lo nuevo va solo en el primer correo que lo ve, no en los dos.
+const pl = d.mercado && d.mercado.planes;
+const plAntes = antes.mercado && antes.mercado.planes;
+const mesAnio = (l) => `${l.mes ? l.mes[0].toUpperCase() + l.mes.slice(1) : "Sin mes"} ${l.anio}`;
+const bloquePlanes =
+  pl && (!plAntes || plAntes.dia !== pl.dia) && (pl.nuevas_hoy || (pl.planes_nuevos || []).length)
+    ? `<p style="margin-top:18px"><b>Planes de compra de las entidades que seguimos</b></p>` +
+      ((pl.planes_nuevos || []).length
+        ? `<ul>${pl.planes_nuevos.map((x) => `<li>${esc(x.ent)} publicó su plan ${esc(x.anio)}: ${x.nuevas} línea${x.nuevas === 1 ? "" : "s"} de TI.</li>`).join("")}</ul>`
+        : "") +
+      (pl.nuevas_hoy
+        ? `<p>${pl.nuevas_hoy} línea${pl.nuevas_hoy === 1 ? " nueva" : "s nuevas"} de TI en sus planes${pl.nuevas_hoy > pl.nuevas.length ? `; estas son las ${pl.nuevas.length} principales` : ""}:</p>` +
+          `<table border="1" cellpadding="6" cellspacing="0" style="border-collapse:collapse;border-color:#ddd;font-size:12px"><tr>${["Entidad", "Necesidad", "Mes esperado", "Valor"].map(th).join("")}</tr>` +
+          pl.nuevas
+            .map(
+              (l) =>
+                `<tr><td ${td}>${esc(l.ent)}</td><td ${td}>${l.aria ? "<b>[Portafolio]</b> " : ""}${esc(l.desc)}</td>` +
+                `<td ${td} nowrap>${esc(mesAnio(l))}</td><td ${td} nowrap>${cop(l.valor)}</td></tr>`,
+            )
+            .join("") +
+          `</table>`
+        : "") +
+      `<p>El plan completo de cada entidad está en la pestaña Planes del tablero.</p>`
+    : "";
+
 const cuerpo =
   `<div style="font-family:Arial,sans-serif;font-size:13px;color:#222">` +
   `<p>Radar SECOP · dato del ${esc(d.dia)}</p>${lineaCorte}<p>${intro}</p>` +
@@ -109,11 +135,13 @@ const cuerpo =
       elegidos.map(fila).join("") +
       `</table>`
     : "") +
+  bloquePlanes +
   `<p>El detalle de todos los procesos (${d.items.length} en el radar) está en el tablero: <a href="${TABLERO}">${TABLERO}</a></p></div>`;
 
 fs.writeFileSync(salida, cuerpo);
 console.log(
   `ASUNTO: Radar SECOP ${d.dia}: ${elegidos.length} relevantes de ${nuevos.length} nuevos` +
+    (bloquePlanes && pl.nuevas_hoy ? ` · ${pl.nuevas_hoy} línea${pl.nuevas_hoy === 1 ? "" : "s"} nueva${pl.nuevas_hoy === 1 ? "" : "s"} en planes` : "") +
     (d.secop_atrasado ? " (SECOP sin actualizar)" : ""),
 );
 console.log(`OK: ${elegidos.length} procesos en el correo, ${cuerpo.length} caracteres.`);
