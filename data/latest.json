@@ -1,17 +1,396 @@
 {
-  "generated_at": "2026-12-11T20:01:38.935Z",
-  "dia": "2026-12-11",
+  "generated_at": "2026-12-12T06:38:44.829Z",
+  "dia": "2026-12-12",
   "window_days": 15,
   "source_dataset": "datos.gov.co / p6dx-8zbt (SECOP II)",
-  "secop_corte": "2026-12-08T14:49:32",
-  "secop_atraso_horas": 72,
+  "secop_corte": "2026-12-09T15:00:42",
+  "secop_atraso_horas": 59,
   "secop_atrasado": false,
   "secop_atraso_aviso_horas": 84,
-  "total_scanned": 2892,
-  "total_matched": 235,
+  "total_scanned": 2971,
+  "total_matched": 241,
   "total_destacados": 2,
-  "total_nuevos": 5,
+  "total_nuevos": 16,
   "items": [
+    {
+      "id_proceso": "CO1.REQ.11492697",
+      "fuente": "SECOP II",
+      "entidad": "AEROPUERTO INTERNACIONAL MATECAÑA",
+      "unspsc": "V1.43232304",
+      "id_portafolio": "CO1.BDOS.11246587",
+      "fecha_cierre": "2026-12-15T08:00:00.000",
+      "lotes": 0,
+      "fecha_publicacion": "2026-12-09T13:33:23.856",
+      "descripcion": "RENOVACIÓN Y ADMINISTRACIÓN GESTIONADA DEL SISTEMA DE ANALÍTICA DE DATOS DEL AEROPUERTO INTERNACIONAL MATECAÑA CON INFRAESTRUCTURA EN LA NUBE,\nINCLUYENDO EL MANTENIMIENTO Y SOPORTE TÉCNICO",
+      "valor": 116349953,
+      "estado": "Borrador",
+      "modalidad": "Selección Abreviada de Menor Cuantía",
+      "url": "https://community.secop.gov.co/STS/Users/Login/Index",
+      "matched_groups": [
+        "Codigo UNSPSC"
+      ],
+      "matched_keywords": [
+        "43.23 software"
+      ],
+      "destacado": false,
+      "primera_vez_visto": "2026-12-12",
+      "dias_en_radar": 1,
+      "es_nuevo": true
+    },
+    {
+      "id_proceso": "CO1.REQ.11492361",
+      "fuente": "SECOP II",
+      "entidad": "ALCALDIA  MUNICIPIO DE IBAGUE*",
+      "unspsc": "V1.80141604",
+      "id_portafolio": "CO1.BDOS.11284473",
+      "fecha_cierre": "2026-12-14T09:00:00.000",
+      "lotes": 0,
+      "fecha_publicacion": "2026-12-09T13:03:23.669",
+      "descripcion": "CONTRATAR LA PRESTACIÓN DE SERVICIOS PARA DESARROLLAR LA MARCA Y EL SITIO WEB BILINGUE ELABORAR EL DOSSIER INSTITUCIONAL Y LA\nPRESENTACIÓN PARA ALIADOS, Y PRODUCIR Y PUBLICAR CONTENIDOS DIGITALES DE LA INICIATIVA  MODA SOSTENIBLE IBAGUE 2027 CON EL FIN DE\nAPOYAR LA PROMOCIÓN Y LOS PROCESOS DE INTERNACIONALIZACIÓN DEL SECTOR MODA LOCAL,EN EL MARCO DE LA POLÍTICA PÚBLICA DE\nDESARROLLO ECONÓMICO DEL MUNICIPIO DE IBAGUÉ.",
+      "valor": 40000000,
+      "estado": "Borrador",
+      "modalidad": "Mínima cuantía",
+      "url": "https://community.secop.gov.co/STS/Users/Login/Index",
+      "matched_groups": [
+        "Liferay / Portal"
+      ],
+      "matched_keywords": [
+        "sitio web + desarrollo"
+      ],
+      "destacado": false,
+      "primera_vez_visto": "2026-12-12",
+      "dias_en_radar": 1,
+      "es_nuevo": true
+    },
+    {
+      "id_proceso": "CO1.REQ.11492229",
+      "fuente": "SECOP II",
+      "entidad": "SECRETARIA DISTRITAL DE HACIENDA",
+      "unspsc": "V1.80161504",
+      "id_portafolio": "CO1.BDOS.11298523",
+      "fecha_cierre": null,
+      "lotes": 0,
+      "fecha_publicacion": "2026-12-09T11:48:32.086",
+      "descripcion": "Prestar los servicios profesionales especializados para la migración de la información del portal web institucional desde el CMS Prontus hacia Drupal. Incluyendo el saneamiento de los datos, el traslado de contenidos, taxonomías, usuarios y multimedia, las redirecciones 301, la validación, las  pruebas, la puesta en producción y el acompañamiento técnico posterior",
+      "valor": 7457745,
+      "estado": "Seleccionado",
+      "modalidad": "Contratación directa",
+      "url": "https://community.secop.gov.co/STS/Users/Login/Index",
+      "matched_groups": [
+        "Liferay / Portal"
+      ],
+      "matched_keywords": [
+        "portal web + migracion"
+      ],
+      "destacado": false,
+      "primera_vez_visto": "2026-12-12",
+      "dias_en_radar": 1,
+      "es_nuevo": true
+    },
+    {
+      "id_proceso": "CO1.REQ.11492344",
+      "fuente": "SECOP II",
+      "entidad": "COMISIÓN DE REGULACIÓN DE COMUNICACIONES",
+      "unspsc": "V1.81112106",
+      "id_portafolio": "CO1.BDOS.11298604",
+      "fecha_cierre": null,
+      "lotes": 0,
+      "fecha_publicacion": "2026-12-09T11:24:33.367",
+      "descripcion": "CONTRATAR LA SUSCRIPCIÓN A LA PLATAFORMA ONLINE MEDIA ESSENTIALS PARA ACCEDER A LA INFORMACIÓN DEL CONSUMO DEL SECTOR AUDIOVISUAL EN COLOMBIA A TRAVÉS DE TELEVISIÓN POR SUSCRIPCIÓN Y PLATAFORMAS OTT.",
+      "valor": 246615600,
+      "estado": "Seleccionado",
+      "modalidad": "Contratación directa",
+      "url": "https://community.secop.gov.co/STS/Users/Login/Index",
+      "matched_groups": [
+        "Codigo UNSPSC"
+      ],
+      "matched_keywords": [
+        "81.11 servicios informaticos"
+      ],
+      "destacado": false,
+      "primera_vez_visto": "2026-12-12",
+      "dias_en_radar": 1,
+      "es_nuevo": true
+    },
+    {
+      "id_proceso": "CO1.REQ.11488437",
+      "fuente": "SECOP II",
+      "entidad": "SENA SECRETARIA GENERAL",
+      "unspsc": "V1.80111600",
+      "id_portafolio": "CO1.BDOS.11295102",
+      "fecha_cierre": null,
+      "lotes": 0,
+      "fecha_publicacion": "2026-12-09T10:33:10.151",
+      "descripcion": "Prestación de los servicios profesionales de administración, operación y soporte de infraestructura tecnológica en Oracle Cloud Infrastructure (OCI) y Azure, realizando el aprovisionamiento, configuración, mantenimiento preventivo y correctivo.",
+      "valor": 6600000,
+      "estado": "Seleccionado",
+      "modalidad": "Contratación directa",
+      "url": "https://community.secop.gov.co/STS/Users/Login/Index",
+      "matched_groups": [
+        "Nube / Plataforma"
+      ],
+      "matched_keywords": [
+        "azure"
+      ],
+      "destacado": false,
+      "primera_vez_visto": "2026-12-12",
+      "dias_en_radar": 1,
+      "es_nuevo": true
+    },
+    {
+      "id_proceso": "CO1.REQ.11492135",
+      "fuente": "SECOP II",
+      "entidad": "EMPRESA DE TRANSPORTE MASIVO DEL VALLE DE ABURRA LTDA",
+      "unspsc": "V1.81112217",
+      "id_portafolio": "CO1.BDOS.11298619",
+      "fecha_cierre": null,
+      "lotes": 0,
+      "fecha_publicacion": "2026-12-09T10:25:49.228",
+      "descripcion": "Renovación de la suscripción a datahub (portal de reportes power bi), bajo la modalidad de software como servicio (saas), para acceder, publicar, administrar y consultar reportes e informes de power bi a través de un portal web personalizado.",
+      "valor": 42742857,
+      "estado": "Publicado",
+      "modalidad": "Contratación régimen especial",
+      "url": "https://community.secop.gov.co/STS/Users/Login/Index",
+      "matched_groups": [
+        "Liferay / Portal",
+        "Entidad seguida"
+      ],
+      "matched_keywords": [
+        "portal web + suscripcion"
+      ],
+      "destacado": false,
+      "entidad_seguida": "Metro de Medellín",
+      "primera_vez_visto": "2026-12-12",
+      "dias_en_radar": 1,
+      "es_nuevo": true
+    },
+    {
+      "id_proceso": "CO1.REQ.11491965",
+      "fuente": "SECOP II",
+      "entidad": "HOSPITAL SAN JUAN BOSCO",
+      "unspsc": "V1.80101500",
+      "id_portafolio": "CO1.BDOS.11298158",
+      "fecha_cierre": null,
+      "lotes": 0,
+      "fecha_publicacion": "2026-12-09T09:32:03.647",
+      "descripcion": "CONTRATO DE PRESTACION OE SERVICIOS PARA LA IMPLEMENTACION DEL SISTEMA DE INFORMACION ATLAS ERP, ORIENTADO A CENTRALIZAR EN UNA SOLA PLATAFORMA WEB LA GESTION OE LA CONTRATACION PUBLICA,\nEL INVENTARIO TECNOLOGICO, LA MESA DE AYUDA, LOS PROCESOS JURIDICOS",
+      "valor": 30000000,
+      "estado": "Publicado",
+      "modalidad": "Contratación régimen especial",
+      "url": "https://community.secop.gov.co/STS/Users/Login/Index",
+      "matched_groups": [
+        "Desarrollo / Fabrica"
+      ],
+      "matched_keywords": [
+        "mesa de ayuda"
+      ],
+      "destacado": false,
+      "primera_vez_visto": "2026-12-12",
+      "dias_en_radar": 1,
+      "es_nuevo": true
+    },
+    {
+      "id_proceso": "CO1.REQ.11491952",
+      "fuente": "SECOP II",
+      "entidad": "EMPRESA DE ACUEDUCTO Y ALCANTARILLADO DE BOGOTÁ - E.S.P.",
+      "unspsc": "V1.81112200",
+      "id_portafolio": "CO1.BDOS.11298371",
+      "fecha_cierre": null,
+      "lotes": 0,
+      "fecha_publicacion": "2026-12-09T09:19:15.185",
+      "descripcion": "SOPORTE Y MANTENIMIENTO DEL COMPONENTE SCADA OPEN ENTERPRISE",
+      "valor": 109467762,
+      "estado": "Publicado",
+      "modalidad": "Contratación régimen especial",
+      "url": "https://community.secop.gov.co/STS/Users/Login/Index",
+      "matched_groups": [
+        "Codigo UNSPSC"
+      ],
+      "matched_keywords": [
+        "81.11 servicios informaticos"
+      ],
+      "destacado": false,
+      "primera_vez_visto": "2026-12-12",
+      "dias_en_radar": 1,
+      "es_nuevo": true
+    },
+    {
+      "id_proceso": "CO1.REQ.11491810",
+      "fuente": "SECOP II",
+      "entidad": "MINISTERIO DE IGUALDAD Y EQUIDAD, EN LIQUIDACION",
+      "unspsc": "V1.43232200",
+      "id_portafolio": "CO1.BDOS.11298008",
+      "fecha_cierre": null,
+      "lotes": 0,
+      "fecha_publicacion": "2026-12-09T08:10:16.839",
+      "descripcion": "Prestar el servicio de renovación del licenciamiento del Sistema de Gestión Documental Electrónica de Archivo (SGDEA) bajo la modalidad Software as a Service (SaaS), incluyendo los servicios de actualización, soporte técnico y mantenimiento de la solución actualmente implementada, con el propósito de garantizar la continuidad de la gestión documental, la preservación, trazabilidad, consulta y administración de la información institucional requerida para el cumplimiento de las funciones",
+      "valor": 724710000,
+      "estado": "Seleccionado",
+      "modalidad": "Contratación directa",
+      "url": "https://community.secop.gov.co/STS/Users/Login/Index",
+      "matched_groups": [
+        "Codigo UNSPSC"
+      ],
+      "matched_keywords": [
+        "43.23 software"
+      ],
+      "destacado": false,
+      "primera_vez_visto": "2026-12-12",
+      "dias_en_radar": 1,
+      "es_nuevo": true
+    },
+    {
+      "id_proceso": "CO1.REQ.11477975",
+      "fuente": "SECOP II",
+      "entidad": "ALCALDIA LOCAL DE USAQUEN",
+      "unspsc": "V1.80111600",
+      "id_portafolio": "CO1.BDOS.11285211",
+      "fecha_cierre": null,
+      "lotes": 0,
+      "fecha_publicacion": "2026-12-09T07:31:14.214",
+      "descripcion": "PRESTAR SERVICIOS DE APOYO LOGÍSTICO Y\nOPERATIVO A LA ALCALDÍA LOCAL DE USAQUÉN PARA LA EFICIENTE IMPLEMENTACIÓN DE LOS PROCESOS,\nESTRATEGIAS Y ACTIVIDADES RELACIONADOS CON LA SEGURIDAD Y CONVIVENCIA. EL APOYO INCLUIRÁ,\nPERO NO SE LIMITARÁ A, LA GESTIÓN DE INFORMACIÓN, EL SOPORTE DIRECTO A OPERATIVOS, EL\nACOMPAÑAMIENTO TERRITORIAL, EL SEGUIMIENTO A REQUERIMIENTOS CIUDADANOS Y EL APOYO EN LA\nEJECUCIÓN DE LOS PROYECTOS DEL PLAN DE DESARROLLO LOCAL EN LA MATERIA.",
+      "valor": 5200000,
+      "estado": "Seleccionado",
+      "modalidad": "Contratación directa",
+      "url": "https://community.secop.gov.co/STS/Users/Login/Index",
+      "matched_groups": [
+        "Desarrollo / Fabrica"
+      ],
+      "matched_keywords": [
+        "desarrollo + implementacion + soporte"
+      ],
+      "destacado": false,
+      "primera_vez_visto": "2026-12-12",
+      "dias_en_radar": 1,
+      "es_nuevo": true
+    },
+    {
+      "id_proceso": "CO1.REQ.11487688",
+      "fuente": "SECOP II",
+      "entidad": "ALCALDIA LOCAL DE ENGATIVÁ",
+      "unspsc": "V1.43231512",
+      "id_portafolio": "CO1.BDOS.11294712",
+      "fecha_cierre": "2026-12-23T09:00:00.000",
+      "lotes": 0,
+      "fecha_publicacion": "2026-12-08T23:27:56.589",
+      "descripcion": "ADQUISICION Y ENTREGA DE COMPUTADORES DE ESCRITORIO  PORTATILES Y PERIFERICOS, PARA LA ALCALDIA LOCAL DE ENGATIVÁ",
+      "valor": 1185158659,
+      "estado": "Publicado",
+      "modalidad": "Selección abreviada subasta inversa",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11343552",
+      "matched_groups": [
+        "Codigo UNSPSC"
+      ],
+      "matched_keywords": [
+        "43.23 software"
+      ],
+      "destacado": false,
+      "primera_vez_visto": "2026-12-12",
+      "dias_en_radar": 1,
+      "es_nuevo": true
+    },
+    {
+      "id_proceso": "CO1.REQ.11491307",
+      "fuente": "SECOP II",
+      "entidad": "HOSPITAL MILITAR CENTRAL",
+      "unspsc": "V1.43232600",
+      "id_portafolio": "CO1.BDOS.11159255",
+      "fecha_cierre": "2026-12-09T16:00:00.000",
+      "lotes": 0,
+      "fecha_publicacion": "2026-12-08T18:53:54.678",
+      "descripcion": "ADQUISICIÓN SERVICIO DE GESTIÓN Y OPERACIÓN (CRÉDITOS), RENOVACIÓN DE GARANTÍA, Y SERVICIOS DE SOPORTE TÉCNICO PARA EQUIPOS DE COMUNICACIÓN WIFI DE LA RED INALÁMBRICA DEL HOSPITAL MILITAR CENTRAL",
+      "valor": 148902656,
+      "estado": "Publicado",
+      "modalidad": "Selección Abreviada de Menor Cuantía",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11343291",
+      "matched_groups": [
+        "Codigo UNSPSC"
+      ],
+      "matched_keywords": [
+        "43.23 software"
+      ],
+      "destacado": false,
+      "primera_vez_visto": "2026-12-12",
+      "dias_en_radar": 1,
+      "es_nuevo": true
+    },
+    {
+      "id_proceso": "CO1.REQ.11491209",
+      "fuente": "SECOP II",
+      "entidad": "Central Hidoreléctrica de Caldas S.A E.S.P BIC",
+      "unspsc": "V1.81112501",
+      "id_portafolio": "CO1.BDOS.11297382",
+      "fecha_cierre": null,
+      "lotes": 0,
+      "fecha_publicacion": "2026-12-08T18:44:37.248",
+      "descripcion": "No definido",
+      "valor": 856182292,
+      "estado": "Publicado",
+      "modalidad": "Contratación régimen especial",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11343503",
+      "matched_groups": [
+        "Codigo UNSPSC",
+        "Entidad seguida"
+      ],
+      "matched_keywords": [
+        "81.11 servicios informaticos"
+      ],
+      "destacado": false,
+      "entidad_seguida": "CHEC – Central Hidroeléctrica de Caldas",
+      "primera_vez_visto": "2026-12-12",
+      "dias_en_radar": 1,
+      "es_nuevo": true
+    },
+    {
+      "id_proceso": "CO1.REQ.11490984",
+      "fuente": "SECOP II",
+      "entidad": "CORPORACION AUTONOMA REGIONAL DE LAS CUENCAS DE LOS RIOS NEGRO - NARE",
+      "unspsc": "V1.81111700",
+      "id_portafolio": "CO1.BDOS.11297365",
+      "fecha_cierre": null,
+      "lotes": 0,
+      "fecha_publicacion": "2026-12-08T17:36:00.007",
+      "descripcion": "Actualización de coberturas del suelo y análisis multitemporal que permita identificar, comparar y realizar el seguimiento a los cambios ecosistémicos en la jurisdicción de CORNARE mediante modelos de Inteligencia Artificial para el periodo comprendido entre los años 2017 a 2024",
+      "valor": 500000000,
+      "estado": "Seleccionado",
+      "modalidad": "Contratación directa",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11343314",
+      "matched_groups": [
+        "IA / Agentes"
+      ],
+      "matched_keywords": [
+        "inteligencia artificial"
+      ],
+      "destacado": false,
+      "primera_vez_visto": "2026-12-12",
+      "dias_en_radar": 1,
+      "es_nuevo": true
+    },
+    {
+      "id_proceso": "CO1.REQ.11472556",
+      "fuente": "SECOP II",
+      "entidad": "DIRECCIÓN GENERAL DE SANIDAD MILITAR+",
+      "unspsc": "V1.81112501",
+      "id_portafolio": "CO1.BDOS.11279093",
+      "fecha_cierre": "2026-12-09T17:00:00.000",
+      "lotes": 0,
+      "fecha_publicacion": "2026-12-04T16:23:35.908",
+      "descripcion": "PRESTACIÓN DE LOS SERVICIOS DE SOPORTE TÉCNICO ESPECIALIZADO Y MANTENIMIENTO DE LA PLATAFORMA DE TELEFONÍA MARCA NEC MODELO UNIVERGE 3C PARA LA DIRECCION GENERAL DE SANIDAD MILITAR",
+      "valor": 150748271,
+      "estado": "Publicado",
+      "modalidad": "Contratación Directa (con ofertas)",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11333102",
+      "matched_groups": [
+        "Codigo UNSPSC"
+      ],
+      "matched_keywords": [
+        "81.11 servicios informaticos"
+      ],
+      "destacado": false,
+      "primera_vez_visto": "2026-12-12",
+      "dias_en_radar": 1,
+      "es_nuevo": true
+    },
     {
       "id_proceso": "CO1.REQ.11477196",
       "fuente": "SECOP II",
@@ -34,7 +413,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -59,7 +438,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -86,7 +465,7 @@
       "destacado": false,
       "entidad_seguida": "Financiera de Desarrollo Nacional",
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -111,7 +490,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -136,7 +515,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -161,8 +540,8 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-11",
-      "dias_en_radar": 1,
-      "es_nuevo": true
+      "dias_en_radar": 2,
+      "es_nuevo": false
     },
     {
       "id_proceso": "CO1.REQ.11474935",
@@ -186,7 +565,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -211,7 +590,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -236,7 +615,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -262,7 +641,7 @@
       "destacado": false,
       "entidad_seguida": "Grupo Energía Bogotá",
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -287,7 +666,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -301,9 +680,9 @@
       "fecha_publicacion": "2026-12-04T07:58:05.908",
       "descripcion": "ADQUISICIÓN DE SOFTWARE, EQUIPOS TECNOLÓGICOS Y MOBILIARIO PARA EL FORTALECIMIENTO ADMINISTRATIVO Y OPERATIVO DEL CONCEJO MUNICIPAL DE SEGOVIA",
       "valor": 144092402,
-      "estado": "Publicado",
+      "estado": "Evaluación",
       "modalidad": "Selección abreviada subasta inversa",
-      "url": "https://community.secop.gov.co/STS/Users/Login/Index",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11328639",
       "matched_groups": [
         "Codigo UNSPSC"
       ],
@@ -312,7 +691,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -337,7 +716,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -362,7 +741,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -387,7 +766,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -412,7 +791,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -426,9 +805,9 @@
       "fecha_publicacion": "2026-12-03T20:21:52.962",
       "descripcion": "5_9401_815 Diseñar, desarrollar e implementar un ecosistema integral e interoperable para la gestión de intervenciones personalizadas en salud mediante agentes de inteligencia artificial integrados a las fuentes de datos de TDS, bajo los principios de la medicina de precisión",
       "valor": 80000000,
-      "estado": "Publicado",
+      "estado": "Seleccionado",
       "modalidad": "Contratación Directa (con ofertas)",
-      "url": "https://community.secop.gov.co/STS/Users/Login/Index",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11326927",
       "matched_groups": [
         "IA / Agentes"
       ],
@@ -437,7 +816,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -462,7 +841,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -487,7 +866,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -512,7 +891,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -537,7 +916,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -562,7 +941,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -587,7 +966,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -612,7 +991,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -637,7 +1016,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -662,7 +1041,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -688,7 +1067,7 @@
       "destacado": false,
       "entidad_seguida": "Universidad del Tolima",
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -713,7 +1092,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -738,7 +1117,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -763,7 +1142,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -788,7 +1167,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -815,7 +1194,7 @@
       "destacado": false,
       "entidad_seguida": "Universidad del Valle",
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -840,7 +1219,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -865,7 +1244,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -890,7 +1269,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -915,7 +1294,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -940,7 +1319,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -965,7 +1344,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -979,9 +1358,9 @@
       "fecha_publicacion": "2026-12-03T16:07:21.898",
       "descripcion": "SUSCRIPCION A UNA PLATAFORMA DE GESTION AUTONOMA DE PARCHES Y VULNERABILIDADES DE ENDPOINTS PARA LA INFRAESTRUCTURA TECNOLOGICA INSTITUCIONAL, SEGUN ANEXO TECNICO.",
       "valor": 1437628160,
-      "estado": "Publicado",
+      "estado": "Abierto",
       "modalidad": "Selección Abreviada de Menor Cuantía",
-      "url": "https://community.secop.gov.co/STS/Users/Login/Index",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11324405",
       "matched_groups": [
         "Codigo UNSPSC"
       ],
@@ -990,7 +1369,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -1006,7 +1385,7 @@
       "valor": 8250000,
       "estado": "Publicado",
       "modalidad": "Contratación régimen especial",
-      "url": "https://community.secop.gov.co/STS/Users/Login/Index",
+      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11324060",
       "matched_groups": [
         "Desarrollo / Fabrica"
       ],
@@ -1015,7 +1394,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -1041,7 +1420,7 @@
       "destacado": false,
       "entidad_seguida": "SATENA",
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -1068,7 +1447,7 @@
       "destacado": false,
       "entidad_seguida": "SATENA",
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -1093,7 +1472,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -1120,7 +1499,7 @@
       "destacado": false,
       "entidad_seguida": "Metro de Medellín",
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -1145,7 +1524,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -1170,7 +1549,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -1197,7 +1576,7 @@
       "destacado": false,
       "entidad_seguida": "Metro de Medellín",
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -1224,7 +1603,7 @@
       "destacado": false,
       "entidad_seguida": "Metro de Medellín",
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -1249,7 +1628,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -1274,7 +1653,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -1299,7 +1678,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -1324,7 +1703,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -1349,7 +1728,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -1374,7 +1753,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -1399,7 +1778,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -1424,7 +1803,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -1451,7 +1830,7 @@
       "destacado": false,
       "entidad_seguida": "DIAN",
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -1476,7 +1855,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -1503,7 +1882,7 @@
       "destacado": false,
       "entidad_seguida": "Ministerio de Hacienda y Crédito Público",
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -1528,7 +1907,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -1553,7 +1932,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -1580,7 +1959,7 @@
       "destacado": false,
       "entidad_seguida": "Ministerio de Hacienda y Crédito Público",
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -1605,7 +1984,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -1630,7 +2009,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -1644,7 +2023,7 @@
       "fecha_publicacion": "2026-12-02T19:54:07.418",
       "descripcion": "Suministro, instalación e implementación de ambientes de aprendizaje que incorporan\nrecursos didácticos tecnológicos, procesos de capacitación y transferencia de conocimiento\npara docentes con certificación internacional, mobiliario escolar y adecuación gráfica del\naula para básica y secundaria en las instituciones educativas del municipio de Mosquera.",
       "valor": 889769346,
-      "estado": "Publicado",
+      "estado": "Abierto",
       "modalidad": "Seleccion Abreviada Menor Cuantia Sin Manifestacion Interes",
       "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11319387",
       "matched_groups": [
@@ -1655,7 +2034,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -1680,7 +2059,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -1705,8 +2084,8 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-11",
-      "dias_en_radar": 1,
-      "es_nuevo": true
+      "dias_en_radar": 2,
+      "es_nuevo": false
     },
     {
       "id_proceso": "CO1.REQ.11466039",
@@ -1730,7 +2109,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -1755,7 +2134,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -1780,21 +2159,21 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
       "id_proceso": "CO1.REQ.11464692",
       "fuente": "SECOP II",
       "entidad": "MINISTERIO DE HACIENDA Y CREDITO PUBLICO",
-      "unspsc": "V1.81112500",
+      "unspsc": "V1.43232100",
       "id_portafolio": "CO1.BDOS.11271298",
       "fecha_cierre": "2026-12-09T10:00:00.000",
       "lotes": 0,
       "fecha_publicacion": "2026-12-02T18:33:52.631",
       "descripcion": "Adquirir la renovación de la suscripción de licencias de software Adobe requeridas por el Ministerio de Hacienda y Crédito Público.",
       "valor": 110272881,
-      "estado": "Publicado",
+      "estado": "Abierto",
       "modalidad": "Mínima cuantía",
       "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11318781",
       "matched_groups": [
@@ -1802,12 +2181,12 @@
         "Entidad seguida"
       ],
       "matched_keywords": [
-        "81.11 servicios informaticos"
+        "43.23 software"
       ],
       "destacado": false,
       "entidad_seguida": "Ministerio de Hacienda y Crédito Público",
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -1832,7 +2211,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -1857,7 +2236,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -1882,7 +2261,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 8,
+      "dias_en_radar": 9,
       "es_nuevo": false
     },
     {
@@ -1907,7 +2286,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -1932,7 +2311,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -1958,7 +2337,7 @@
       "destacado": false,
       "entidad_seguida": "Ministerio de Hacienda y Crédito Público",
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -1983,7 +2362,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -2008,8 +2387,8 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-11",
-      "dias_en_radar": 1,
-      "es_nuevo": true
+      "dias_en_radar": 2,
+      "es_nuevo": false
     },
     {
       "id_proceso": "CO1.REQ.11456406",
@@ -2022,7 +2401,7 @@
       "fecha_publicacion": "2026-12-02T16:08:23.876",
       "descripcion": "ADQUISICIÓN SERVICIO DE GESTIÓN Y OPERACIÓN (CRÉDITOS), RENOVACIÓN DE GARANTÍA, Y SERVICIOS DE SOPORTE TÉCNICO PARA EQUIPOS DE COMUNICACIÓN WIFI DE LA RED INALÁMBRICA DEL HOSPITAL MILITAR CENTRAL",
       "valor": 148902656,
-      "estado": "Publicado",
+      "estado": "Evaluación",
       "modalidad": "Selección Abreviada de Menor Cuantía",
       "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11316775",
       "matched_groups": [
@@ -2033,7 +2412,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 8,
+      "dias_en_radar": 9,
       "es_nuevo": false
     },
     {
@@ -2059,32 +2438,32 @@
       "destacado": false,
       "entidad_seguida": "Universidad del Tolima",
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
       "id_proceso": "CO1.REQ.11459920",
       "fuente": "SECOP II",
       "entidad": "UNIDAD ADMINISTRATIVA ESPECIAL AGENCIA NACIONAL DE DEFENSA JURÍDICA DEL ESTADO",
-      "unspsc": "V1.81112501",
+      "unspsc": "V1.43233200",
       "id_portafolio": "CO1.BDOS.11212953",
       "fecha_cierre": "2026-12-09T10:00:00.000",
       "lotes": 0,
       "fecha_publicacion": "2026-12-02T15:54:44.341",
       "descripcion": "Renovación Antivirus y DLP",
       "valor": 126849650,
-      "estado": "Publicado",
+      "estado": "Evaluación",
       "modalidad": "Selección abreviada subasta inversa",
       "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11317045",
       "matched_groups": [
         "Codigo UNSPSC"
       ],
       "matched_keywords": [
-        "81.11 servicios informaticos"
+        "43.23 software"
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 8,
+      "dias_en_radar": 9,
       "es_nuevo": false
     },
     {
@@ -2098,7 +2477,7 @@
       "fecha_publicacion": "2026-12-02T15:50:32.840",
       "descripcion": "Renovación de soporte y garantía de licenciamiento de la herramienta VEEAM BACKUPS de la Agencia Nacional de Defensa Jurídica del Estado  ALCANCE DEL OBJETO Se requiere adquirir la renovación de las licencias de la herramienta VEEAM BACKUPS actualmente implementada por la Agencia e incluir soporte oficial del fabricante acceso a actualizaciones y las demás características establecidas en el Anexo 1. ESPECIFICACIONES TÉCNICAS",
       "valor": 204933544,
-      "estado": "Publicado",
+      "estado": "Evaluación",
       "modalidad": "Selección abreviada subasta inversa",
       "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11316596",
       "matched_groups": [
@@ -2109,7 +2488,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 8,
+      "dias_en_radar": 9,
       "es_nuevo": false
     },
     {
@@ -2134,7 +2513,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 8,
+      "dias_en_radar": 9,
       "es_nuevo": false
     },
     {
@@ -2159,7 +2538,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -2184,7 +2563,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -2209,7 +2588,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -2234,7 +2613,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -2259,7 +2638,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -2286,7 +2665,7 @@
       "destacado": true,
       "entidad_seguida": "Banco Agrario",
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 8,
+      "dias_en_radar": 9,
       "es_nuevo": false
     },
     {
@@ -2311,7 +2690,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 8,
+      "dias_en_radar": 9,
       "es_nuevo": false
     },
     {
@@ -2336,8 +2715,8 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-11",
-      "dias_en_radar": 1,
-      "es_nuevo": true
+      "dias_en_radar": 2,
+      "es_nuevo": false
     },
     {
       "id_proceso": "CO1.REQ.11086961",
@@ -2361,7 +2740,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -2387,7 +2766,7 @@
       "destacado": false,
       "entidad_seguida": "Universidad de Cundinamarca",
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -2412,7 +2791,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 8,
+      "dias_en_radar": 9,
       "es_nuevo": false
     },
     {
@@ -2437,7 +2816,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 8,
+      "dias_en_radar": 9,
       "es_nuevo": false
     },
     {
@@ -2462,7 +2841,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 8,
+      "dias_en_radar": 9,
       "es_nuevo": false
     },
     {
@@ -2487,7 +2866,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 8,
+      "dias_en_radar": 9,
       "es_nuevo": false
     },
     {
@@ -2512,7 +2891,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 8,
+      "dias_en_radar": 9,
       "es_nuevo": false
     },
     {
@@ -2537,7 +2916,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 8,
+      "dias_en_radar": 9,
       "es_nuevo": false
     },
     {
@@ -2562,7 +2941,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 8,
+      "dias_en_radar": 9,
       "es_nuevo": false
     },
     {
@@ -2587,7 +2966,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 8,
+      "dias_en_radar": 9,
       "es_nuevo": false
     },
     {
@@ -2612,7 +2991,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 8,
+      "dias_en_radar": 9,
       "es_nuevo": false
     },
     {
@@ -2639,7 +3018,7 @@
       "destacado": false,
       "entidad_seguida": "Ministerio de Hacienda y Crédito Público",
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 8,
+      "dias_en_radar": 9,
       "es_nuevo": false
     },
     {
@@ -2664,7 +3043,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 8,
+      "dias_en_radar": 9,
       "es_nuevo": false
     },
     {
@@ -2689,7 +3068,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 8,
+      "dias_en_radar": 9,
       "es_nuevo": false
     },
     {
@@ -2714,7 +3093,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 8,
+      "dias_en_radar": 9,
       "es_nuevo": false
     },
     {
@@ -2739,7 +3118,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 8,
+      "dias_en_radar": 9,
       "es_nuevo": false
     },
     {
@@ -2764,7 +3143,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-03",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -2789,7 +3168,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 8,
+      "dias_en_radar": 9,
       "es_nuevo": false
     },
     {
@@ -2814,7 +3193,7 @@
       ],
       "destacado": true,
       "primera_vez_visto": "2026-12-03",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -2839,8 +3218,8 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-11",
-      "dias_en_radar": 1,
-      "es_nuevo": true
+      "dias_en_radar": 2,
+      "es_nuevo": false
     },
     {
       "id_proceso": "CO1.REQ.11458123",
@@ -2864,7 +3243,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 8,
+      "dias_en_radar": 9,
       "es_nuevo": false
     },
     {
@@ -2889,7 +3268,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 8,
+      "dias_en_radar": 9,
       "es_nuevo": false
     },
     {
@@ -2914,7 +3293,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 8,
+      "dias_en_radar": 9,
       "es_nuevo": false
     },
     {
@@ -2939,7 +3318,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 8,
+      "dias_en_radar": 9,
       "es_nuevo": false
     },
     {
@@ -2966,7 +3345,7 @@
       "destacado": false,
       "entidad_seguida": "UNAD – Universidad Nacional Abierta y a Distancia",
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 8,
+      "dias_en_radar": 9,
       "es_nuevo": false
     },
     {
@@ -2991,7 +3370,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 8,
+      "dias_en_radar": 9,
       "es_nuevo": false
     },
     {
@@ -3016,7 +3395,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 8,
+      "dias_en_radar": 9,
       "es_nuevo": false
     },
     {
@@ -3041,7 +3420,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 8,
+      "dias_en_radar": 9,
       "es_nuevo": false
     },
     {
@@ -3066,32 +3445,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 8,
-      "es_nuevo": false
-    },
-    {
-      "id_proceso": "CO1.REQ.11458225",
-      "fuente": "SECOP II",
-      "entidad": "MUNICIPIO DE FLORIDA",
-      "unspsc": "V1.80111600",
-      "id_portafolio": "CO1.BDOS.11265415",
-      "fecha_cierre": null,
-      "lotes": 0,
-      "fecha_publicacion": "2026-12-01T15:57:03.361",
-      "descripcion": "PRESTACION DE SERVICIO Y APOYO PARA ACOMPAÑAR Y ASESORAR TÉCNICAMENTE EL PROCESO DE CULMINACIÓN DEL DISEÑO METODOLÓGICO, LA ESTRUCTURACIÓN OPERATIVA Y EL DESARROLLO DE LA NARRATIVA INTERPRETATIVA DEL CIRCUITO TURÍSTICO, INCLUYENDO EL SOPORTE TÉCNICO NECESARIO DURANTE SU FASE DE IMPLEMENTACIÓN.EN EL MUNICIPIO DE FLORIDA VALLE DEL CAUCA",
-      "valor": 4200000,
-      "estado": "Seleccionado",
-      "modalidad": "Contratación directa",
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11310489",
-      "matched_groups": [
-        "Desarrollo / Fabrica"
-      ],
-      "matched_keywords": [
-        "desarrollo + implementacion + soporte"
-      ],
-      "destacado": false,
-      "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 8,
+      "dias_en_radar": 9,
       "es_nuevo": false
     },
     {
@@ -3116,7 +3470,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 8,
+      "dias_en_radar": 9,
       "es_nuevo": false
     },
     {
@@ -3141,7 +3495,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 8,
+      "dias_en_radar": 9,
       "es_nuevo": false
     },
     {
@@ -3166,7 +3520,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 8,
+      "dias_en_radar": 9,
       "es_nuevo": false
     },
     {
@@ -3191,7 +3545,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-03",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -3216,7 +3570,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 8,
+      "dias_en_radar": 9,
       "es_nuevo": false
     },
     {
@@ -3243,7 +3597,7 @@
       "destacado": false,
       "entidad_seguida": "Universidad del Valle",
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 8,
+      "dias_en_radar": 9,
       "es_nuevo": false
     },
     {
@@ -3268,7 +3622,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 8,
+      "dias_en_radar": 9,
       "es_nuevo": false
     },
     {
@@ -3293,7 +3647,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 8,
+      "dias_en_radar": 9,
       "es_nuevo": false
     },
     {
@@ -3318,31 +3672,6 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 8,
-      "es_nuevo": false
-    },
-    {
-      "id_proceso": "CO1.REQ.11448032",
-      "fuente": "SECOP II",
-      "entidad": "COMISIÓN NACIONAL DEL SERVICIO CIVIL",
-      "unspsc": "V1.81112200",
-      "id_portafolio": "CO1.BDOS.11255480",
-      "fecha_cierre": null,
-      "lotes": 0,
-      "fecha_publicacion": "2026-12-01T14:03:57.367",
-      "descripcion": "Prestar servicios para la actualización de los módulos de Inventarios, Cartera, Convocatorias, Nómina, y horas de soporte, desarrollo, capacitación e implementación de funcionalidades en el Software ENTERPRISE WEB NOVASOFT, requeridas por la Comisión Nacional del Servicio Civil.",
-      "valor": 70157129,
-      "estado": "Seleccionado",
-      "modalidad": "Contratación directa",
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11309276",
-      "matched_groups": [
-        "Desarrollo / Fabrica"
-      ],
-      "matched_keywords": [
-        "desarrollo + implementacion + soporte"
-      ],
-      "destacado": false,
-      "primera_vez_visto": "2026-12-03",
       "dias_en_radar": 9,
       "es_nuevo": false
     },
@@ -3368,7 +3697,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 8,
+      "dias_en_radar": 9,
       "es_nuevo": false
     },
     {
@@ -3393,7 +3722,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 8,
+      "dias_en_radar": 9,
       "es_nuevo": false
     },
     {
@@ -3418,7 +3747,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 8,
+      "dias_en_radar": 9,
       "es_nuevo": false
     },
     {
@@ -3443,7 +3772,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 8,
+      "dias_en_radar": 9,
       "es_nuevo": false
     },
     {
@@ -3468,7 +3797,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 8,
+      "dias_en_radar": 9,
       "es_nuevo": false
     },
     {
@@ -3493,7 +3822,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 8,
+      "dias_en_radar": 9,
       "es_nuevo": false
     },
     {
@@ -3518,7 +3847,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 8,
+      "dias_en_radar": 9,
       "es_nuevo": false
     },
     {
@@ -3544,7 +3873,7 @@
       "destacado": false,
       "entidad_seguida": "Aguas de Manizales",
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -3569,7 +3898,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-03",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -3594,7 +3923,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-03",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -3619,7 +3948,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-03",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -3644,7 +3973,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -3669,7 +3998,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-03",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -3694,7 +4023,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-03",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -3719,7 +4048,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 8,
+      "dias_en_radar": 9,
       "es_nuevo": false
     },
     {
@@ -3744,7 +4073,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 8,
+      "dias_en_radar": 9,
       "es_nuevo": false
     },
     {
@@ -3769,7 +4098,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 8,
+      "dias_en_radar": 9,
       "es_nuevo": false
     },
     {
@@ -3795,7 +4124,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-03",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -3820,7 +4149,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-03",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -3845,7 +4174,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 8,
+      "dias_en_radar": 9,
       "es_nuevo": false
     },
     {
@@ -3870,7 +4199,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 8,
+      "dias_en_radar": 9,
       "es_nuevo": false
     },
     {
@@ -3895,7 +4224,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-11-30",
-      "dias_en_radar": 12,
+      "dias_en_radar": 13,
       "es_nuevo": false
     },
     {
@@ -3920,7 +4249,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 8,
+      "dias_en_radar": 9,
       "es_nuevo": false
     },
     {
@@ -3945,32 +4274,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-03",
-      "dias_en_radar": 9,
-      "es_nuevo": false
-    },
-    {
-      "id_proceso": "CO1.REQ.11451832",
-      "fuente": "SECOP II",
-      "entidad": "PERSONERIA DISTRITAL DE SANTIAGO DE CALI",
-      "unspsc": "V1.43231500",
-      "id_portafolio": "CO1.BDOS.11219537",
-      "fecha_cierre": "2026-12-02T16:00:00.000",
-      "lotes": 0,
-      "fecha_publicacion": "2026-11-30T18:09:42.352",
-      "descripcion": "ADQUIRIR ELEMENTOS TECNOLÓGICOS PARA LA PERSONERÍA DISTRITAL DE SANTIAGO DE CALI",
-      "valor": 754261389,
-      "estado": "Evaluación",
-      "modalidad": "Selección abreviada subasta inversa",
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11304105",
-      "matched_groups": [
-        "Codigo UNSPSC"
-      ],
-      "matched_keywords": [
-        "43.23 software"
-      ],
-      "destacado": false,
-      "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 8,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -3995,7 +4299,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 8,
+      "dias_en_radar": 9,
       "es_nuevo": false
     },
     {
@@ -4020,7 +4324,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 8,
+      "dias_en_radar": 9,
       "es_nuevo": false
     },
     {
@@ -4045,7 +4349,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 8,
+      "dias_en_radar": 9,
       "es_nuevo": false
     },
     {
@@ -4070,7 +4374,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 8,
+      "dias_en_radar": 9,
       "es_nuevo": false
     },
     {
@@ -4095,7 +4399,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 8,
+      "dias_en_radar": 9,
       "es_nuevo": false
     },
     {
@@ -4120,7 +4424,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-03",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -4147,7 +4451,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-03",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -4172,7 +4476,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-03",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -4197,7 +4501,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 8,
+      "dias_en_radar": 9,
       "es_nuevo": false
     },
     {
@@ -4222,7 +4526,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-03",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -4247,7 +4551,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 8,
+      "dias_en_radar": 9,
       "es_nuevo": false
     },
     {
@@ -4272,7 +4576,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-03",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -4298,7 +4602,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-03",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -4324,7 +4628,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-03",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -4349,7 +4653,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-03",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -4376,7 +4680,7 @@
       "destacado": false,
       "entidad_seguida": "UNAD – Universidad Nacional Abierta y a Distancia",
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 8,
+      "dias_en_radar": 9,
       "es_nuevo": false
     },
     {
@@ -4401,7 +4705,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-03",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -4426,7 +4730,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-03",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -4451,7 +4755,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-03",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -4476,7 +4780,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-03",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -4501,7 +4805,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-03",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -4526,7 +4830,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-03",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -4551,7 +4855,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-03",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -4578,7 +4882,7 @@
       "destacado": false,
       "entidad_seguida": "Universidad del Valle",
       "primera_vez_visto": "2026-12-03",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -4603,7 +4907,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-03",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -4628,7 +4932,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-03",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -4653,7 +4957,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-03",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -4678,7 +4982,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-03",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -4703,7 +5007,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-03",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -4728,7 +5032,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-03",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -4753,8 +5057,33 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-03",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
+    },
+    {
+      "id_proceso": "CO1.REQ.11491870",
+      "fuente": "SECOP II",
+      "entidad": "INSTITUTO DISTRITAL PARA LA PROTECCIÓN DE LA NIÑEZ Y LA JUVENTUD - IDIPRON*",
+      "unspsc": "V1.43233205",
+      "id_portafolio": "CO1.BDOS.11250099",
+      "fecha_cierre": "2026-12-15T08:00:00.000",
+      "lotes": 0,
+      "fecha_publicacion": "2026-11-27T22:26:11.639",
+      "descripcion": "RENOVACIÓN DE LA SUSCRIPCIÓN DEL LICENCIAMIENTO Y SOPORTE TÉCNICO DEL ANTIVIRUS PARA LOS EQUIPOS DE CÓMPUTO Y SERVIDORES DEL IDIPRON",
+      "valor": 191758333,
+      "estado": "En aprobación",
+      "modalidad": "Selección abreviada subasta inversa",
+      "url": "https://community.secop.gov.co/STS/Users/Login/Index",
+      "matched_groups": [
+        "Codigo UNSPSC"
+      ],
+      "matched_keywords": [
+        "43.23 software"
+      ],
+      "destacado": false,
+      "primera_vez_visto": "2026-12-12",
+      "dias_en_radar": 1,
+      "es_nuevo": true
     },
     {
       "id_proceso": "CO1.REQ.11443528",
@@ -4779,7 +5108,7 @@
       "destacado": false,
       "entidad_seguida": "Universidad del Valle",
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -4804,7 +5133,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-11-30",
-      "dias_en_radar": 12,
+      "dias_en_radar": 13,
       "es_nuevo": false
     },
     {
@@ -4829,7 +5158,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-11-30",
-      "dias_en_radar": 12,
+      "dias_en_radar": 13,
       "es_nuevo": false
     },
     {
@@ -4854,7 +5183,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-11-30",
-      "dias_en_radar": 12,
+      "dias_en_radar": 13,
       "es_nuevo": false
     },
     {
@@ -4879,7 +5208,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-11-30",
-      "dias_en_radar": 12,
+      "dias_en_radar": 13,
       "es_nuevo": false
     },
     {
@@ -4904,7 +5233,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-11-30",
-      "dias_en_radar": 12,
+      "dias_en_radar": 13,
       "es_nuevo": false
     },
     {
@@ -4930,7 +5259,7 @@
       "destacado": false,
       "entidad_seguida": "DIAN",
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -4955,7 +5284,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-11-30",
-      "dias_en_radar": 12,
+      "dias_en_radar": 13,
       "es_nuevo": false
     },
     {
@@ -4980,7 +5309,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-11-30",
-      "dias_en_radar": 12,
+      "dias_en_radar": 13,
       "es_nuevo": false
     },
     {
@@ -5005,7 +5334,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-11-30",
-      "dias_en_radar": 12,
+      "dias_en_radar": 13,
       "es_nuevo": false
     },
     {
@@ -5030,7 +5359,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-11-30",
-      "dias_en_radar": 12,
+      "dias_en_radar": 13,
       "es_nuevo": false
     },
     {
@@ -5057,7 +5386,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-11-30",
-      "dias_en_radar": 12,
+      "dias_en_radar": 13,
       "es_nuevo": false
     },
     {
@@ -5082,7 +5411,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-11-30",
-      "dias_en_radar": 12,
+      "dias_en_radar": 13,
       "es_nuevo": false
     },
     {
@@ -5107,7 +5436,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-11-30",
-      "dias_en_radar": 12,
+      "dias_en_radar": 13,
       "es_nuevo": false
     },
     {
@@ -5132,7 +5461,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-01",
-      "dias_en_radar": 11,
+      "dias_en_radar": 12,
       "es_nuevo": false
     },
     {
@@ -5157,7 +5486,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-11-30",
-      "dias_en_radar": 12,
+      "dias_en_radar": 13,
       "es_nuevo": false
     },
     {
@@ -5182,7 +5511,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-11-30",
-      "dias_en_radar": 12,
+      "dias_en_radar": 13,
       "es_nuevo": false
     },
     {
@@ -5207,7 +5536,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-11-30",
-      "dias_en_radar": 12,
+      "dias_en_radar": 13,
       "es_nuevo": false
     },
     {
@@ -5232,7 +5561,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-11-30",
-      "dias_en_radar": 12,
+      "dias_en_radar": 13,
       "es_nuevo": false
     },
     {
@@ -5257,7 +5586,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-11-30",
-      "dias_en_radar": 12,
+      "dias_en_radar": 13,
       "es_nuevo": false
     },
     {
@@ -5271,7 +5600,7 @@
       "fecha_publicacion": "2026-11-27T14:18:38.635",
       "descripcion": "RENOVACIÓN Y ADMINISTRACIÓN GESTIONADA DEL SISTEMA DE ANALÍTICA DE DATOS DEL AEROPUERTO INTERNACIONAL MATECAÑA CON INFRAESTRUCTURA EN LA NUBE,\nINCLUYENDO EL MANTENIMIENTO Y SOPORTE TÉCNICO",
       "valor": 116349953,
-      "estado": "Publicado",
+      "estado": "Evaluación",
       "modalidad": "Selección Abreviada de Menor Cuantía",
       "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11292725",
       "matched_groups": [
@@ -5282,7 +5611,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-11-30",
-      "dias_en_radar": 12,
+      "dias_en_radar": 13,
       "es_nuevo": false
     },
     {
@@ -5308,7 +5637,7 @@
       "destacado": false,
       "entidad_seguida": "CENS – Centrales Eléctricas del Norte de Santander",
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -5334,7 +5663,7 @@
       "destacado": false,
       "entidad_seguida": "CENS – Centrales Eléctricas del Norte de Santander",
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -5359,7 +5688,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-11-30",
-      "dias_en_radar": 12,
+      "dias_en_radar": 13,
       "es_nuevo": false
     },
     {
@@ -5384,7 +5713,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-11-30",
-      "dias_en_radar": 12,
+      "dias_en_radar": 13,
       "es_nuevo": false
     },
     {
@@ -5411,7 +5740,7 @@
       "destacado": false,
       "entidad_seguida": "Afinia (Caribemar de la Costa)",
       "primera_vez_visto": "2026-11-30",
-      "dias_en_radar": 12,
+      "dias_en_radar": 13,
       "es_nuevo": false
     },
     {
@@ -5437,7 +5766,7 @@
       "destacado": false,
       "entidad_seguida": "CENS – Centrales Eléctricas del Norte de Santander",
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -5462,7 +5791,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-11-30",
-      "dias_en_radar": 12,
+      "dias_en_radar": 13,
       "es_nuevo": false
     },
     {
@@ -5487,7 +5816,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-11-30",
-      "dias_en_radar": 12,
+      "dias_en_radar": 13,
       "es_nuevo": false
     },
     {
@@ -5512,7 +5841,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-11-30",
-      "dias_en_radar": 12,
+      "dias_en_radar": 13,
       "es_nuevo": false
     },
     {
@@ -5538,7 +5867,7 @@
       "destacado": false,
       "entidad_seguida": "Afinia (Caribemar de la Costa)",
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -5563,7 +5892,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-11-30",
-      "dias_en_radar": 12,
+      "dias_en_radar": 13,
       "es_nuevo": false
     },
     {
@@ -5588,7 +5917,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-03",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -5613,7 +5942,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-11-30",
-      "dias_en_radar": 12,
+      "dias_en_radar": 13,
       "es_nuevo": false
     },
     {
@@ -5638,7 +5967,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-11-30",
-      "dias_en_radar": 12,
+      "dias_en_radar": 13,
       "es_nuevo": false
     },
     {
@@ -5663,7 +5992,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-11-30",
-      "dias_en_radar": 12,
+      "dias_en_radar": 13,
       "es_nuevo": false
     },
     {
@@ -5688,7 +6017,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-11-30",
-      "dias_en_radar": 12,
+      "dias_en_radar": 13,
       "es_nuevo": false
     },
     {
@@ -5713,7 +6042,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-11-30",
-      "dias_en_radar": 12,
+      "dias_en_radar": 13,
       "es_nuevo": false
     },
     {
@@ -5739,7 +6068,7 @@
       "destacado": false,
       "entidad_seguida": "Universidad Industrial de Santander",
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -5764,184 +6093,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-11-29",
-      "dias_en_radar": 13,
-      "es_nuevo": false
-    },
-    {
-      "id_proceso": "CO1.REQ.11430040",
-      "fuente": "SECOP II",
-      "entidad": "MINISTERIO DE HACIENDA Y CREDITO PUBLICO",
-      "unspsc": "V1.81111800",
-      "id_portafolio": "CO1.BDOS.11235946",
-      "fecha_cierre": "2026-12-14T10:00:00.000",
-      "lotes": 0,
-      "fecha_publicacion": "2026-11-26T23:01:07.842",
-      "descripcion": "Renovación de la suscripción del licenciamiento para las soluciones de comunicaciones y seguridad VPN SSL Ivanti del MHCP, incluyendo su garantía y soporte especializado.",
-      "valor": 2670808037,
-      "estado": "Publicado",
-      "modalidad": "Selección abreviada subasta inversa",
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11289381",
-      "matched_groups": [
-        "Codigo UNSPSC",
-        "Entidad seguida"
-      ],
-      "matched_keywords": [
-        "81.11 servicios informaticos"
-      ],
-      "destacado": false,
-      "entidad_seguida": "Ministerio de Hacienda y Crédito Público",
-      "primera_vez_visto": "2026-11-29",
-      "dias_en_radar": 13,
-      "es_nuevo": false
-    },
-    {
-      "id_proceso": "CO1.REQ.11436796",
-      "fuente": "SECOP II",
-      "entidad": "DEFENSORÍA DEL PUEBLO",
-      "unspsc": "V1.81112200",
-      "id_portafolio": "CO1.BDOS.11183793",
-      "fecha_cierre": "2026-12-07T10:00:00.000",
-      "lotes": 0,
-      "fecha_publicacion": "2026-11-26T22:11:49.012",
-      "descripcion": "CONTRATAR LA RENOVACIÓN Y ACTUALIZACIÓN DE LA LICENCIA DE SOFTWARE ESPECIALIZADO WITNESS CON SOPORTE TÉCNICO PARA EL MANEJO DE EVIDENCIA DIGITAL DEL LABORATORIO FORENSE DEL NIVEL CENTRAL Y REGIONAL ANTIOQUIA",
-      "valor": 228480000,
-      "estado": "Publicado",
-      "modalidad": "Selección abreviada subasta inversa",
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11289198",
-      "matched_groups": [
-        "Codigo UNSPSC"
-      ],
-      "matched_keywords": [
-        "81.11 servicios informaticos"
-      ],
-      "destacado": false,
-      "primera_vez_visto": "2026-11-29",
-      "dias_en_radar": 13,
-      "es_nuevo": false
-    },
-    {
-      "id_proceso": "CO1.REQ.11437337",
-      "fuente": "SECOP II",
-      "entidad": "MUNICIPIO DE SAN JOSE DE CUCUTA.",
-      "unspsc": "V1.81111500",
-      "id_portafolio": "CO1.BDOS.11244959",
-      "fecha_cierre": null,
-      "lotes": 0,
-      "fecha_publicacion": "2026-11-26T21:13:48.138",
-      "descripcion": "2026TI-47 DESARROLLO DE ACTIVIDADES CIENTÍFICAS TECNOLÓGICAS PARAGARANTIZAR LA RENOVACIÓN DEL LICENCIAMIENTO DEL SOFTWARE QUE GARANTICE LAOPERATIVIDAD DEL PORTAL TNS PARA EL FUNCIONAMIENTO DE LOS MÓDULOS QUECOMPONEN EL MODELO DE SOFTWARE BASADO EN LA NUBE (SAAS) DE USO INSTITUCIONAL PARA LA ALCALDÍA DE SAN JOSÉ DE CÚCUTA, EN EJECUCIÓN DEL PROYECTO BPIN 2024540010143",
-      "valor": 304260000,
-      "estado": "Seleccionado",
-      "modalidad": "Contratación directa",
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11289324",
-      "matched_groups": [
-        "Codigo UNSPSC"
-      ],
-      "matched_keywords": [
-        "81.11 servicios informaticos"
-      ],
-      "destacado": false,
-      "primera_vez_visto": "2026-11-29",
-      "dias_en_radar": 13,
-      "es_nuevo": false
-    },
-    {
-      "id_proceso": "CO1.REQ.11390829",
-      "fuente": "SECOP II",
-      "entidad": "SERVICIO GEOLOGICO COLOMBIANO**",
-      "unspsc": "V1.43233500",
-      "id_portafolio": "CO1.BDOS.11200228",
-      "fecha_cierre": "2026-12-11T10:00:00.000",
-      "lotes": 0,
-      "fecha_publicacion": "2026-11-26T21:12:01.045",
-      "descripcion": "Adquirir la suscripción de las licencias para la interacción digital y la divulgación del conocimiento Geocientífico del Servicio Geológico Colombiano.",
-      "valor": 117182278,
-      "estado": "Publicado",
-      "modalidad": "Selección abreviada subasta inversa",
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11289284",
-      "matched_groups": [
-        "Codigo UNSPSC"
-      ],
-      "matched_keywords": [
-        "43.23 software"
-      ],
-      "destacado": false,
-      "primera_vez_visto": "2026-11-29",
-      "dias_en_radar": 13,
-      "es_nuevo": false
-    },
-    {
-      "id_proceso": "CO1.REQ.11437279",
-      "fuente": "SECOP II",
-      "entidad": "SECRETARIA DE TRANSFORMACIÓN DIGITAL - GOBERNACIÓN DE CUNDINAMARCA",
-      "unspsc": "V1.81112200",
-      "id_portafolio": "CO1.BDOS.11188116",
-      "fecha_cierre": "2026-12-04T10:00:00.000",
-      "lotes": 0,
-      "fecha_publicacion": "2026-11-26T21:07:22.397",
-      "descripcion": "ACTUALIZACIÓN, LICENCIAMIENTO Y SOPORTE TÉCNICO DE LA PLATAFORMA HCL PORTAL, INSTALADA EN LA GOBERNACIÓN DE CUNDINAMARCA",
-      "valor": 631051930,
-      "estado": "Evaluación",
-      "modalidad": "Selección abreviada subasta inversa",
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11289170",
-      "matched_groups": [
-        "Codigo UNSPSC"
-      ],
-      "matched_keywords": [
-        "81.11 servicios informaticos"
-      ],
-      "destacado": false,
-      "primera_vez_visto": "2026-11-29",
-      "dias_en_radar": 13,
-      "es_nuevo": false
-    },
-    {
-      "id_proceso": "CO1.REQ.11437245",
-      "fuente": "SECOP II",
-      "entidad": "DIRECCION GENERAL MARITIMA - SUBDIRECCION ADMINISTRATIVA Y FINANCIERA - SUBAFIN",
-      "unspsc": "V1.43233205",
-      "id_portafolio": "CO1.BDOS.11177510",
-      "fecha_cierre": "2026-12-10T09:00:00.000",
-      "lotes": 0,
-      "fecha_publicacion": "2026-11-26T20:21:07.754",
-      "descripcion": "ADQUIRIR EL LICENCIAMIENTO WAF DE IMPERVA PARA LA DIRECCIÓN GENERAL MARÍTIMA DIMAR CONFORME CON LAS ESPECIFICACIONES TECNICAS EN EL ANEXO A",
-      "valor": 342261400,
-      "estado": "Evaluación",
-      "modalidad": "Selección Abreviada de Menor Cuantía",
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11288992",
-      "matched_groups": [
-        "Codigo UNSPSC"
-      ],
-      "matched_keywords": [
-        "43.23 software"
-      ],
-      "destacado": false,
-      "primera_vez_visto": "2026-11-29",
-      "dias_en_radar": 13,
-      "es_nuevo": false
-    },
-    {
-      "id_proceso": "CO1.REQ.11395651",
-      "fuente": "SECOP II",
-      "entidad": "DIRECCION GENERAL MARITIMA - SUBDIRECCION ADMINISTRATIVA Y FINANCIERA - SUBAFIN",
-      "unspsc": "V1.81112300",
-      "id_portafolio": "CO1.BDOS.11205042",
-      "fecha_cierre": "2026-12-16T10:00:00.000",
-      "lotes": 0,
-      "fecha_publicacion": "2026-11-26T20:17:40.613",
-      "descripcion": "MESA DE SERVICIO EN SITIO EN LA SEDE CENTRAL DE LA DIRECCIÓN GENERAL MARÍTIMA - DIMAR, Y DEMÁS DEPENDENCIAS A NIVEL NACIONAL, ACUERDO AL ANEXO TÉCNICO",
-      "valor": 1315171092,
-      "estado": "Publicado",
-      "modalidad": "Selección Abreviada de Menor Cuantía",
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11288988",
-      "matched_groups": [
-        "Codigo UNSPSC"
-      ],
-      "matched_keywords": [
-        "81.11 servicios informaticos"
-      ],
-      "destacado": false,
-      "primera_vez_visto": "2026-11-29",
-      "dias_en_radar": 13,
+      "dias_en_radar": 14,
       "es_nuevo": false
     }
   ],
@@ -5964,7 +6116,7 @@
         "tablero de control"
       ],
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -5985,7 +6137,7 @@
         "gobierno digital"
       ],
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 8,
+      "dias_en_radar": 9,
       "es_nuevo": false
     },
     {
@@ -5999,14 +6151,14 @@
       "fecha_publicacion": "2026-11-30T12:43:26.373",
       "descripcion": "FORTALECIMIENTO DE LA GESTIÓN INSTITUCIONAL Y ADMINISTRATIVA MEDIANTE LA IMPLEMENTACIÓN DE UNA PLATAFORMA INTEGRAL DE GESTIÓN MUNICIPAL Y GOBIERNO DIGITAL EN EL MUNICIPIO DE VILLAGARZÓN, DEPARTAMENTO DEL PUTUMAYO",
       "valor": 47620509,
-      "estado": "Publicado",
+      "estado": "Abierto",
       "modalidad": "Mínima cuantía",
       "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11301629",
       "matched_broad_keywords": [
         "gobierno digital"
       ],
       "primera_vez_visto": "2026-12-03",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -6027,7 +6179,7 @@
         "gobierno digital"
       ],
       "primera_vez_visto": "2026-11-30",
-      "dias_en_radar": 12,
+      "dias_en_radar": 13,
       "es_nuevo": false
     }
   ],
@@ -6946,12 +7098,11 @@
       "generado": "2026-12-09"
     },
     "CO1.REQ.11441842": {
-      "hash": "7b234502e5fa",
+      "hash": "03fc594a462d",
       "partes": 1,
-      "kb": 74,
-      "documentos": 25,
-      "ocr": true,
-      "generado": "2026-12-11"
+      "kb": 1,
+      "documentos": 1,
+      "generado": "2026-12-12"
     },
     "CO1.REQ.11437491": {
       "hash": "ca0960cba5af",
@@ -7024,11 +7175,11 @@
       "generado": "2026-12-11"
     },
     "CO1.REQ.11439355": {
-      "hash": "08c02017c0f9",
+      "hash": "806f36e35d0a",
       "partes": 1,
-      "kb": 73,
-      "documentos": 6,
-      "generado": "2026-12-09"
+      "kb": 2,
+      "documentos": 1,
+      "generado": "2026-12-12"
     },
     "CO1.REQ.11439046": {
       "hash": "227db4bd95e4",
@@ -7060,41 +7211,12 @@
       "generado": "2026-12-05"
     },
     "CO1.REQ.11438810": {
-      "hash": "a307fe4d8057",
+      "hash": "3a5cbfce3c59",
       "partes": 1,
-      "kb": 201,
-      "documentos": 6,
-      "generado": "2026-12-09"
-    },
-    "CO1.REQ.11430040": {
-      "hash": "e4fbe7217fa7",
-      "partes": 2,
-      "kb": 339,
-      "documentos": 5,
+      "kb": 24,
+      "documentos": 1,
       "ocr": true,
-      "generado": "2026-11-29"
-    },
-    "CO1.REQ.11390829": {
-      "hash": "b4b9dae9967b",
-      "partes": 2,
-      "kb": 393,
-      "documentos": 21,
-      "generado": "2026-12-09"
-    },
-    "CO1.REQ.11437279": {
-      "hash": "a1a49b64fa13",
-      "partes": 2,
-      "kb": 403,
-      "documentos": 16,
-      "generado": "2026-12-01"
-    },
-    "CO1.REQ.11395651": {
-      "hash": "11a83998d94f",
-      "partes": 3,
-      "kb": 551,
-      "documentos": 15,
-      "ocr": true,
-      "generado": "2026-12-09"
+      "generado": "2026-12-12"
     },
     "CO1.REQ.11476177": {
       "hash": "52d63dacc4d8",
@@ -7102,6 +7224,20 @@
       "kb": 115,
       "documentos": 2,
       "generado": "2026-12-10"
+    },
+    "CO1.REQ.11471498": {
+      "hash": "a67c4548525b",
+      "partes": 1,
+      "kb": 134,
+      "documentos": 3,
+      "generado": "2026-12-12"
+    },
+    "CO1.REQ.11471468": {
+      "hash": "a586c4200f09",
+      "partes": 1,
+      "kb": 67,
+      "documentos": 3,
+      "generado": "2026-12-12"
     }
   },
   "requisitos": {
@@ -7160,7 +7296,7 @@
       "minimo_codigos": null,
       "max_contratos": 2,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11353066": {
@@ -7328,7 +7464,7 @@
         "158,48",
         "2.000"
       ],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11383914": {
@@ -7358,7 +7494,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11388627": {
@@ -7403,49 +7539,8 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
-    },
-    "CO1.REQ.11390829": {
-      "id_proceso": "CO1.REQ.11390829",
-      "entidad": "SERVICIO GEOLOGICO COLOMBIANO**",
-      "revisado_en": "2026-11-29",
-      "documentos_en_el_proceso": 10,
-      "estado_analisis": "ok",
-      "documentos": [
-        {
-          "nombre": "PROYECTO_PLIEGO_DE_CONDICIONES.docx",
-          "extension": "docx",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=898496339&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "2. Estudios previos.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=898496341&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        }
-      ],
-      "texto": "Nota: Para la acreditación de los requisitos técnicos habilitantes, el proponente deberá aportar con su propuesta, debidamente diligenciados y firmados, los siguientes formatos: Formato No. 2 “Aceptación de especificaciones técnicas mínimas”; Formato No. 10 “Relación de experiencia general del proponente”; Formato No. 12 “Relación de experiencia específica” y, en caso de proponentes extranjeros sin domicilio o sucursal en Colombia, Formato No. 9 “Acreditación experiencia proponentes extranjeros”.\n\nSi la oferta es presentada por un consorcio o una unión temporal, el integrante del proponente que acredite que el diez por ciento (10 %) de su nómina está en condición de discapacidad en los términos del presente numeral, debe tener una participación de por lo menos el veinticinco por ciento (25 %) en el consorcio o en la unión temporal y aportar mínimo el veinticinco por ciento (25 %) de la experiencia general habilitante.\n\nEn concordancia con lo establecido en el artículo 2.2.1.1.1.5.3 del Decreto 1082 de 2015 y teniendo en cuenta que esta experiencia es la\nderivada del tiempo en que el proponente ha podido ejercer su actividad, EL SERVICIO GEOLÓGICO COLOMBIANO, veriﬁcará en el\nRegistro Único de Proponentes, que el oferente acredite en máximo tres (3) certiﬁcaciones de contratos terminados a satisfacción y/o\nliquidado suscritos con entidades públicas o privadas y ejecutados en su totalidad, cuya sumatoria en su valor sea igual o superior al 100%\ndel presupuesto oficial estimado para el proceso de contratación o su equivalente expresado en SMMLV:\n\nEl Servicio Geológico Colombiano (SGC) valorará la experiencia especíﬁca del proponente, la cual deberá acreditarse mediante la\npresentación de máximo tres (3) certiﬁcaciones de contratos ejecutados e inscritos en el Registro Único\n\n[...]",
-      "unspsc_exigidos": [],
-      "minimo_codigos": 1,
-      "max_contratos": null,
-      "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
-      "recortado": true
-    },
-    "CO1.REQ.11395651": {
-      "id_proceso": "CO1.REQ.11395651",
-      "entidad": "DIRECCION GENERAL MARITIMA - SUBDIRECCION ADMINISTRATIVA Y FINANCIERA - SUBAFIN",
-      "revisado_en": "2026-11-29",
-      "documentos_en_el_proceso": 7,
-      "estado_analisis": "documentos_escaneados",
-      "documentos": [],
-      "texto": "",
-      "unspsc_exigidos": [],
-      "minimo_codigos": null,
-      "max_contratos": null,
-      "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
-      "recortado": false
     },
     "CO1.REQ.11395753": {
       "id_proceso": "CO1.REQ.11395753",
@@ -7456,7 +7551,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11414836": {
@@ -7468,7 +7563,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11415323": {
@@ -7525,7 +7620,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11418838": {
@@ -7537,7 +7632,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11419518": {
@@ -7552,7 +7647,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11423296": {
@@ -7564,57 +7659,8 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
-    },
-    "CO1.REQ.11430040": {
-      "id_proceso": "CO1.REQ.11430040",
-      "entidad": "MINISTERIO DE HACIENDA Y CREDITO PUBLICO",
-      "revisado_en": "2026-11-29",
-      "documentos_en_el_proceso": 7,
-      "estado_analisis": "ok",
-      "fuente": "paquete",
-      "documentos": [
-        {
-          "nombre": "CONDICIONES GENERALES Y PARTICULARES PLIEGO DEFINITIVO MHCP-SIE-16-2026....pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=898519305&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "ESTUDIO PREVIO MHCP-SIE-16-2026..pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=898519304&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "ANEXO Matriz de Riesgo MHCP-SIE-16-2026..xlsx",
-          "extension": "xlsx",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=898519308&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "Memorando Indicadores Financieros y organizacionales MHCP-SIE-16-2026.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=898519309&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "AVISO DE CONVOCATORIA MHCP-SIE-16-2026_.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=898519310&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        }
-      ],
-      "texto": "INDICE 1. CONDICIONES GENERALES DE LA CONTRATACIÓN 2. FUNDAMENTOS DE LA MODALIDAD DE SELECCIÓN Y CRONOGRAMA 3. CONDICIONES GENERALES DE LA PRESENTACION DE LA OFERTA 4. FASES DE LA SELECCIÓN 5. FASE I: VERIFICACIÓN REQUISITOS HABILITANTES PARA PRESENTAR OFERTA 5.1 CAPACIDAD JURÍDICA 5.2 CONDICIONES DE EXPERIENCIA 5.3 CAPACIDAD FINANCIERA 6. FASE II: VERIFICACION DE LA OFERTA 7. FASE III: SUBASTA INVERSA ELECTRONICA 8. CAUSALES DE RECHAZO DE LA OFERTA ANEXOS: ANEXO No. 1 - CARTA DE PRESENTACIÓN DE LA PROPUESTA ANEXO No.\n\nDe igual manera dichas respuestas y aclaraciones sólo serán recibidas de manera electrónica a través de la plataforma SECOP II. 2.9. VERIFICACIÓN DE REQUISITOS HABILITANTES Y DE LA OFERTA: Dentro de la fecha y hora señaladas en el cronograma del presente proceso de selección, EL MINISTERIO verificará la capacidad jurídica, capacidad financiera, capacidad organizacional, experiencia, la oferta técnica mínima, la presentación de la OFERTA en la plataforma de SECOP II. Dentro de dicho término se podrán solicitar a los PROPONENTES, en los términos señalados en el pliego de condiciones electrónico y en el documento de condiciones generales y particulares, las aclaraciones, explicaciones y documentos que se estimen indispensables, sin que por ello el PROPONENTE pueda adicionar, modificar o mejorar su OFERTA.\n\n5. FASE I: VERIFICACIÓN REQUISITOS MÍNIMOS HABILITANTES Serán objeto de verificación de cumplimiento como requisitos habilitantes para la participación en el proceso de selección y no otorgarán puntaje, los siguientes: • CAPACIDAD JURÍDICA • CONDICIONES DE EXPERIENCIA • CAPACIDAD FINANCIERA • CAPACIDAD ORGANIZACIONAL 5.1. CAPACIDAD JURÍDICA 5.1.1. CALIDAD PROPONENTE: Podrán participar todas las personas naturales, jurídicas, así como aquellas que conforman\n\n[...]",
-      "unspsc_exigidos": [
-        "81111800",
-        "81112200",
-        "81112300",
-        "43222500",
-        "43233200",
-        "81112500"
-      ],
-      "minimo_codigos": null,
-      "max_contratos": null,
-      "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
-      "recortado": true
     },
     "CO1.REQ.11431522": {
       "id_proceso": "CO1.REQ.11431522",
@@ -7628,7 +7674,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11432468": {
@@ -7654,7 +7700,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11433526": {
@@ -7666,7 +7712,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11435318": {
@@ -7692,7 +7738,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11435451": {
@@ -7704,7 +7750,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11436110": {
@@ -7732,43 +7778,8 @@
       "smmlv": [
         "892.30"
       ],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
-    },
-    "CO1.REQ.11436796": {
-      "id_proceso": "CO1.REQ.11436796",
-      "entidad": "DEFENSORÍA DEL PUEBLO",
-      "revisado_en": "2026-11-29",
-      "documentos_en_el_proceso": 21,
-      "estado_analisis": "sin_seccion_identificable",
-      "documentos": [
-        {
-          "nombre": "Documento complementario PROYECTO DE PLIEGO.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=892399077&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "Documento complementario PLIEGO DE CONDICIONES.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=898510158&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        }
-      ],
-      "texto": "",
-      "unspsc_exigidos": [
-        "81000000",
-        "81110000",
-        "81112200",
-        "81112202",
-        "81112500"
-      ],
-      "minimo_codigos": null,
-      "max_contratos": 3,
-      "smmlv": [
-        "130,49",
-        "200"
-      ],
-      "ultima_vez_en_radar": "2026-12-11",
-      "recortado": false
     },
     "CO1.REQ.11436909": {
       "id_proceso": "CO1.REQ.11436909",
@@ -7792,98 +7803,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
-      "recortado": true
-    },
-    "CO1.REQ.11437245": {
-      "id_proceso": "CO1.REQ.11437245",
-      "entidad": "DIRECCION GENERAL MARITIMA - SUBDIRECCION ADMINISTRATIVA Y FINANCIERA - SUBAFIN",
-      "revisado_en": "2026-12-06",
-      "documentos_en_el_proceso": 27,
-      "estado_analisis": "sin_seccion_identificable",
-      "documentos": [
-        {
-          "nombre": "A3-FOR-038 ESTUDIO PREVIO (1).pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=898480380&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        }
-      ],
-      "texto": "",
-      "unspsc_exigidos": [
-        "43233200",
-        "43222600"
-      ],
-      "minimo_codigos": 1,
-      "max_contratos": null,
-      "smmlv": [
-        "238"
-      ],
-      "ultima_vez_en_radar": "2026-12-11",
-      "recortado": false
-    },
-    "CO1.REQ.11437279": {
-      "id_proceso": "CO1.REQ.11437279",
-      "entidad": "SECRETARIA DE TRANSFORMACIÓN DIGITAL - GOBERNACIÓN DE CUNDINAMARCA",
-      "revisado_en": "2026-12-03",
-      "documentos_en_el_proceso": 39,
-      "estado_analisis": "ok",
-      "documentos": [
-        {
-          "nombre": "PLIEGO DE CONDICIONES DEFINITIVO 20261126 vf.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=898494789&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "6. PLIEGO DE CONDICIONES 20261113.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=892395898&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        }
-      ],
-      "texto": "Calle 26 #51-53 Bogotá D.C.\n Sede Administrativa - Torre Central Piso 7.\n Código Postal: 111321 – Teléfono: 7491513\n\f g. APODERADO PARA OFERENTES EXTRANJEROS:\nLos oferentes extranjeros sin sucursal o domicilio en Colombia deberán presentar\nsus propuestas a través de apoderado facultado para tal fin, con arreglo a las\ndisposiciones legales que rigen la materia. La persona natural o jurídica de origen\nextranjero, que no sea residente en Colombia, podrá presentar propuesta, previo\ncumplimiento de los requisitos generales establecidos para tal fin, aplicables a los\noferentes nacionales con las excepciones del caso y especialmente cumpliendo\nlos siguientes requisitos:\n • Cuando se trate de personas naturales extranjeras sin domicilio en el país\n o de personas jurídicas privadas extranjeras que no tengan establecida\n sucursal en Colombia, deberán acreditar la constitución de un apoderado\n (Poder Especial), domiciliado y residente en Colombia, debidamente\n facultado para presentar la propuesta y celebrar el contrato, así como para\n representarla administrativa, judicial o extrajudicialmente.\n • Deberá adjuntar el certificado de existencia y representación legal o el\n documento equivalente del país en que se haya constituido legalmente. Si\n el mismo se encuentra en idioma distinto al español o castellano oficial de\n la República de Colombia, debe presentarse en su lengua original junto con\n la traducción simple al castellano. En el evento en que el oferente extranjero\n ostente limitación en su capacidad de contratación o de oferta, deberá\n adjuntar el documento mediante el cual se remueva dicha limitación. En lo\n no previsto aquí expresamente, se aplicará el régimen dispuesto para los\n nacionales colombianos y que le sea aplicable a los extranjeros.\n • En cumplimiento de lo ord\n\n[...]",
-      "unspsc_exigidos": [
-        "81000000",
-        "81111800",
-        "81111509",
-        "81110000",
-        "81112215",
-        "81112200"
-      ],
-      "minimo_codigos": null,
-      "max_contratos": 3,
-      "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
-      "recortado": true
-    },
-    "CO1.REQ.11437337": {
-      "id_proceso": "CO1.REQ.11437337",
-      "entidad": "MUNICIPIO DE SAN JOSE DE CUCUTA.",
-      "revisado_en": "2026-12-03",
-      "documentos_en_el_proceso": 20,
-      "estado_analisis": "ok",
-      "documentos": [
-        {
-          "nombre": "8. ESTUDIOS PREVIOS TNS-1.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=898496660&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "9. INVITACION TNS-1.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=898496661&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        }
-      ],
-      "texto": "La necesidad expuesta anteriormente se satisface mediante la celebración de un contrato de prestación de servicios de forma\ndirecta con el titular de los derechos de autor de PORTAL TNS SECTOR PÚBLICO registrado en fecha 31 de agosto de\n2023, inscrito en el libro 13, tomo 96, y partida 52 del Ministerio del Interior - PAGOS TNS, registrado en fecha 31 de agosto\nde 2023, inscrito en el libro 13, tomo 96 y partida 54 del Ministerio del Interior – Dirección Nacional de Derechos de autor y\nquien cumple con las condiciones de idoneidad y experiencia para contribuir a los fines de la entidad territorial.\n\na) Disponibilidad de atención para el servicio en caso de eventualidades en sitio.\n b) Acompañamiento directo por asesores de TNS SAS para las diferentes dependencias de la Alcaldía de San José\n de Cúcuta.\n c) TNS SAS cuenta con políticas, manuales y procedimientos de seguridad de la información.\n d) TNS SAS, es el creador del sistema y mantienen una actualización y mejoramiento continuo para el uso de la\n Alcaldía.\n e) TNS SAS cuenta con una oficina principal en la ciudad de Cúcuta.\n f) TNS SAS cuenta con una experiencia relacionada de prestigio y reconocimiento departamental con entidades\n públicas.\n g) TNS SAS es una empresa con 32 años de experiencia en el desarrollo e implementación de Software, cuyos\n procesos se encuentran certificados con las normas ISO 9001:2015 e ISO/IEC 27001:2013 y que cuenta con un\n equipo de profesionales altamente capacitados, dispuestos a asumir los retos que plantean los vertiginosos cambios\n de la tecnología informática.\n h) TNS SAS está dedicada a suministrar soluciones informáticas con tecnología de punta para optimizar la gestión\n operativa y administrativa de las empresas del sector privado y público, proporcionando capacitación, soport\n\n[...]",
-      "unspsc_exigidos": [
-        "43231500",
-        "43231600",
-        "81112200",
-        "43231601",
-        "86101700"
-      ],
-      "minimo_codigos": null,
-      "max_contratos": null,
-      "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11437491": {
@@ -7921,7 +7841,7 @@
       "smmlv": [
         "581,07"
       ],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11437742": {
@@ -7951,7 +7871,7 @@
       "smmlv": [
         "581,07"
       ],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11438247": {
@@ -7975,7 +7895,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11438427": {
@@ -7987,7 +7907,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11438592": {
@@ -7999,7 +7919,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11438810": {
@@ -8014,7 +7934,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11438855": {
@@ -8042,7 +7962,7 @@
       "smmlv": [
         "100"
       ],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11438887": {
@@ -8063,7 +7983,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11438909": {
@@ -8137,32 +8057,23 @@
       "smmlv": [
         "100"
       ],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11438973": {
       "id_proceso": "CO1.REQ.11438973",
       "entidad": "AEROPUERTO INTERNACIONAL MATECAÑA",
-      "revisado_en": "2026-12-01",
-      "documentos_en_el_proceso": 22,
-      "estado_analisis": "ok",
-      "documentos": [
-        {
-          "nombre": "PROYECTO DE PLIEGO DE CONDICIONES ANALITICA DE DATOS.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=898959655&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        }
-      ],
-      "texto": "5 Experiencia Específica del Obligatoria\n Proponente\n 6 Propuesta Económica Obligatoria\n\nPara el efecto con su propuesta deberá adjuntar el Certificado de Inscripción y Clasificación en el\nRegistro Único de Proponentes (RUP), con el fin de que la entidad realice la verificación de la capacidad\njurídica, capacidad financiera y organización, condiciones de experiencia, entre otros, de conformidad\n\f SELECCIÓN ABREVIADA DE MENOR CUANTÍA\n PROYECTO DE PLIEGO DE CONDICIONES SAMC- PPC.1\n RENOVACIÓN Y ADMINISTRACIÓN\n PROCESO\n GESTIONADA DEL SISTEMA DE ANALÍTICA DE\n Nº 2026 – DATOS DEL AEROPUERTO INTERNACIONAL\n 108 MATECAÑA CON INFRAESTRUCTURA EN LA\n NUBE, INCLUYENDO EL MANTENIMIENTO Y\n SOPORTE TÉCNICO.\n\nNota. Si el proponente no tiene la antigüedad suficiente para aportar la información financiera de los\núltimo tres (3) años, deberá acreditar su capacidad financiera presentando el Certificado de Inscripción\ny Clasificación en el Registro Único de Proponentes – RUP, vigente y en firme, en el que se certifique\nla capacidad financiera con las cifras de los Estados Financieros desde su primer cierre fiscal.\n\f SELECCIÓN ABREVIADA DE MENOR CUANTÍA\n PROYECTO DE PLIEGO DE CONDICIONES SAMC- PPC.1\n RENOVACIÓN Y ADMINISTRACIÓN\n PROCESO\n GESTIONADA DEL SISTEMA DE ANALÍTICA DE\n Nº 2026 – DATOS DEL AEROPUERTO INTERNACIONAL\n 108 MATECAÑA CON INFRAESTRUCTURA EN LA\n NUBE, INCLUYENDO EL MANTENIMIENTO Y\n SOPORTE TÉCNICO.\n\nLos proponentes deben contar con una experiencia mínima comprobada en la ejecución de actividades\ndirectamente relacionadas con el objeto contractual. Esta experiencia se acreditará mediante la\npresentación de mínimo una (1) y máximo tres (3) certificaciones de contratos ejecutados y terminados,\nque el interesado haya ejecutado de manera individual o bajo la figura de consorcio/u\n\n[...]",
-      "unspsc_exigidos": [
-        "43232304",
-        "81111808"
-      ],
+      "revisado_en": "2026-12-12",
+      "documentos_en_el_proceso": 47,
+      "estado_analisis": "documentos_escaneados",
+      "documentos": [],
+      "texto": "",
+      "unspsc_exigidos": [],
       "minimo_codigos": null,
-      "max_contratos": 3,
+      "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
-      "recortado": true
+      "ultima_vez_en_radar": "2026-12-12",
+      "recortado": false
     },
     "CO1.REQ.11438978": {
       "id_proceso": "CO1.REQ.11438978",
@@ -8173,7 +8084,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11439046": {
@@ -8185,7 +8096,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11439073": {
@@ -8217,7 +8128,7 @@
         "223.31",
         "228.5"
       ],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11439355": {
@@ -8238,7 +8149,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11439406": {
@@ -8250,7 +8161,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11439434": {
@@ -8262,7 +8173,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11439618": {
@@ -8274,7 +8185,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11439700": {
@@ -8289,7 +8200,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11439793": {
@@ -8321,7 +8232,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11439930": {
@@ -8336,7 +8247,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11439936": {
@@ -8348,7 +8259,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11439963": {
@@ -8375,7 +8286,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11440013": {
@@ -8387,7 +8298,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11440039": {
@@ -8424,7 +8335,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11440471": {
@@ -8452,7 +8363,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11440565": {
@@ -8489,7 +8400,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11440604": {
@@ -8526,7 +8437,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11440938": {
@@ -8553,7 +8464,7 @@
         "61,03",
         "100"
       ],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11440986": {
@@ -8565,7 +8476,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11441079": {
@@ -8598,7 +8509,7 @@
         "30.000",
         "15.860"
       ],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11441158": {
@@ -8643,7 +8554,7 @@
       "smmlv": [
         "3922,17"
       ],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11441204": {
@@ -8655,7 +8566,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11441424": {
@@ -8676,7 +8587,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11441682": {
@@ -8712,7 +8623,7 @@
       "minimo_codigos": null,
       "max_contratos": 4,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11441790": {
@@ -8724,7 +8635,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11441842": {
@@ -8745,7 +8656,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11441888": {
@@ -8757,7 +8668,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11441977": {
@@ -8787,7 +8698,7 @@
       "minimo_codigos": null,
       "max_contratos": 3,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11442023": {
@@ -8819,7 +8730,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11442156": {
@@ -8831,7 +8742,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11442166": {
@@ -8843,7 +8754,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11442395": {
@@ -8858,7 +8769,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11442429": {
@@ -8870,7 +8781,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11442574": {
@@ -8891,7 +8802,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11442940": {
@@ -9036,7 +8947,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11443013": {
@@ -9062,7 +8973,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11443139": {
@@ -9090,7 +9001,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11443528": {
@@ -9173,7 +9084,7 @@
         "200",
         "42,76"
       ],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11444310": {
@@ -9185,7 +9096,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11444820": {
@@ -9197,19 +9108,19 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11445422": {
       "id_proceso": "CO1.REQ.11445422",
-      "revisado_en": "2026-12-03",
-      "documentos_en_el_proceso": 1,
+      "revisado_en": "2026-12-12",
+      "documentos_en_el_proceso": 2,
       "estado_analisis": "sin_documentos_de_requisitos",
       "documentos": [],
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11445563": {
@@ -9221,7 +9132,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11446630": {
@@ -9264,7 +9175,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11446868": {
@@ -9307,7 +9218,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11446894": {
@@ -9319,30 +9230,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
-      "recortado": false
-    },
-    "CO1.REQ.11448032": {
-      "id_proceso": "CO1.REQ.11448032",
-      "entidad": "COMISIÓN NACIONAL DEL SERVICIO CIVIL",
-      "revisado_en": "2026-12-06",
-      "documentos_en_el_proceso": 29,
-      "estado_analisis": "ok",
-      "documentos": [
-        {
-          "nombre": "1. MFC-ESTUDIOS PREVIOS 2026-2027 FINAL LIMPIO OK (2).pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=901501552&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        }
-      ],
-      "texto": "De conformidad con lo establecido en el artículo 50 de la Ley 789 de 2002, en\nconcordancia con el artículo 23 de la Ley 1150 de 2007, los oferentes deberán acreditar\nque se encuentran al día en el pago de aportes relativos al Sistema de Seguridad Social\nIntegral así como los propios del SENA, ICBF y Cajas de Compensación Familiar,\nmediante la presentación de certificación expedida por el revisor Fiscal, cuando sea el\ncaso, de acuerdo con los requerimientos de ley, o por el representante legal. En el evento\nque el oferente se encuentre incursos en alguna de las causales de exoneración previstas\nen la ley, deberá hacer esta manifestación por escrito (Ley 1607 de 2012).\n\nEn el evento en que la persona jurídica tenga menos de seis (6) meses de constituida,\ndeberá acreditar los pagos a partir de la fecha de su constitución. En caso de presentar\nacuerdo de pago con las entidades recaudadoras respecto de alguna de las obligaciones\nmencionadas, deberá manifestar que existe el acuerdo y que se encuentra al día en el\ncumplimiento del mismo. En este evento, el oferente deberá anexar certificación expedida\npor la entidad con la cual existe el acuerdo de pago.",
-      "unspsc_exigidos": [
-        "81112200"
-      ],
-      "minimo_codigos": null,
-      "max_contratos": null,
-      "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11448074": {
@@ -9375,7 +9263,7 @@
       "minimo_codigos": null,
       "max_contratos": 3,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11448311": {
@@ -9387,7 +9275,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11448359": {
@@ -9399,7 +9287,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11448419": {
@@ -9411,7 +9299,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11448421": {
@@ -9505,7 +9393,7 @@
         "131,20",
         "200"
       ],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11448545": {
@@ -9530,7 +9418,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11448798": {
@@ -9542,7 +9430,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11449205": {
@@ -9565,7 +9453,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11449208": {
@@ -9588,7 +9476,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11449409": {
@@ -9603,7 +9491,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11449529": {
@@ -9628,7 +9516,7 @@
         "39,46",
         "200"
       ],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11449618": {
@@ -9640,7 +9528,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11449684": {
@@ -9671,7 +9559,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11449958": {
@@ -9694,7 +9582,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11450320": {
@@ -9709,7 +9597,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11450650": {
@@ -9721,7 +9609,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11451038": {
@@ -9733,7 +9621,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11451231": {
@@ -9748,7 +9636,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11451456": {
@@ -9778,7 +9666,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11451504": {
@@ -9804,7 +9692,7 @@
       "minimo_codigos": null,
       "max_contratos": 2,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11451738": {
@@ -9827,7 +9715,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11451801": {
@@ -9857,39 +9745,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
-      "recortado": false
-    },
-    "CO1.REQ.11451832": {
-      "id_proceso": "CO1.REQ.11451832",
-      "entidad": "PERSONERIA DISTRITAL DE SANTIAGO DE CALI",
-      "revisado_en": "2026-12-05",
-      "documentos_en_el_proceso": 25,
-      "estado_analisis": "ok",
-      "documentos": [
-        {
-          "nombre": "PLIEGO DE CONDICIONES DEFINITIVO - ELEMENTOS TECNOLOGICOS.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=900630180&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "PROYECTO PLIEGO DE CONDICIONES - ELEMENTOS TECNOLOGICOS.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=895378795&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        }
-      ],
-      "texto": "De acuerdo con el artículo 2.2.1.1.2.1.1. numeral 3 del Decreto 1082 de 2015, en\ncumplimiento de la selección objetiva del contratista, se deberán establecer los criterios\nque serán objeto de evaluación y clasificación, los cuales permiten concluir de manera\nprecisa que la escogencia del contratista se realiza de acuerdo con el ofrecimiento más\nfavorable para la entidad y los fines que ella busca. Dichos criterios no podrán\ndeterminarse al arbitrio o capricho de un funcionario público, sino de acuerdo con los\nprincipios y criterios previstos en el numeral 2 del artículo 5 de la Ley 1150 de 2007\nmodificado por el artículo 88 de la Ley 1474 de 2011. Así mismo, se establecerán los\ncriterios de selección teniendo en cuenta lo dicho por Colombia Compra Eficiente como\nEnte Rector de la Contratación Pública en Colombia, para determinar y verificar los\nrequisitos habilitantes en los procesos de contratación en forma adecuada y proporcional\na la naturaleza y valor del contrato, es decir que deberá atenderse a la relación entre el\ncontrato que se pretende celebrar y la experiencia del proponente y su capacidad jurídica,\nfinanciera y organizacional.\n\nConforme a lo establecido en el artículo 5 de la ley 1150 de 2007, modificado por la Ley\n1882 de 2018 y el artículo 2.2.1.1.1.5.3. del decreto 1082 de 2015, la capacidad jurídica,\nla capacidad financiera, la experiencia general y la capacidad de organización de los\nproponentes, serán objeto de verificación de cumplimiento en el RUP como requisitos\nhabilitantes para la participación en el proceso de selección y no otorgarán puntaje.",
-      "unspsc_exigidos": [
-        "43211500",
-        "43211700",
-        "43211900",
-        "43233000",
-        "43231500"
-      ],
-      "minimo_codigos": null,
-      "max_contratos": 2,
-      "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11452154": {
@@ -9915,7 +9771,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11452235": {
@@ -9930,7 +9786,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11452398": {
@@ -9968,7 +9824,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11452485": {
@@ -9998,7 +9854,7 @@
       "smmlv": [
         "72,12"
       ],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11452506": {
@@ -10029,7 +9885,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11452634": {
@@ -10060,7 +9916,7 @@
       "minimo_codigos": null,
       "max_contratos": 3,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11452818": {
@@ -10072,7 +9928,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11453025": {
@@ -10098,7 +9954,7 @@
       "minimo_codigos": null,
       "max_contratos": 3,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11453643": {
@@ -10125,7 +9981,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11454147": {
@@ -10154,7 +10010,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11454261": {
@@ -10181,7 +10037,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11454506": {
@@ -10202,7 +10058,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11454549": {
@@ -10214,7 +10070,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11454668": {
@@ -10226,7 +10082,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11454692": {
@@ -10247,7 +10103,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11454718": {
@@ -10280,7 +10136,7 @@
       "smmlv": [
         "117,044354"
       ],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11455019": {
@@ -10311,7 +10167,7 @@
       "minimo_codigos": null,
       "max_contratos": 3,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11455339": {
@@ -10323,7 +10179,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11455361": {
@@ -10335,7 +10191,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11455507": {
@@ -10361,7 +10217,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11455592": {
@@ -10373,7 +10229,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11455727": {
@@ -10394,7 +10250,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11455861": {
@@ -10406,7 +10262,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11455891": {
@@ -10418,7 +10274,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11455904": {
@@ -10449,7 +10305,7 @@
       "minimo_codigos": null,
       "max_contratos": 3,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11456043": {
@@ -10461,7 +10317,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11456076": {
@@ -10473,7 +10329,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11456281": {
@@ -10485,7 +10341,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11456290": {
@@ -10497,7 +10353,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11456406": {
@@ -10523,7 +10379,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11457368": {
@@ -10535,7 +10391,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11457513": {
@@ -10558,7 +10414,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11457518": {
@@ -10570,7 +10426,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11457519": {
@@ -10582,7 +10438,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11457558": {
@@ -10594,7 +10450,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11458123": {
@@ -10606,22 +10462,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
-      "recortado": false
-    },
-    "CO1.REQ.11458225": {
-      "id_proceso": "CO1.REQ.11458225",
-      "entidad": "MUNICIPIO DE FLORIDA",
-      "revisado_en": "2026-12-06",
-      "documentos_en_el_proceso": 36,
-      "estado_analisis": "documentos_escaneados",
-      "documentos": [],
-      "texto": "",
-      "unspsc_exigidos": [],
-      "minimo_codigos": null,
-      "max_contratos": null,
-      "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11458366": {
@@ -10633,7 +10474,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11458458": {
@@ -10645,7 +10486,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11458475": {
@@ -10678,7 +10519,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11458644": {
@@ -10716,7 +10557,7 @@
       "minimo_codigos": null,
       "max_contratos": 3,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11458652": {
@@ -10788,7 +10629,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11458677": {
@@ -10800,7 +10641,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11458727": {
@@ -10812,7 +10653,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11458746": {
@@ -10849,7 +10690,7 @@
       "minimo_codigos": null,
       "max_contratos": 2,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11458753": {
@@ -10886,7 +10727,7 @@
         "50.525",
         "280"
       ],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11458764": {
@@ -10912,7 +10753,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11458870": {
@@ -10938,7 +10779,7 @@
       "smmlv": [
         "238"
       ],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11458931": {
@@ -10972,7 +10813,7 @@
       "minimo_codigos": 1,
       "max_contratos": 5,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11459448": {
@@ -11064,7 +10905,7 @@
       "smmlv": [
         "200"
       ],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11459602": {
@@ -11076,7 +10917,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11459716": {
@@ -11135,7 +10976,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11459796": {
@@ -11232,7 +11073,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11459920": {
@@ -11327,7 +11168,7 @@
       "smmlv": [
         "72,45"
       ],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11460049": {
@@ -11358,7 +11199,7 @@
       "smmlv": [
         "128,82"
       ],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11460169": {
@@ -11407,7 +11248,7 @@
         "280",
         "30"
       ],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11460246": {
@@ -11556,7 +11397,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11460810": {
@@ -11656,7 +11497,7 @@
       "smmlv": [
         "200"
       ],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11461215": {
@@ -11688,7 +11529,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11462842": {
@@ -11725,7 +11566,7 @@
       "minimo_codigos": null,
       "max_contratos": 2,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11462945": {
@@ -11737,7 +11578,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11463480": {
@@ -11752,7 +11593,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11463515": {
@@ -11781,7 +11622,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11463627": {
@@ -11927,19 +11768,22 @@
       "smmlv": [
         "821,08"
       ],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11463816": {
       "id_proceso": "CO1.REQ.11463816",
-      "revisado_en": "2026-12-10",
-      "documentos_en_el_proceso": 1,
-      "estado_analisis": "sin_documentos_de_requisitos",
+      "entidad": "INSTITUTO DE HIDROLOGIA, METEOROLOGÍA Y ESTUDIOS AMBIENTALES",
+      "revisado_en": "2026-12-12",
+      "documentos_en_el_proceso": 6,
+      "estado_analisis": "documentos_escaneados",
       "documentos": [],
       "texto": "",
       "unspsc_exigidos": [],
+      "minimo_codigos": null,
+      "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11464028": {
@@ -11967,7 +11811,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11464384": {
@@ -11996,7 +11840,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11464592": {
@@ -12008,7 +11852,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11464614": {
@@ -12041,7 +11885,7 @@
       "smmlv": [
         "103.7"
       ],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11464675": {
@@ -12056,7 +11900,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11464683": {
@@ -12068,20 +11912,33 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11464692": {
       "id_proceso": "CO1.REQ.11464692",
-      "revisado_en": "2026-12-10",
-      "documentos_en_el_proceso": 0,
-      "estado_analisis": "sin_documentos",
-      "documentos": [],
-      "texto": "",
-      "unspsc_exigidos": [],
+      "entidad": "MINISTERIO DE HACIENDA Y CREDITO PUBLICO",
+      "revisado_en": "2026-12-12",
+      "documentos_en_el_proceso": 7,
+      "estado_analisis": "ok",
+      "documentos": [
+        {
+          "nombre": "4_CONDICIONES_GENERALES_Y_PARTICULARES_INVITACION_PUBLICA.pdf",
+          "extension": "pdf",
+          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=902738022&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
+        }
+      ],
+      "texto": "1.8 CLASIFICADOR DE BIENES Y SERVICIOS:\nTeniendo en cuenta los requerimientos técnicos exigidos, los códigos de clasificación UNSPSC\nson los siguientes:\n\nLos soportes documentales que acompañan la OFERTA y que constituyen los requisitos mínimos\nhabilitantes deben contener toda la información referente al PROPONENTE, con el fin de verificar\nsu identidad, representación, inhabilidades, incompatibilidades, capacidad legal y experiencia.\n\n5.3.1.1 EXPERIENCIA DEL PROPONENTE:\nSiendo esta experiencia aquella con la que cuenta el proponente y que se relaciona directamente\ncon el objeto del proceso de selección, el proponente anexará, como requisito habilitante a su\noferta lo siguiente:\n\nLos Proponentes deben acreditar su experiencia a través del diligenciamiento del Anexo No. 6 –\nExperiencia del proponente.\n\nReglas aplicables a la experiencia habilitante del proponente:\n\n1. Nombre o razón social del contratante.\n 2. Nombre o razón social del contratista.\n 3. Objeto o alcance u obligaciones o actividades del contrato.\n 4. Fecha de suscripción o inicio del contrato (día/mes/año).\n 5. Fecha de terminación o Cesión del contrato (día/mes/año). En el evento que se haya\n presentado cesión dentro del contrato acreditado, en la certificación deberá constar la\n misma.\n 6. Valor del contrato, donde se evidencie claramente que está relacionado con la experiencia\n requerida en el presente numeral.\n 7. Identificación y/o cargo de la persona que expide la certificación.\n\nEn caso de que las certificaciones aportadas incluyan actividades a las requeridas para acreditar\nla experiencia en el presente numeral, para efectos de verificación deberá(n) discriminar el valor\ndetallado por actividades, con el fin de evidenciar el cumplimiento tanto de las actividades como\nde la relación en función del pr\n\n[...]",
+      "unspsc_exigidos": [
+        "43232100",
+        "81112200",
+        "81112500"
+      ],
+      "minimo_codigos": null,
+      "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
-      "recortado": false
+      "ultima_vez_en_radar": "2026-12-12",
+      "recortado": true
     },
     "CO1.REQ.11464782": {
       "id_proceso": "CO1.REQ.11464782",
@@ -12161,7 +12018,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11464934": {
@@ -12173,7 +12030,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11465130": {
@@ -12185,7 +12042,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11465267": {
@@ -12197,7 +12054,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11465709": {
@@ -12355,7 +12212,7 @@
       "minimo_codigos": null,
       "max_contratos": 3,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11466039": {
@@ -12367,7 +12224,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11466174": {
@@ -12396,7 +12253,7 @@
       "minimo_codigos": null,
       "max_contratos": 3,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11466226": {
@@ -12427,7 +12284,7 @@
       "minimo_codigos": null,
       "max_contratos": 3,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11466754": {
@@ -12456,7 +12313,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11466769": {
@@ -12487,7 +12344,7 @@
       "minimo_codigos": null,
       "max_contratos": 3,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11466969": {
@@ -12619,7 +12476,7 @@
       "smmlv": [
         "30.000"
       ],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11467005": {
@@ -12631,7 +12488,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11467196": {
@@ -12674,7 +12531,7 @@
       "smmlv": [
         "469.522"
       ],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11467201": {
@@ -12717,7 +12574,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11467277": {
@@ -12748,7 +12605,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11467406": {
@@ -12772,7 +12629,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11468225": {
@@ -12784,7 +12641,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11468293": {
@@ -12825,7 +12682,7 @@
       "minimo_codigos": 1,
       "max_contratos": 3,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11468580": {
@@ -12837,7 +12694,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11468996": {
@@ -12849,19 +12706,19 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11469025": {
       "id_proceso": "CO1.REQ.11469025",
-      "revisado_en": "2026-12-10",
-      "documentos_en_el_proceso": 0,
-      "estado_analisis": "sin_documentos",
+      "revisado_en": "2026-12-12",
+      "documentos_en_el_proceso": 7,
+      "estado_analisis": "sin_documentos_de_requisitos",
       "documentos": [],
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11469485": {
@@ -12873,7 +12730,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11469543": {
@@ -12885,7 +12742,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11469625": {
@@ -12945,7 +12802,7 @@
         "405,50",
         "202,75"
       ],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11469635": {
@@ -12957,7 +12814,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11470100": {
@@ -12969,7 +12826,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11470293": {
@@ -12981,7 +12838,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11470640": {
@@ -12993,7 +12850,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11470759": {
@@ -13008,7 +12865,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11470851": {
@@ -13034,19 +12891,19 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11470997": {
       "id_proceso": "CO1.REQ.11470997",
-      "revisado_en": "2026-12-10",
-      "documentos_en_el_proceso": 0,
-      "estado_analisis": "sin_documentos",
+      "revisado_en": "2026-12-12",
+      "documentos_en_el_proceso": 2,
+      "estado_analisis": "sin_documentos_de_requisitos",
       "documentos": [],
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11471175": {
@@ -13058,7 +12915,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11471218": {
@@ -13070,7 +12927,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11471457": {
@@ -13082,7 +12939,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11471468": {
@@ -13103,7 +12960,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11471498": {
@@ -13132,7 +12989,7 @@
       "minimo_codigos": null,
       "max_contratos": 3,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11471708": {
@@ -13160,7 +13017,7 @@
       "minimo_codigos": null,
       "max_contratos": 2,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11472004": {
@@ -13196,7 +13053,7 @@
       "smmlv": [
         "821,08"
       ],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11472059": {
@@ -13208,7 +13065,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11472071": {
@@ -13296,7 +13153,7 @@
         "10",
         "198,5476"
       ],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11472218": {
@@ -13308,7 +13165,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11472412": {
@@ -13320,7 +13177,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11472482": {
@@ -13348,8 +13205,31 @@
       "smmlv": [
         "698,39"
       ],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
+    },
+    "CO1.REQ.11472556": {
+      "id_proceso": "CO1.REQ.11472556",
+      "entidad": "DIRECCIÓN GENERAL DE SANIDAD MILITAR+",
+      "revisado_en": "2026-12-12",
+      "documentos_en_el_proceso": 17,
+      "estado_analisis": "ok",
+      "documentos": [
+        {
+          "nombre": "2. Estudio Previo final.docx.pdf",
+          "extension": "pdf",
+          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=904629966&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
+        }
+      ],
+      "texto": "El contratista deberá brindar los servicios de mantenimiento, soporte y actualización del sistema de\n información KACTUS-HCM, incluidos los módulos Smart People y Recobro de Incapacidades,\n garantizando el correcto funcionamiento de las soluciones contratadas. Para la atención de las\n necesidades que requieran consultoría especializada, deberá disponer como mínimo de un (1)\n consultor con formación profesional, conocimiento de los módulos licenciados por la Dirección\n General de Sanidad Militar y experiencia certificada de al menos tres (3) años en actividades de\n mantenimiento, actualización y soporte del producto KACTUS-HCM, cuyas actividades serán\n gestionadas mediante la mesa de servicio Service Agreement Center (SAC). Las actividades\n correspondientes al mantenimiento, soporte y actualización de las soluciones contratadas no\n afectarán la bolsa de horas de consultoría.",
+      "unspsc_exigidos": [
+        "81112200"
+      ],
+      "minimo_codigos": null,
+      "max_contratos": null,
+      "smmlv": [],
+      "ultima_vez_en_radar": "2026-12-12",
+      "recortado": false
     },
     "CO1.REQ.11472670": {
       "id_proceso": "CO1.REQ.11472670",
@@ -13449,7 +13329,7 @@
       "minimo_codigos": 3,
       "max_contratos": 3,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11472769": {
@@ -13470,7 +13350,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11472910": {
@@ -13508,7 +13388,7 @@
         "380,30",
         "1.750.905"
       ],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11473308": {
@@ -13520,7 +13400,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11473547": {
@@ -13551,7 +13431,7 @@
       "smmlv": [
         "1.000.000"
       ],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11473706": {
@@ -13566,7 +13446,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11473887": {
@@ -13581,7 +13461,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11474805": {
@@ -13611,7 +13491,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11474811": {
@@ -13643,7 +13523,7 @@
         "89",
         "80"
       ],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11474935": {
@@ -13655,7 +13535,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11476177": {
@@ -13682,7 +13562,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11476315": {
@@ -13704,7 +13584,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11476427": {
@@ -13773,7 +13653,7 @@
       "smmlv": [
         "200"
       ],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11476688": {
@@ -13797,7 +13677,7 @@
       "smmlv": [
         "1"
       ],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": true
     },
     "CO1.REQ.11476811": {
@@ -13812,7 +13692,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11477196": {
@@ -13824,7 +13704,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11477298": {
@@ -13836,7 +13716,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11477775": {
@@ -13848,7 +13728,30 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
+      "recortado": false
+    },
+    "CO1.REQ.11477975": {
+      "id_proceso": "CO1.REQ.11477975",
+      "entidad": "ALCALDIA LOCAL DE USAQUEN",
+      "revisado_en": "2026-12-12",
+      "documentos_en_el_proceso": 3,
+      "estado_analisis": "ok",
+      "documentos": [
+        {
+          "nombre": "Estudio Previo Asitencial II - CRISTIAN BELTRAN.pdf",
+          "extension": "pdf",
+          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=906010419&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
+        }
+      ],
+      "texto": "ASISTENCIAL II Título de Bachiller 24 meses de experiencia Desde $2.146.001\n laboral debidamente certificada hasta $ 3.095.000\n\nDe conformidad con el Artículo 2.2.1.2.1.4.9. del Decreto Nacional 1082 de 2015, para la prestación de\nservicios profesionales y/o de apoyo a la gestión o para la ejecución de trabajos artísticos que solo pueden\nencomendarse a determinadas personas naturales, “las Entidades pueden contratar bajo la modalidad de\ncontratación directa la prestación de servicios profesionales y de apoyo a la gestión con la persona natural o jurídica que\nesté en capacidad de ejecutar el objeto del contrato, siempre y cuando la Entidad verifique la idoneidad o experiencia\nrequerida y relacionada con el área de que se trate. En este caso, no es necesario que la Entidad haya obtenido\npreviamente varias ofertas, de lo cual el ordenador del gasto debe dejar constancia escrita.\nLos servicios profesionales y de apoyo a la gestión corresponden a aquellos de naturaleza intelectual diferentes a los de\nconsultoría que se derivan del cumplimiento de las funciones de la entidad; así como los relacionados con actividades\noperativas, logísticas, o asistenciales.”\nPara la prestación del servicio requerido y en concordancia con la descripción de la necesidad\nseñalada, se requiere contar con una persona que cumpla los siguientes requisitos mínimos de\nidoneidad y/o experiencia, los cuales están directamente relacionados con el área a contratar y de\nconformidad con lo establecido en la resolución vigente por la cual se adopta la tabla de honorarios\n\nEXPERIENCIA 24 meses de experiencia laboral debidamente certificada",
+      "unspsc_exigidos": [
+        "80111600"
+      ],
+      "minimo_codigos": null,
+      "max_contratos": null,
+      "smmlv": [],
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11478085": {
@@ -13860,7 +13763,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11478183": {
@@ -13909,7 +13812,7 @@
       "smmlv": [
         "100"
       ],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     },
     "CO1.REQ.11478514": {
@@ -13921,7 +13824,196 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-11",
+      "ultima_vez_en_radar": "2026-12-12",
+      "recortado": false
+    },
+    "CO1.REQ.11487688": {
+      "id_proceso": "CO1.REQ.11487688",
+      "entidad": "ALCALDIA LOCAL DE ENGATIVÁ",
+      "revisado_en": "2026-12-12",
+      "documentos_en_el_proceso": 11,
+      "estado_analisis": "documentos_escaneados",
+      "documentos": [],
+      "texto": "",
+      "unspsc_exigidos": [],
+      "minimo_codigos": null,
+      "max_contratos": null,
+      "smmlv": [],
+      "ultima_vez_en_radar": "2026-12-12",
+      "recortado": false
+    },
+    "CO1.REQ.11488437": {
+      "id_proceso": "CO1.REQ.11488437",
+      "revisado_en": "2026-12-12",
+      "documentos_en_el_proceso": 1,
+      "estado_analisis": "sin_documentos_de_requisitos",
+      "documentos": [],
+      "texto": "",
+      "unspsc_exigidos": [],
+      "smmlv": [],
+      "ultima_vez_en_radar": "2026-12-12",
+      "recortado": false
+    },
+    "CO1.REQ.11490984": {
+      "id_proceso": "CO1.REQ.11490984",
+      "revisado_en": "2026-12-12",
+      "documentos_en_el_proceso": 2,
+      "estado_analisis": "sin_documentos_de_requisitos",
+      "documentos": [],
+      "texto": "",
+      "unspsc_exigidos": [],
+      "smmlv": [],
+      "ultima_vez_en_radar": "2026-12-12",
+      "recortado": false
+    },
+    "CO1.REQ.11491209": {
+      "id_proceso": "CO1.REQ.11491209",
+      "revisado_en": "2026-12-12",
+      "documentos_en_el_proceso": 2,
+      "estado_analisis": "sin_documentos_de_requisitos",
+      "documentos": [],
+      "texto": "",
+      "unspsc_exigidos": [],
+      "smmlv": [],
+      "ultima_vez_en_radar": "2026-12-12",
+      "recortado": false
+    },
+    "CO1.REQ.11491307": {
+      "id_proceso": "CO1.REQ.11491307",
+      "entidad": "HOSPITAL MILITAR CENTRAL",
+      "revisado_en": "2026-12-12",
+      "documentos_en_el_proceso": 35,
+      "estado_analisis": "documentos_escaneados",
+      "documentos": [],
+      "texto": "",
+      "unspsc_exigidos": [],
+      "minimo_codigos": null,
+      "max_contratos": null,
+      "smmlv": [],
+      "ultima_vez_en_radar": "2026-12-12",
+      "recortado": false
+    },
+    "CO1.REQ.11491810": {
+      "id_proceso": "CO1.REQ.11491810",
+      "entidad": "MINISTERIO DE IGUALDAD Y EQUIDAD, EN LIQUIDACION",
+      "revisado_en": "2026-12-12",
+      "documentos_en_el_proceso": 7,
+      "estado_analisis": "documentos_escaneados",
+      "documentos": [],
+      "texto": "",
+      "unspsc_exigidos": [],
+      "minimo_codigos": null,
+      "max_contratos": null,
+      "smmlv": [],
+      "ultima_vez_en_radar": "2026-12-12",
+      "recortado": false
+    },
+    "CO1.REQ.11491870": {
+      "id_proceso": "CO1.REQ.11491870",
+      "entidad": "INSTITUTO DISTRITAL PARA LA PROTECCIÓN DE LA NIÑEZ Y LA JUVENTUD - IDIPRON*",
+      "revisado_en": "2026-12-12",
+      "documentos_en_el_proceso": 37,
+      "estado_analisis": "documentos_escaneados",
+      "documentos": [],
+      "texto": "",
+      "unspsc_exigidos": [],
+      "minimo_codigos": null,
+      "max_contratos": null,
+      "smmlv": [],
+      "ultima_vez_en_radar": "2026-12-12",
+      "recortado": false
+    },
+    "CO1.REQ.11491952": {
+      "id_proceso": "CO1.REQ.11491952",
+      "revisado_en": "2026-12-12",
+      "documentos_en_el_proceso": 7,
+      "estado_analisis": "sin_documentos_de_requisitos",
+      "documentos": [],
+      "texto": "",
+      "unspsc_exigidos": [],
+      "smmlv": [],
+      "ultima_vez_en_radar": "2026-12-12",
+      "recortado": false
+    },
+    "CO1.REQ.11491965": {
+      "id_proceso": "CO1.REQ.11491965",
+      "revisado_en": "2026-12-12",
+      "documentos_en_el_proceso": 1,
+      "estado_analisis": "sin_documentos_de_requisitos",
+      "documentos": [],
+      "texto": "",
+      "unspsc_exigidos": [],
+      "smmlv": [],
+      "ultima_vez_en_radar": "2026-12-12",
+      "recortado": false
+    },
+    "CO1.REQ.11492135": {
+      "id_proceso": "CO1.REQ.11492135",
+      "revisado_en": "2026-12-12",
+      "documentos_en_el_proceso": 9,
+      "estado_analisis": "sin_documentos_de_requisitos",
+      "documentos": [],
+      "texto": "",
+      "unspsc_exigidos": [],
+      "smmlv": [],
+      "ultima_vez_en_radar": "2026-12-12",
+      "recortado": false
+    },
+    "CO1.REQ.11492229": {
+      "id_proceso": "CO1.REQ.11492229",
+      "entidad": "SECRETARIA DISTRITAL DE HACIENDA",
+      "revisado_en": "2026-12-12",
+      "documentos_en_el_proceso": 6,
+      "estado_analisis": "documentos_escaneados",
+      "documentos": [],
+      "texto": "",
+      "unspsc_exigidos": [],
+      "minimo_codigos": null,
+      "max_contratos": null,
+      "smmlv": [],
+      "ultima_vez_en_radar": "2026-12-12",
+      "recortado": false
+    },
+    "CO1.REQ.11492344": {
+      "id_proceso": "CO1.REQ.11492344",
+      "revisado_en": "2026-12-12",
+      "documentos_en_el_proceso": 4,
+      "estado_analisis": "sin_documentos_de_requisitos",
+      "documentos": [],
+      "texto": "",
+      "unspsc_exigidos": [],
+      "smmlv": [],
+      "ultima_vez_en_radar": "2026-12-12",
+      "recortado": false
+    },
+    "CO1.REQ.11492361": {
+      "id_proceso": "CO1.REQ.11492361",
+      "entidad": "ALCALDIA  MUNICIPIO DE IBAGUE*",
+      "revisado_en": "2026-12-12",
+      "documentos_en_el_proceso": 7,
+      "estado_analisis": "documentos_escaneados",
+      "documentos": [],
+      "texto": "",
+      "unspsc_exigidos": [],
+      "minimo_codigos": null,
+      "max_contratos": null,
+      "smmlv": [],
+      "ultima_vez_en_radar": "2026-12-12",
+      "recortado": false
+    },
+    "CO1.REQ.11492697": {
+      "id_proceso": "CO1.REQ.11492697",
+      "entidad": "AEROPUERTO INTERNACIONAL MATECAÑA",
+      "revisado_en": "2026-12-12",
+      "documentos_en_el_proceso": 47,
+      "estado_analisis": "documentos_escaneados",
+      "documentos": [],
+      "texto": "",
+      "unspsc_exigidos": [],
+      "minimo_codigos": null,
+      "max_contratos": null,
+      "smmlv": [],
+      "ultima_vez_en_radar": "2026-12-12",
       "recortado": false
     }
   },
