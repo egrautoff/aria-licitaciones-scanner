@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-13T11:01:22.229Z",
+  "generated_at": "2026-12-13T20:01:04.635Z",
   "dia": "2026-12-13",
   "window_days": 15,
   "source_dataset": "datos.gov.co / p6dx-8zbt (SECOP II)",
   "secop_corte": "2026-12-10T18:50:33",
-  "secop_atraso_horas": 59,
+  "secop_atraso_horas": 68,
   "secop_atrasado": false,
   "secop_atraso_aviso_horas": 84,
-  "total_scanned": 2663,
-  "total_matched": 203,
+  "total_scanned": 2648,
+  "total_matched": 202,
   "total_destacados": 2,
   "total_nuevos": 2,
   "items": [
@@ -5109,31 +5109,6 @@
       "primera_vez_visto": "2026-12-03",
       "dias_en_radar": 11,
       "es_nuevo": false
-    },
-    {
-      "id_proceso": "CO1.REQ.11444820",
-      "fuente": "SECOP II",
-      "entidad": "DILOF",
-      "unspsc": "V1.81111800",
-      "id_portafolio": "CO1.BDOS.11252518",
-      "fecha_cierre": "2026-12-01T14:00:00.000",
-      "lotes": 0,
-      "fecha_publicacion": "2026-11-28T16:00:43.874",
-      "descripcion": "DESARROLLO, SOPORTE TÉCNICO, MANTENIMIENTO Y ACTUALIZACIÓN PARA LA SEDE ELECTRÓNICA WWW.POLICIA.GOV.CO Y LA REVISTA DIGITAL DE LA POLICÍA NACIONAL Y SUS APLICACIONES MÓVILES",
-      "valor": 0,
-      "estado": "Evaluación",
-      "modalidad": "Solicitud de información a los Proveedores",
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11297121",
-      "matched_groups": [
-        "Liferay / Portal"
-      ],
-      "matched_keywords": [
-        "sede electronica"
-      ],
-      "destacado": false,
-      "primera_vez_visto": "2026-12-03",
-      "dias_en_radar": 11,
-      "es_nuevo": false
     }
   ],
   "candidatos_exploratorios": [
@@ -6791,18 +6766,6 @@
       "id_proceso": "CO1.REQ.11444310",
       "revisado_en": "2026-12-03",
       "documentos_en_el_proceso": 5,
-      "estado_analisis": "sin_documentos_de_requisitos",
-      "documentos": [],
-      "texto": "",
-      "unspsc_exigidos": [],
-      "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-13",
-      "recortado": false
-    },
-    "CO1.REQ.11444820": {
-      "id_proceso": "CO1.REQ.11444820",
-      "revisado_en": "2026-12-03",
-      "documentos_en_el_proceso": 1,
       "estado_analisis": "sin_documentos_de_requisitos",
       "documentos": [],
       "texto": "",
