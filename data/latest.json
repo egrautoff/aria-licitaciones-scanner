@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-13T05:17:59.136Z",
+  "generated_at": "2026-12-13T11:01:22.229Z",
   "dia": "2026-12-13",
   "window_days": 15,
   "source_dataset": "datos.gov.co / p6dx-8zbt (SECOP II)",
   "secop_corte": "2026-12-10T18:50:33",
-  "secop_atraso_horas": 53,
+  "secop_atraso_horas": 59,
   "secop_atrasado": false,
   "secop_atraso_aviso_horas": 84,
-  "total_scanned": 2665,
+  "total_scanned": 2663,
   "total_matched": 203,
   "total_destacados": 2,
   "total_nuevos": 2,
@@ -11779,19 +11779,90 @@
     }
   },
   "mercado": {
-    "generado": "2026-12-12T11:02:05.471Z",
-    "adjudicaciones": 996,
+    "generado": "2026-12-13T11:03:57.996Z",
+    "adjudicaciones": 985,
     "vencen": 134,
-    "paa": 23,
+    "paa": 17,
     "planes": {
-      "dia": "2026-12-12",
+      "dia": "2026-12-13",
       "entidades": 62,
       "con_plan": 21,
-      "lineas": 1009,
-      "novedades_14d": 206,
-      "nuevas_hoy": 0,
-      "nuevas": [],
-      "planes_nuevos": []
+      "lineas": 816,
+      "novedades_14d": 13,
+      "nuevas_hoy": 13,
+      "nuevas": [
+        {
+          "ent": "Banco Agrario",
+          "anio": 2026,
+          "mes": "enero",
+          "valor": 43692854449,
+          "desc": "PAC-2026-1829; DISEÑO; IMPLEMENTACION Y OPERACION DE UNA BODEGA DIGITAL APALANCADO EN UN SOFTWARE DE GESTION DOCUMENTAL PARA LA RECEPCION; ENVIO; CLASIFICACION; CUSTODIA; ADMINISTRACION Y DISPOSICION…",
+          "aria": false
+        },
+        {
+          "ent": "Banco Agrario",
+          "anio": 2026,
+          "mes": "septiembre",
+          "valor": 2060868000,
+          "desc": "PAC-2026-1148; SERVICIO DE SOPORTE; MANTENIMIENTO Y ARRENDAMIENTO DE LICENCIAS PARA LA HERRAMIENTA NIIF 9",
+          "aria": false
+        },
+        {
+          "ent": "Puerta de Oro",
+          "anio": 2026,
+          "mes": "octubre",
+          "valor": 1578644361,
+          "desc": "PRESTACION DE SERVICIOS ESPECIALIZADOS DE INGENIERIA PARA LA REACTIVACION; ACTUALIZACION DEL SOFTWARE DE CONTROL INDUSTRIAL; CALIBRACION DE LOS SISTEMAS DE SEGURIDAD; AUTONIVELACION; MONTAJE DE REPUE…",
+          "aria": false
+        },
+        {
+          "ent": "Puerta de Oro",
+          "anio": 2026,
+          "mes": "octubre",
+          "valor": 791581098,
+          "desc": "SUMINISTRO; INSTALACION Y PUESTA EN FUNCIONAMIENTO DE N SISTEMA AUTOMATIZADO DE CONTROL Y VALIDACION DE ACCESO DE PASAJEROS A LAS AREAS DE PRESEGURIDAD NACIONAL E INTERNACIONAL DEL AEROPUERTO INTERNA…",
+          "aria": false
+        },
+        {
+          "ent": "Banco Agrario",
+          "anio": 2026,
+          "mes": "noviembre",
+          "valor": 250000000,
+          "desc": "PAC-2026-1008; CUBRIR LA SUSCRIPCION A HERRAMIENTA DE DEBIDA DILIGENCIA",
+          "aria": false
+        },
+        {
+          "ent": "Banco Agrario",
+          "anio": 2026,
+          "mes": "noviembre",
+          "valor": 200000000,
+          "desc": "PAC-2026-1010; CUBRIR LA SUCRIPCION A HERRAMIENTA AML",
+          "aria": false
+        },
+        {
+          "ent": "Puerta de Oro",
+          "anio": 2026,
+          "mes": "octubre",
+          "valor": 105000000,
+          "desc": "ADQUISICION DE SOLUCIONES TECNOLOGICAS INTEGRALES PARA EL FORTALECIMIENTO DE LA GESTION ADMINISTRATIVA; EN EL MARCO DE LA EJECUCION DEL CONTRATO DE GERENCIA INTEGRAL CD-12-2026-12000",
+          "aria": false
+        },
+        {
+          "ent": "Puerta de Oro",
+          "anio": 2026,
+          "mes": "octubre",
+          "valor": 101806452,
+          "desc": "ADQUISICION E INSTALACION DE PANTALLAS Y SUS BASES DE SOPORTE; DESTINADOS A LA MODERNIZACION DE LOS SISTEMAS DE INFORMACION AL USUARIO DEL AEROPUERTO INTERNACIONAL ERNESTO CORTISSOZ DE BARRANQUILLA; …",
+          "aria": false
+        }
+      ],
+      "planes_nuevos": [
+        {
+          "ent": "Puerta de Oro",
+          "anio": 2026,
+          "nuevas": 9
+        }
+      ]
     }
   }
 }
