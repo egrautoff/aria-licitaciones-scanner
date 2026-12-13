@@ -1,17 +1,67 @@
 {
-  "generated_at": "2026-12-12T20:01:14.800Z",
-  "dia": "2026-12-12",
+  "generated_at": "2026-12-13T05:17:59.136Z",
+  "dia": "2026-12-13",
   "window_days": 15,
   "source_dataset": "datos.gov.co / p6dx-8zbt (SECOP II)",
-  "secop_corte": "2026-12-09T15:00:42",
-  "secop_atraso_horas": 72,
+  "secop_corte": "2026-12-10T18:50:33",
+  "secop_atraso_horas": 53,
   "secop_atrasado": false,
   "secop_atraso_aviso_horas": 84,
-  "total_scanned": 2680,
-  "total_matched": 204,
+  "total_scanned": 2665,
+  "total_matched": 203,
   "total_destacados": 2,
-  "total_nuevos": 16,
+  "total_nuevos": 2,
   "items": [
+    {
+      "id_proceso": "CO1.REQ.11491870",
+      "fuente": "SECOP II",
+      "entidad": "INSTITUTO DISTRITAL PARA LA PROTECCIÓN DE LA NIÑEZ Y LA JUVENTUD - IDIPRON*",
+      "unspsc": "V1.43233205",
+      "id_portafolio": "CO1.BDOS.11250099",
+      "fecha_cierre": "2026-12-15T08:00:00.000",
+      "lotes": 0,
+      "fecha_publicacion": "2026-12-09T18:51:04.166",
+      "descripcion": "RENOVACIÓN DE LA SUSCRIPCIÓN DEL LICENCIAMIENTO Y SOPORTE TÉCNICO DEL ANTIVIRUS PARA LOS EQUIPOS DE CÓMPUTO Y SERVIDORES DEL IDIPRON",
+      "valor": 191758333,
+      "estado": "En aprobación",
+      "modalidad": "Selección abreviada subasta inversa",
+      "url": "https://community.secop.gov.co/STS/Users/Login/Index",
+      "matched_groups": [
+        "Codigo UNSPSC"
+      ],
+      "matched_keywords": [
+        "43.23 software"
+      ],
+      "destacado": false,
+      "primera_vez_visto": "2026-12-12",
+      "dias_en_radar": 2,
+      "es_nuevo": false
+    },
+    {
+      "id_proceso": "CO1.REQ.11491931",
+      "fuente": "SECOP II",
+      "entidad": "INSTITUTO NACIONAL DE VIGILANCIA DE MEDICAMENTOS Y ALIMENTOS //",
+      "unspsc": "V1.81112204",
+      "id_portafolio": "CO1.BDOS.11226068",
+      "fecha_cierre": "2026-12-11T09:00:00.000",
+      "lotes": 0,
+      "fecha_publicacion": "2026-12-09T17:20:09.663",
+      "descripcion": "Adquirir los servicios de soporte técnico y actualización del software de gestión documental SESUITE, respecto de las licencias de uso del INVIMA, conforme a las condiciones de cobertura, especificaciones técnicas y niveles de servicio definidos por la Entidad.",
+      "valor": 578574622,
+      "estado": "En aprobación",
+      "modalidad": "Selección abreviada subasta inversa",
+      "url": "https://community.secop.gov.co/STS/Users/Login/Index",
+      "matched_groups": [
+        "Codigo UNSPSC"
+      ],
+      "matched_keywords": [
+        "81.11 servicios informaticos"
+      ],
+      "destacado": false,
+      "primera_vez_visto": "2026-12-13",
+      "dias_en_radar": 1,
+      "es_nuevo": true
+    },
     {
       "id_proceso": "CO1.REQ.11492697",
       "fuente": "SECOP II",
@@ -34,8 +84,8 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-12",
-      "dias_en_radar": 1,
-      "es_nuevo": true
+      "dias_en_radar": 2,
+      "es_nuevo": false
     },
     {
       "id_proceso": "CO1.REQ.11492361",
@@ -59,8 +109,8 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-12",
-      "dias_en_radar": 1,
-      "es_nuevo": true
+      "dias_en_radar": 2,
+      "es_nuevo": false
     },
     {
       "id_proceso": "CO1.REQ.11492229",
@@ -84,8 +134,8 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-12",
-      "dias_en_radar": 1,
-      "es_nuevo": true
+      "dias_en_radar": 2,
+      "es_nuevo": false
     },
     {
       "id_proceso": "CO1.REQ.11492344",
@@ -109,8 +159,8 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-12",
-      "dias_en_radar": 1,
-      "es_nuevo": true
+      "dias_en_radar": 2,
+      "es_nuevo": false
     },
     {
       "id_proceso": "CO1.REQ.11488437",
@@ -134,8 +184,8 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-12",
-      "dias_en_radar": 1,
-      "es_nuevo": true
+      "dias_en_radar": 2,
+      "es_nuevo": false
     },
     {
       "id_proceso": "CO1.REQ.11492135",
@@ -161,8 +211,8 @@
       "destacado": false,
       "entidad_seguida": "Metro de Medellín",
       "primera_vez_visto": "2026-12-12",
-      "dias_en_radar": 1,
-      "es_nuevo": true
+      "dias_en_radar": 2,
+      "es_nuevo": false
     },
     {
       "id_proceso": "CO1.REQ.11491965",
@@ -186,8 +236,8 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-12",
-      "dias_en_radar": 1,
-      "es_nuevo": true
+      "dias_en_radar": 2,
+      "es_nuevo": false
     },
     {
       "id_proceso": "CO1.REQ.11491952",
@@ -211,8 +261,8 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-12",
-      "dias_en_radar": 1,
-      "es_nuevo": true
+      "dias_en_radar": 2,
+      "es_nuevo": false
     },
     {
       "id_proceso": "CO1.REQ.11491810",
@@ -236,8 +286,8 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-12",
-      "dias_en_radar": 1,
-      "es_nuevo": true
+      "dias_en_radar": 2,
+      "es_nuevo": false
     },
     {
       "id_proceso": "CO1.REQ.11477975",
@@ -261,8 +311,8 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-12",
-      "dias_en_radar": 1,
-      "es_nuevo": true
+      "dias_en_radar": 2,
+      "es_nuevo": false
     },
     {
       "id_proceso": "CO1.REQ.11487688",
@@ -286,8 +336,8 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-12",
-      "dias_en_radar": 1,
-      "es_nuevo": true
+      "dias_en_radar": 2,
+      "es_nuevo": false
     },
     {
       "id_proceso": "CO1.REQ.11491307",
@@ -311,8 +361,8 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-12",
-      "dias_en_radar": 1,
-      "es_nuevo": true
+      "dias_en_radar": 2,
+      "es_nuevo": false
     },
     {
       "id_proceso": "CO1.REQ.11491209",
@@ -338,8 +388,8 @@
       "destacado": false,
       "entidad_seguida": "CHEC – Central Hidroeléctrica de Caldas",
       "primera_vez_visto": "2026-12-12",
-      "dias_en_radar": 1,
-      "es_nuevo": true
+      "dias_en_radar": 2,
+      "es_nuevo": false
     },
     {
       "id_proceso": "CO1.REQ.11490984",
@@ -363,6 +413,31 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-12",
+      "dias_en_radar": 2,
+      "es_nuevo": false
+    },
+    {
+      "id_proceso": "CO1.REQ.11477986",
+      "fuente": "SECOP II",
+      "entidad": "MINISTERIO DE JUSTICIA Y DEL DERECHO..",
+      "unspsc": "V1.81111800",
+      "id_portafolio": "CO1.BDOS.11212973",
+      "fecha_cierre": "2026-12-15T10:00:00.000",
+      "lotes": 0,
+      "fecha_publicacion": "2026-12-04T20:26:16.426",
+      "descripcion": "Prestar los servicios de Mesa de servicios de TI para el Ministerio de Justicia y del Derecho - MJD",
+      "valor": 1870698141,
+      "estado": "Borrador",
+      "modalidad": "Selección abreviada subasta inversa",
+      "url": "https://community.secop.gov.co/STS/Users/Login/Index",
+      "matched_groups": [
+        "Codigo UNSPSC"
+      ],
+      "matched_keywords": [
+        "81.11 servicios informaticos"
+      ],
+      "destacado": false,
+      "primera_vez_visto": "2026-12-13",
       "dias_en_radar": 1,
       "es_nuevo": true
     },
@@ -388,8 +463,8 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-12",
-      "dias_en_radar": 1,
-      "es_nuevo": true
+      "dias_en_radar": 2,
+      "es_nuevo": false
     },
     {
       "id_proceso": "CO1.REQ.11477196",
@@ -413,7 +488,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 3,
+      "dias_en_radar": 4,
       "es_nuevo": false
     },
     {
@@ -438,7 +513,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 3,
+      "dias_en_radar": 4,
       "es_nuevo": false
     },
     {
@@ -465,7 +540,7 @@
       "destacado": false,
       "entidad_seguida": "Financiera de Desarrollo Nacional",
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 3,
+      "dias_en_radar": 4,
       "es_nuevo": false
     },
     {
@@ -490,7 +565,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 3,
+      "dias_en_radar": 4,
       "es_nuevo": false
     },
     {
@@ -515,7 +590,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 3,
+      "dias_en_radar": 4,
       "es_nuevo": false
     },
     {
@@ -540,7 +615,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-11",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -565,7 +640,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 3,
+      "dias_en_radar": 4,
       "es_nuevo": false
     },
     {
@@ -590,7 +665,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 3,
+      "dias_en_radar": 4,
       "es_nuevo": false
     },
     {
@@ -615,7 +690,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 3,
+      "dias_en_radar": 4,
       "es_nuevo": false
     },
     {
@@ -641,7 +716,7 @@
       "destacado": false,
       "entidad_seguida": "Grupo Energía Bogotá",
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 3,
+      "dias_en_radar": 4,
       "es_nuevo": false
     },
     {
@@ -666,7 +741,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 3,
+      "dias_en_radar": 4,
       "es_nuevo": false
     },
     {
@@ -691,7 +766,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 3,
+      "dias_en_radar": 4,
       "es_nuevo": false
     },
     {
@@ -716,7 +791,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 3,
+      "dias_en_radar": 4,
       "es_nuevo": false
     },
     {
@@ -741,7 +816,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 3,
+      "dias_en_radar": 4,
       "es_nuevo": false
     },
     {
@@ -766,7 +841,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 3,
+      "dias_en_radar": 4,
       "es_nuevo": false
     },
     {
@@ -791,7 +866,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 3,
+      "dias_en_radar": 4,
       "es_nuevo": false
     },
     {
@@ -816,7 +891,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 3,
+      "dias_en_radar": 4,
       "es_nuevo": false
     },
     {
@@ -841,7 +916,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 3,
+      "dias_en_radar": 4,
       "es_nuevo": false
     },
     {
@@ -866,7 +941,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 3,
+      "dias_en_radar": 4,
       "es_nuevo": false
     },
     {
@@ -891,7 +966,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 3,
+      "dias_en_radar": 4,
       "es_nuevo": false
     },
     {
@@ -916,7 +991,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 3,
+      "dias_en_radar": 4,
       "es_nuevo": false
     },
     {
@@ -941,7 +1016,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 3,
+      "dias_en_radar": 4,
       "es_nuevo": false
     },
     {
@@ -966,7 +1041,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 3,
+      "dias_en_radar": 4,
       "es_nuevo": false
     },
     {
@@ -991,7 +1066,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 3,
+      "dias_en_radar": 4,
       "es_nuevo": false
     },
     {
@@ -1016,7 +1091,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 3,
+      "dias_en_radar": 4,
       "es_nuevo": false
     },
     {
@@ -1041,7 +1116,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 3,
+      "dias_en_radar": 4,
       "es_nuevo": false
     },
     {
@@ -1067,7 +1142,7 @@
       "destacado": false,
       "entidad_seguida": "Universidad del Tolima",
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 3,
+      "dias_en_radar": 4,
       "es_nuevo": false
     },
     {
@@ -1092,7 +1167,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 3,
+      "dias_en_radar": 4,
       "es_nuevo": false
     },
     {
@@ -1117,7 +1192,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 3,
+      "dias_en_radar": 4,
       "es_nuevo": false
     },
     {
@@ -1142,7 +1217,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 3,
+      "dias_en_radar": 4,
       "es_nuevo": false
     },
     {
@@ -1167,7 +1242,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 3,
+      "dias_en_radar": 4,
       "es_nuevo": false
     },
     {
@@ -1194,7 +1269,7 @@
       "destacado": false,
       "entidad_seguida": "Universidad del Valle",
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 3,
+      "dias_en_radar": 4,
       "es_nuevo": false
     },
     {
@@ -1219,7 +1294,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 3,
+      "dias_en_radar": 4,
       "es_nuevo": false
     },
     {
@@ -1244,7 +1319,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 3,
+      "dias_en_radar": 4,
       "es_nuevo": false
     },
     {
@@ -1269,7 +1344,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 3,
+      "dias_en_radar": 4,
       "es_nuevo": false
     },
     {
@@ -1294,7 +1369,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 3,
+      "dias_en_radar": 4,
       "es_nuevo": false
     },
     {
@@ -1319,7 +1394,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 3,
+      "dias_en_radar": 4,
       "es_nuevo": false
     },
     {
@@ -1344,7 +1419,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 3,
+      "dias_en_radar": 4,
       "es_nuevo": false
     },
     {
@@ -1369,7 +1444,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 3,
+      "dias_en_radar": 4,
       "es_nuevo": false
     },
     {
@@ -1394,7 +1469,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 3,
+      "dias_en_radar": 4,
       "es_nuevo": false
     },
     {
@@ -1420,7 +1495,7 @@
       "destacado": false,
       "entidad_seguida": "SATENA",
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 3,
+      "dias_en_radar": 4,
       "es_nuevo": false
     },
     {
@@ -1447,7 +1522,7 @@
       "destacado": false,
       "entidad_seguida": "SATENA",
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 3,
+      "dias_en_radar": 4,
       "es_nuevo": false
     },
     {
@@ -1472,7 +1547,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 3,
+      "dias_en_radar": 4,
       "es_nuevo": false
     },
     {
@@ -1499,7 +1574,7 @@
       "destacado": false,
       "entidad_seguida": "Metro de Medellín",
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 3,
+      "dias_en_radar": 4,
       "es_nuevo": false
     },
     {
@@ -1524,7 +1599,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 3,
+      "dias_en_radar": 4,
       "es_nuevo": false
     },
     {
@@ -1549,7 +1624,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 3,
+      "dias_en_radar": 4,
       "es_nuevo": false
     },
     {
@@ -1576,7 +1651,7 @@
       "destacado": false,
       "entidad_seguida": "Metro de Medellín",
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 3,
+      "dias_en_radar": 4,
       "es_nuevo": false
     },
     {
@@ -1603,7 +1678,7 @@
       "destacado": false,
       "entidad_seguida": "Metro de Medellín",
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 3,
+      "dias_en_radar": 4,
       "es_nuevo": false
     },
     {
@@ -1628,7 +1703,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 3,
+      "dias_en_radar": 4,
       "es_nuevo": false
     },
     {
@@ -1653,7 +1728,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 3,
+      "dias_en_radar": 4,
       "es_nuevo": false
     },
     {
@@ -1678,7 +1753,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 3,
+      "dias_en_radar": 4,
       "es_nuevo": false
     },
     {
@@ -1703,7 +1778,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 3,
+      "dias_en_radar": 4,
       "es_nuevo": false
     },
     {
@@ -1728,7 +1803,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 3,
+      "dias_en_radar": 4,
       "es_nuevo": false
     },
     {
@@ -1753,7 +1828,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 3,
+      "dias_en_radar": 4,
       "es_nuevo": false
     },
     {
@@ -1778,7 +1853,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 3,
+      "dias_en_radar": 4,
       "es_nuevo": false
     },
     {
@@ -1803,7 +1878,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 3,
+      "dias_en_radar": 4,
       "es_nuevo": false
     },
     {
@@ -1830,7 +1905,7 @@
       "destacado": false,
       "entidad_seguida": "DIAN",
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 3,
+      "dias_en_radar": 4,
       "es_nuevo": false
     },
     {
@@ -1855,7 +1930,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 3,
+      "dias_en_radar": 4,
       "es_nuevo": false
     },
     {
@@ -1882,7 +1957,7 @@
       "destacado": false,
       "entidad_seguida": "Ministerio de Hacienda y Crédito Público",
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 3,
+      "dias_en_radar": 4,
       "es_nuevo": false
     },
     {
@@ -1907,7 +1982,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 3,
+      "dias_en_radar": 4,
       "es_nuevo": false
     },
     {
@@ -1932,7 +2007,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 3,
+      "dias_en_radar": 4,
       "es_nuevo": false
     },
     {
@@ -1959,7 +2034,7 @@
       "destacado": false,
       "entidad_seguida": "Ministerio de Hacienda y Crédito Público",
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 3,
+      "dias_en_radar": 4,
       "es_nuevo": false
     },
     {
@@ -1984,7 +2059,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 3,
+      "dias_en_radar": 4,
       "es_nuevo": false
     },
     {
@@ -2009,7 +2084,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 3,
+      "dias_en_radar": 4,
       "es_nuevo": false
     },
     {
@@ -2034,7 +2109,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 3,
+      "dias_en_radar": 4,
       "es_nuevo": false
     },
     {
@@ -2059,7 +2134,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 3,
+      "dias_en_radar": 4,
       "es_nuevo": false
     },
     {
@@ -2084,7 +2159,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-11",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -2109,7 +2184,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 3,
+      "dias_en_radar": 4,
       "es_nuevo": false
     },
     {
@@ -2134,7 +2209,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 3,
+      "dias_en_radar": 4,
       "es_nuevo": false
     },
     {
@@ -2159,7 +2234,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 3,
+      "dias_en_radar": 4,
       "es_nuevo": false
     },
     {
@@ -2186,7 +2261,7 @@
       "destacado": false,
       "entidad_seguida": "Ministerio de Hacienda y Crédito Público",
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 3,
+      "dias_en_radar": 4,
       "es_nuevo": false
     },
     {
@@ -2211,7 +2286,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 3,
+      "dias_en_radar": 4,
       "es_nuevo": false
     },
     {
@@ -2236,7 +2311,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 3,
+      "dias_en_radar": 4,
       "es_nuevo": false
     },
     {
@@ -2261,7 +2336,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -2286,7 +2361,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 3,
+      "dias_en_radar": 4,
       "es_nuevo": false
     },
     {
@@ -2311,7 +2386,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 3,
+      "dias_en_radar": 4,
       "es_nuevo": false
     },
     {
@@ -2337,7 +2412,7 @@
       "destacado": false,
       "entidad_seguida": "Ministerio de Hacienda y Crédito Público",
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 3,
+      "dias_en_radar": 4,
       "es_nuevo": false
     },
     {
@@ -2362,7 +2437,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 3,
+      "dias_en_radar": 4,
       "es_nuevo": false
     },
     {
@@ -2387,7 +2462,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-11",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -2412,7 +2487,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -2438,7 +2513,7 @@
       "destacado": false,
       "entidad_seguida": "Universidad del Tolima",
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 3,
+      "dias_en_radar": 4,
       "es_nuevo": false
     },
     {
@@ -2463,7 +2538,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -2488,7 +2563,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -2513,7 +2588,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -2538,7 +2613,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 3,
+      "dias_en_radar": 4,
       "es_nuevo": false
     },
     {
@@ -2563,7 +2638,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 3,
+      "dias_en_radar": 4,
       "es_nuevo": false
     },
     {
@@ -2588,7 +2663,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 3,
+      "dias_en_radar": 4,
       "es_nuevo": false
     },
     {
@@ -2613,7 +2688,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 3,
+      "dias_en_radar": 4,
       "es_nuevo": false
     },
     {
@@ -2638,7 +2713,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 3,
+      "dias_en_radar": 4,
       "es_nuevo": false
     },
     {
@@ -2665,7 +2740,7 @@
       "destacado": true,
       "entidad_seguida": "Banco Agrario",
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -2690,7 +2765,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -2715,7 +2790,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-11",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -2740,7 +2815,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 3,
+      "dias_en_radar": 4,
       "es_nuevo": false
     },
     {
@@ -2766,7 +2841,7 @@
       "destacado": false,
       "entidad_seguida": "Universidad de Cundinamarca",
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 3,
+      "dias_en_radar": 4,
       "es_nuevo": false
     },
     {
@@ -2791,7 +2866,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -2816,7 +2891,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -2841,7 +2916,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -2866,7 +2941,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -2891,7 +2966,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -2916,7 +2991,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -2941,7 +3016,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -2966,7 +3041,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -2991,7 +3066,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -3018,7 +3093,7 @@
       "destacado": false,
       "entidad_seguida": "Ministerio de Hacienda y Crédito Público",
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -3043,7 +3118,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -3068,7 +3143,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -3093,7 +3168,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -3118,7 +3193,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -3143,7 +3218,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-03",
-      "dias_en_radar": 10,
+      "dias_en_radar": 11,
       "es_nuevo": false
     },
     {
@@ -3168,7 +3243,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -3193,7 +3268,7 @@
       ],
       "destacado": true,
       "primera_vez_visto": "2026-12-03",
-      "dias_en_radar": 10,
+      "dias_en_radar": 11,
       "es_nuevo": false
     },
     {
@@ -3218,7 +3293,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-11",
-      "dias_en_radar": 2,
+      "dias_en_radar": 3,
       "es_nuevo": false
     },
     {
@@ -3243,7 +3318,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -3268,7 +3343,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -3293,7 +3368,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -3318,7 +3393,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -3345,7 +3420,7 @@
       "destacado": false,
       "entidad_seguida": "UNAD – Universidad Nacional Abierta y a Distancia",
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -3370,7 +3445,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -3395,7 +3470,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -3420,7 +3495,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -3445,7 +3520,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -3470,7 +3545,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -3495,7 +3570,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -3520,7 +3595,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -3545,7 +3620,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-03",
-      "dias_en_radar": 10,
+      "dias_en_radar": 11,
       "es_nuevo": false
     },
     {
@@ -3570,7 +3645,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -3597,7 +3672,7 @@
       "destacado": false,
       "entidad_seguida": "Universidad del Valle",
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -3622,7 +3697,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -3647,7 +3722,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -3672,7 +3747,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -3697,7 +3772,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -3722,7 +3797,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -3747,7 +3822,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -3772,7 +3847,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -3797,7 +3872,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -3822,7 +3897,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -3847,7 +3922,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -3873,7 +3948,7 @@
       "destacado": false,
       "entidad_seguida": "Aguas de Manizales",
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 3,
+      "dias_en_radar": 4,
       "es_nuevo": false
     },
     {
@@ -3898,7 +3973,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-03",
-      "dias_en_radar": 10,
+      "dias_en_radar": 11,
       "es_nuevo": false
     },
     {
@@ -3923,7 +3998,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-03",
-      "dias_en_radar": 10,
+      "dias_en_radar": 11,
       "es_nuevo": false
     },
     {
@@ -3948,7 +4023,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-03",
-      "dias_en_radar": 10,
+      "dias_en_radar": 11,
       "es_nuevo": false
     },
     {
@@ -3973,7 +4048,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 3,
+      "dias_en_radar": 4,
       "es_nuevo": false
     },
     {
@@ -3998,7 +4073,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-03",
-      "dias_en_radar": 10,
+      "dias_en_radar": 11,
       "es_nuevo": false
     },
     {
@@ -4023,7 +4098,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-03",
-      "dias_en_radar": 10,
+      "dias_en_radar": 11,
       "es_nuevo": false
     },
     {
@@ -4048,7 +4123,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -4073,7 +4148,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -4098,7 +4173,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -4124,7 +4199,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-03",
-      "dias_en_radar": 10,
+      "dias_en_radar": 11,
       "es_nuevo": false
     },
     {
@@ -4149,7 +4224,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-03",
-      "dias_en_radar": 10,
+      "dias_en_radar": 11,
       "es_nuevo": false
     },
     {
@@ -4174,7 +4249,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -4199,7 +4274,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -4224,7 +4299,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-11-30",
-      "dias_en_radar": 13,
+      "dias_en_radar": 14,
       "es_nuevo": false
     },
     {
@@ -4249,7 +4324,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -4274,7 +4349,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-03",
-      "dias_en_radar": 10,
+      "dias_en_radar": 11,
       "es_nuevo": false
     },
     {
@@ -4299,7 +4374,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -4324,7 +4399,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -4349,7 +4424,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -4374,7 +4449,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -4399,7 +4474,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -4424,7 +4499,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-03",
-      "dias_en_radar": 10,
+      "dias_en_radar": 11,
       "es_nuevo": false
     },
     {
@@ -4451,7 +4526,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-03",
-      "dias_en_radar": 10,
+      "dias_en_radar": 11,
       "es_nuevo": false
     },
     {
@@ -4476,7 +4551,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-03",
-      "dias_en_radar": 10,
+      "dias_en_radar": 11,
       "es_nuevo": false
     },
     {
@@ -4501,7 +4576,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -4526,7 +4601,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-03",
-      "dias_en_radar": 10,
+      "dias_en_radar": 11,
       "es_nuevo": false
     },
     {
@@ -4551,7 +4626,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -4576,7 +4651,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-03",
-      "dias_en_radar": 10,
+      "dias_en_radar": 11,
       "es_nuevo": false
     },
     {
@@ -4602,7 +4677,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-03",
-      "dias_en_radar": 10,
+      "dias_en_radar": 11,
       "es_nuevo": false
     },
     {
@@ -4628,7 +4703,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-03",
-      "dias_en_radar": 10,
+      "dias_en_radar": 11,
       "es_nuevo": false
     },
     {
@@ -4653,7 +4728,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-03",
-      "dias_en_radar": 10,
+      "dias_en_radar": 11,
       "es_nuevo": false
     },
     {
@@ -4680,7 +4755,7 @@
       "destacado": false,
       "entidad_seguida": "UNAD – Universidad Nacional Abierta y a Distancia",
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -4705,7 +4780,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-03",
-      "dias_en_radar": 10,
+      "dias_en_radar": 11,
       "es_nuevo": false
     },
     {
@@ -4730,7 +4805,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-03",
-      "dias_en_radar": 10,
+      "dias_en_radar": 11,
       "es_nuevo": false
     },
     {
@@ -4755,7 +4830,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-03",
-      "dias_en_radar": 10,
+      "dias_en_radar": 11,
       "es_nuevo": false
     },
     {
@@ -4780,7 +4855,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-03",
-      "dias_en_radar": 10,
+      "dias_en_radar": 11,
       "es_nuevo": false
     },
     {
@@ -4805,7 +4880,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-03",
-      "dias_en_radar": 10,
+      "dias_en_radar": 11,
       "es_nuevo": false
     },
     {
@@ -4830,7 +4905,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-03",
-      "dias_en_radar": 10,
+      "dias_en_radar": 11,
       "es_nuevo": false
     },
     {
@@ -4855,7 +4930,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-03",
-      "dias_en_radar": 10,
+      "dias_en_radar": 11,
       "es_nuevo": false
     },
     {
@@ -4882,7 +4957,7 @@
       "destacado": false,
       "entidad_seguida": "Universidad del Valle",
       "primera_vez_visto": "2026-12-03",
-      "dias_en_radar": 10,
+      "dias_en_radar": 11,
       "es_nuevo": false
     },
     {
@@ -4907,7 +4982,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-03",
-      "dias_en_radar": 10,
+      "dias_en_radar": 11,
       "es_nuevo": false
     },
     {
@@ -4932,7 +5007,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-03",
-      "dias_en_radar": 10,
+      "dias_en_radar": 11,
       "es_nuevo": false
     },
     {
@@ -4957,7 +5032,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-03",
-      "dias_en_radar": 10,
+      "dias_en_radar": 11,
       "es_nuevo": false
     },
     {
@@ -4982,7 +5057,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-03",
-      "dias_en_radar": 10,
+      "dias_en_radar": 11,
       "es_nuevo": false
     },
     {
@@ -5007,7 +5082,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-03",
-      "dias_en_radar": 10,
+      "dias_en_radar": 11,
       "es_nuevo": false
     },
     {
@@ -5032,7 +5107,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-03",
-      "dias_en_radar": 10,
+      "dias_en_radar": 11,
       "es_nuevo": false
     },
     {
@@ -5057,108 +5132,7 @@
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-03",
-      "dias_en_radar": 10,
-      "es_nuevo": false
-    },
-    {
-      "id_proceso": "CO1.REQ.11491870",
-      "fuente": "SECOP II",
-      "entidad": "INSTITUTO DISTRITAL PARA LA PROTECCIÓN DE LA NIÑEZ Y LA JUVENTUD - IDIPRON*",
-      "unspsc": "V1.43233205",
-      "id_portafolio": "CO1.BDOS.11250099",
-      "fecha_cierre": "2026-12-15T08:00:00.000",
-      "lotes": 0,
-      "fecha_publicacion": "2026-11-27T22:26:11.639",
-      "descripcion": "RENOVACIÓN DE LA SUSCRIPCIÓN DEL LICENCIAMIENTO Y SOPORTE TÉCNICO DEL ANTIVIRUS PARA LOS EQUIPOS DE CÓMPUTO Y SERVIDORES DEL IDIPRON",
-      "valor": 191758333,
-      "estado": "En aprobación",
-      "modalidad": "Selección abreviada subasta inversa",
-      "url": "https://community.secop.gov.co/STS/Users/Login/Index",
-      "matched_groups": [
-        "Codigo UNSPSC"
-      ],
-      "matched_keywords": [
-        "43.23 software"
-      ],
-      "destacado": false,
-      "primera_vez_visto": "2026-12-12",
-      "dias_en_radar": 1,
-      "es_nuevo": true
-    },
-    {
-      "id_proceso": "CO1.REQ.11443528",
-      "fuente": "SECOP II",
-      "entidad": "UNIVERSIDAD DEL VALLE",
-      "unspsc": "V1.43232500",
-      "id_portafolio": "CO1.BDOS.11251002",
-      "fecha_cierre": null,
-      "lotes": 0,
-      "fecha_publicacion": "2026-11-27T20:16:59.360",
-      "descripcion": "Renovar el licenciamiento anual del módulo thesis para la facultad de Ingeniería",
-      "valor": 74875000,
-      "estado": "Publicado",
-      "modalidad": "Contratación régimen especial",
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11295820",
-      "matched_groups": [
-        "Entidad seguida"
-      ],
-      "matched_keywords": [
-        "Universidad del Valle"
-      ],
-      "destacado": false,
-      "entidad_seguida": "Universidad del Valle",
-      "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 3,
-      "es_nuevo": false
-    },
-    {
-      "id_proceso": "CO1.REQ.11442395",
-      "fuente": "SECOP II",
-      "entidad": "DILOF",
-      "unspsc": "V1.43233200",
-      "id_portafolio": "CO1.BDOS.11189217",
-      "fecha_cierre": "2026-12-09T18:58:00.000",
-      "lotes": 0,
-      "fecha_publicacion": "2026-11-27T20:13:26.119",
-      "descripcion": "ADQUISICIÓN HERRAMIENTA DE ANÁLISIS COMPORTAMENTAL EN LA WAN",
-      "valor": 3000000000,
-      "estado": "Publicado",
-      "modalidad": "Selección abreviada subasta inversa",
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11295639",
-      "matched_groups": [
-        "Codigo UNSPSC"
-      ],
-      "matched_keywords": [
-        "43.23 software"
-      ],
-      "destacado": false,
-      "primera_vez_visto": "2026-11-30",
-      "dias_en_radar": 13,
-      "es_nuevo": false
-    },
-    {
-      "id_proceso": "CO1.REQ.11442574",
-      "fuente": "SECOP II",
-      "entidad": "DIRECCION GENERAL MARITIMA - SUBDIRECCION ADMINISTRATIVA Y FINANCIERA - SUBAFIN",
-      "unspsc": "V1.43232401",
-      "id_portafolio": "CO1.BDOS.11250160",
-      "fecha_cierre": "2026-11-30T14:00:00.000",
-      "lotes": 0,
-      "fecha_publicacion": "2026-11-27T20:10:29.983",
-      "descripcion": "ADQUIRIR EL ACUERDO DE LICENCIAMIENTO CORPORATIVO (ENTERPRISE LICENCENSE AGREEMENT - ELA) DE LA CASA MATRIZ ESRI, PARA LA DIRECCIÓN GENERAL MARÍTIMA",
-      "valor": 4878000000,
-      "estado": "Seleccionado",
-      "modalidad": "Contratación Directa (con ofertas)",
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11295466",
-      "matched_groups": [
-        "Codigo UNSPSC"
-      ],
-      "matched_keywords": [
-        "43.23 software"
-      ],
-      "destacado": false,
-      "primera_vez_visto": "2026-11-30",
-      "dias_en_radar": 13,
+      "dias_en_radar": 11,
       "es_nuevo": false
     }
   ],
@@ -5181,7 +5155,7 @@
         "tablero de control"
       ],
       "primera_vez_visto": "2026-12-10",
-      "dias_en_radar": 3,
+      "dias_en_radar": 4,
       "es_nuevo": false
     },
     {
@@ -5202,7 +5176,7 @@
         "gobierno digital"
       ],
       "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 9,
+      "dias_en_radar": 10,
       "es_nuevo": false
     },
     {
@@ -5223,7 +5197,7 @@
         "gobierno digital"
       ],
       "primera_vez_visto": "2026-12-03",
-      "dias_en_radar": 10,
+      "dias_en_radar": 11,
       "es_nuevo": false
     }
   ],
@@ -6068,21 +6042,6 @@
       "ocr": true,
       "generado": "2026-12-05"
     },
-    "CO1.REQ.11443528": {
-      "hash": "7be94afb3148",
-      "partes": 2,
-      "kb": 261,
-      "documentos": 11,
-      "generado": "2026-12-10"
-    },
-    "CO1.REQ.11442395": {
-      "hash": "08636bffd758",
-      "partes": 1,
-      "kb": 237,
-      "documentos": 20,
-      "ocr": true,
-      "generado": "2026-12-09"
-    },
     "CO1.REQ.11476177": {
       "hash": "52d63dacc4d8",
       "partes": 1,
@@ -6147,7 +6106,7 @@
       "minimo_codigos": null,
       "max_contratos": 2,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": true
     },
     "CO1.REQ.11353066": {
@@ -6315,7 +6274,7 @@
         "158,48",
         "2.000"
       ],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": true
     },
     "CO1.REQ.11383914": {
@@ -6345,7 +6304,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": true
     },
     "CO1.REQ.11388627": {
@@ -6390,7 +6349,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": true
     },
     "CO1.REQ.11395753": {
@@ -6402,7 +6361,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11414836": {
@@ -6414,7 +6373,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11415323": {
@@ -6471,7 +6430,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": true
     },
     "CO1.REQ.11418838": {
@@ -6483,7 +6442,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11419518": {
@@ -6498,7 +6457,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11423296": {
@@ -6510,7 +6469,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11432468": {
@@ -6536,7 +6495,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11433526": {
@@ -6548,7 +6507,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11435451": {
@@ -6560,7 +6519,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11436110": {
@@ -6588,7 +6547,7 @@
       "smmlv": [
         "892.30"
       ],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": true
     },
     "CO1.REQ.11438247": {
@@ -6612,7 +6571,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": true
     },
     "CO1.REQ.11438427": {
@@ -6624,7 +6583,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11439618": {
@@ -6636,7 +6595,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11439700": {
@@ -6651,7 +6610,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11440471": {
@@ -6679,7 +6638,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": true
     },
     "CO1.REQ.11441158": {
@@ -6724,7 +6683,7 @@
       "smmlv": [
         "3922,17"
       ],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": true
     },
     "CO1.REQ.11441424": {
@@ -6745,7 +6704,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": true
     },
     "CO1.REQ.11441682": {
@@ -6781,7 +6740,7 @@
       "minimo_codigos": null,
       "max_contratos": 4,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": true
     },
     "CO1.REQ.11442023": {
@@ -6813,7 +6772,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": true
     },
     "CO1.REQ.11442156": {
@@ -6825,127 +6784,8 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
-    },
-    "CO1.REQ.11442395": {
-      "id_proceso": "CO1.REQ.11442395",
-      "entidad": "DILOF",
-      "revisado_en": "2026-12-01",
-      "documentos_en_el_proceso": 65,
-      "estado_analisis": "documentos_escaneados",
-      "documentos": [],
-      "texto": "",
-      "unspsc_exigidos": [],
-      "minimo_codigos": null,
-      "max_contratos": null,
-      "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
-      "recortado": false
-    },
-    "CO1.REQ.11442574": {
-      "id_proceso": "CO1.REQ.11442574",
-      "entidad": "DIRECCION GENERAL MARITIMA - SUBDIRECCION ADMINISTRATIVA Y FINANCIERA - SUBAFIN",
-      "revisado_en": "2026-12-06",
-      "documentos_en_el_proceso": 21,
-      "estado_analisis": "sin_seccion_identificable",
-      "documentos": [
-        {
-          "nombre": "5. ANEXO TECNICO Y ECONOMICO.docx",
-          "extension": "docx",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=899313564&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        }
-      ],
-      "texto": "",
-      "unspsc_exigidos": [],
-      "minimo_codigos": null,
-      "max_contratos": null,
-      "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
-      "recortado": false
-    },
-    "CO1.REQ.11443528": {
-      "id_proceso": "CO1.REQ.11443528",
-      "entidad": "UNIVERSIDAD DEL VALLE",
-      "revisado_en": "2026-12-10",
-      "documentos_en_el_proceso": 11,
-      "estado_analisis": "ok",
-      "fuente": "paquete",
-      "documentos": [
-        {
-          "nombre": "I.02.01. CDP-369408-2026.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=899315804&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "I.03.01. FTEP-200.1.146-2026 - firmado.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=899315805&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "I.01.01. ES-146 Factibilidad-2026.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=899315803&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "II.03.01. RDP-760351-2026.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=899315810&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "II.02.01. ADS-168-2026-OC-146-2026 - firmado.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=899315809&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "I.04.01. INV-200.1.146-2026.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=899315806&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "II.04.02. AAP-SC-45-47-101017477-OC-146-2026.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=899315813&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "III.01.01. AI-1-OC-146-2026.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=899315812&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "I.05.01. Oferta Danalytics S.A.S.-2026 (1).pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=899315807&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "II.04.01. POL-SC-45-47-101017477-OC-146-2026.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=899315811&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "II.01.01. OC-146-2026 - firmado.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=899315808&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        }
-      ],
-      "texto": "calendarios anteriores a la fecha del cierre y deberá contener toda la información que repose en dicho registro y en todo caso se debe encontrar vigente y en firme al cierre del presente proceso de selección. Los proponentes cuya inscripción esté próxima a vencerse, deberán acreditar que su renovación se ha solicitado dentro del plazo fijado en la Ley. 5.2. CAPACIDAD FINANCIERA (En caso de que se requiera) (Aplica sólo para Personas Jurídicas y mayores a 100 SMMLV) ⮚ Cumplir los requisitos de capacidad financiera y organizacional y aceptar el resto ⮚ Se evaluará con base en la información consignada en el Registro Único de N.A.\n\nde condiciones financieras Proponentes emitido por la Cámara de Comercio. Especificar, en caso de que se requiera, los Indicadores de Capacidad Financiera y Organizacional a requerir para el proceso de contratación (en caso de requerirse, de acuerdo con el Estudio del Sector). Razón de Cobertura de Liquidez (Igual o mayor a) N.A. (mayor a) N.A. ROA (igual o mayor a) N.A. intereses Indicadores recomendados (mayor o igual Endeudamiento (Igual o menor a) N.A. Capital de trabajo N.A. RAE (igual o mayor a) N.A.\n\na) 5.3. CAPACIDAD TÉCNICA No. de años mínimo de experiencia Monto igual o superior a Numero de Contratos a exigir: Contratos cuyo objeto sea: requerida SMMLV: Requisitos de experiencia del proponente Ver Documentos Anexo: OBLIGACIONES ESPECÍFICAS Y REQUISITOS TÉCNICOS Y COMERCIALES ⮚ El proponente deberá acreditar experiencia en la ejecución de contratos con objetos similares a los solicitados en el presente proceso. La experiencia debe ⮚ Diligenciar el Formato del certificado de acreditación de experiencia para cumplir con SI cumplir con los requisitos establecidos en el Anexo Capacidad del proponente y los requisitos habilitantes, firmado p\n\n[...]",
-      "unspsc_exigidos": [
-        "43000000",
-        "43230000",
-        "43232300",
-        "43232500",
-        "81112500",
-        "43232200"
-      ],
-      "minimo_codigos": null,
-      "max_contratos": null,
-      "smmlv": [
-        "100",
-        "200",
-        "42,76"
-      ],
-      "ultima_vez_en_radar": "2026-12-12",
-      "recortado": true
     },
     "CO1.REQ.11444310": {
       "id_proceso": "CO1.REQ.11444310",
@@ -6956,7 +6796,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11444820": {
@@ -6968,7 +6808,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11445422": {
@@ -6980,7 +6820,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11445563": {
@@ -6992,7 +6832,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11446630": {
@@ -7035,7 +6875,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": true
     },
     "CO1.REQ.11446868": {
@@ -7078,7 +6918,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": true
     },
     "CO1.REQ.11446894": {
@@ -7090,7 +6930,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11448074": {
@@ -7123,7 +6963,7 @@
       "minimo_codigos": null,
       "max_contratos": 3,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": true
     },
     "CO1.REQ.11448311": {
@@ -7135,7 +6975,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11448359": {
@@ -7147,7 +6987,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11448419": {
@@ -7159,7 +6999,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11448421": {
@@ -7253,7 +7093,7 @@
         "131,20",
         "200"
       ],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": true
     },
     "CO1.REQ.11448545": {
@@ -7278,7 +7118,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": true
     },
     "CO1.REQ.11448798": {
@@ -7290,7 +7130,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11449205": {
@@ -7313,7 +7153,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": true
     },
     "CO1.REQ.11449208": {
@@ -7336,7 +7176,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": true
     },
     "CO1.REQ.11449409": {
@@ -7351,7 +7191,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11449529": {
@@ -7376,7 +7216,7 @@
         "39,46",
         "200"
       ],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": true
     },
     "CO1.REQ.11449618": {
@@ -7388,7 +7228,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11449684": {
@@ -7419,7 +7259,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": true
     },
     "CO1.REQ.11449958": {
@@ -7442,7 +7282,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": true
     },
     "CO1.REQ.11450320": {
@@ -7457,7 +7297,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11450650": {
@@ -7469,7 +7309,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11451038": {
@@ -7481,7 +7321,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11451231": {
@@ -7496,7 +7336,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11451456": {
@@ -7526,7 +7366,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": true
     },
     "CO1.REQ.11451504": {
@@ -7552,7 +7392,7 @@
       "minimo_codigos": null,
       "max_contratos": 2,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": true
     },
     "CO1.REQ.11451738": {
@@ -7575,7 +7415,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11451801": {
@@ -7605,7 +7445,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11452154": {
@@ -7631,7 +7471,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": true
     },
     "CO1.REQ.11452235": {
@@ -7646,7 +7486,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11452398": {
@@ -7684,7 +7524,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": true
     },
     "CO1.REQ.11452485": {
@@ -7714,7 +7554,7 @@
       "smmlv": [
         "72,12"
       ],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": true
     },
     "CO1.REQ.11452506": {
@@ -7745,7 +7585,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": true
     },
     "CO1.REQ.11452634": {
@@ -7776,7 +7616,7 @@
       "minimo_codigos": null,
       "max_contratos": 3,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": true
     },
     "CO1.REQ.11452818": {
@@ -7788,7 +7628,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11453025": {
@@ -7814,7 +7654,7 @@
       "minimo_codigos": null,
       "max_contratos": 3,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": true
     },
     "CO1.REQ.11453643": {
@@ -7841,7 +7681,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11454147": {
@@ -7870,7 +7710,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11454261": {
@@ -7897,7 +7737,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11454506": {
@@ -7918,7 +7758,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11454549": {
@@ -7930,7 +7770,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11454668": {
@@ -7942,7 +7782,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11454692": {
@@ -7963,7 +7803,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11454718": {
@@ -7996,7 +7836,7 @@
       "smmlv": [
         "117,044354"
       ],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": true
     },
     "CO1.REQ.11455019": {
@@ -8027,7 +7867,7 @@
       "minimo_codigos": null,
       "max_contratos": 3,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": true
     },
     "CO1.REQ.11455339": {
@@ -8039,7 +7879,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11455361": {
@@ -8051,7 +7891,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11455507": {
@@ -8077,7 +7917,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": true
     },
     "CO1.REQ.11455592": {
@@ -8089,7 +7929,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11455727": {
@@ -8110,7 +7950,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11455861": {
@@ -8122,7 +7962,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11455891": {
@@ -8134,7 +7974,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11455904": {
@@ -8165,7 +8005,7 @@
       "minimo_codigos": null,
       "max_contratos": 3,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": true
     },
     "CO1.REQ.11456043": {
@@ -8177,7 +8017,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11456076": {
@@ -8189,7 +8029,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11456281": {
@@ -8201,7 +8041,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11456290": {
@@ -8213,7 +8053,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11456406": {
@@ -8239,7 +8079,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": true
     },
     "CO1.REQ.11457368": {
@@ -8251,7 +8091,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11457513": {
@@ -8274,7 +8114,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11457518": {
@@ -8286,7 +8126,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11457519": {
@@ -8298,7 +8138,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11457558": {
@@ -8310,7 +8150,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11458123": {
@@ -8322,7 +8162,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11458366": {
@@ -8334,7 +8174,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11458458": {
@@ -8346,7 +8186,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11458475": {
@@ -8379,7 +8219,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": true
     },
     "CO1.REQ.11458644": {
@@ -8417,7 +8257,7 @@
       "minimo_codigos": null,
       "max_contratos": 3,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": true
     },
     "CO1.REQ.11458652": {
@@ -8489,7 +8329,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": true
     },
     "CO1.REQ.11458677": {
@@ -8501,7 +8341,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11458727": {
@@ -8513,7 +8353,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11458746": {
@@ -8550,7 +8390,7 @@
       "minimo_codigos": null,
       "max_contratos": 2,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": true
     },
     "CO1.REQ.11458753": {
@@ -8587,7 +8427,7 @@
         "50.525",
         "280"
       ],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": true
     },
     "CO1.REQ.11458764": {
@@ -8613,7 +8453,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": true
     },
     "CO1.REQ.11458870": {
@@ -8639,7 +8479,7 @@
       "smmlv": [
         "238"
       ],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11458931": {
@@ -8673,7 +8513,7 @@
       "minimo_codigos": 1,
       "max_contratos": 5,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11459448": {
@@ -8765,7 +8605,7 @@
       "smmlv": [
         "200"
       ],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": true
     },
     "CO1.REQ.11459602": {
@@ -8777,7 +8617,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11459716": {
@@ -8836,7 +8676,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11459796": {
@@ -8933,7 +8773,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": true
     },
     "CO1.REQ.11459920": {
@@ -9028,7 +8868,7 @@
       "smmlv": [
         "72,45"
       ],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": true
     },
     "CO1.REQ.11460049": {
@@ -9059,7 +8899,7 @@
       "smmlv": [
         "128,82"
       ],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": true
     },
     "CO1.REQ.11460169": {
@@ -9108,7 +8948,7 @@
         "280",
         "30"
       ],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": true
     },
     "CO1.REQ.11460246": {
@@ -9257,7 +9097,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": true
     },
     "CO1.REQ.11460810": {
@@ -9357,7 +9197,7 @@
       "smmlv": [
         "200"
       ],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": true
     },
     "CO1.REQ.11461215": {
@@ -9389,7 +9229,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": true
     },
     "CO1.REQ.11462842": {
@@ -9426,7 +9266,7 @@
       "minimo_codigos": null,
       "max_contratos": 2,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": true
     },
     "CO1.REQ.11462945": {
@@ -9438,7 +9278,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11463480": {
@@ -9453,7 +9293,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11463515": {
@@ -9482,7 +9322,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": true
     },
     "CO1.REQ.11463627": {
@@ -9628,7 +9468,7 @@
       "smmlv": [
         "821,08"
       ],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": true
     },
     "CO1.REQ.11463816": {
@@ -9643,7 +9483,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11464028": {
@@ -9671,7 +9511,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": true
     },
     "CO1.REQ.11464384": {
@@ -9700,7 +9540,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": true
     },
     "CO1.REQ.11464592": {
@@ -9712,7 +9552,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11464614": {
@@ -9745,7 +9585,7 @@
       "smmlv": [
         "103.7"
       ],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": true
     },
     "CO1.REQ.11464675": {
@@ -9760,7 +9600,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11464683": {
@@ -9772,7 +9612,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11464692": {
@@ -9797,7 +9637,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": true
     },
     "CO1.REQ.11464782": {
@@ -9878,7 +9718,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": true
     },
     "CO1.REQ.11464934": {
@@ -9890,7 +9730,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11465130": {
@@ -9902,7 +9742,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11465267": {
@@ -9914,7 +9754,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11465709": {
@@ -10072,7 +9912,7 @@
       "minimo_codigos": null,
       "max_contratos": 3,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": true
     },
     "CO1.REQ.11466039": {
@@ -10084,7 +9924,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11466174": {
@@ -10113,7 +9953,7 @@
       "minimo_codigos": null,
       "max_contratos": 3,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": true
     },
     "CO1.REQ.11466226": {
@@ -10144,7 +9984,7 @@
       "minimo_codigos": null,
       "max_contratos": 3,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11466754": {
@@ -10173,7 +10013,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": true
     },
     "CO1.REQ.11466769": {
@@ -10204,7 +10044,7 @@
       "minimo_codigos": null,
       "max_contratos": 3,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": true
     },
     "CO1.REQ.11466969": {
@@ -10336,7 +10176,7 @@
       "smmlv": [
         "30.000"
       ],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": true
     },
     "CO1.REQ.11467005": {
@@ -10348,7 +10188,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11467196": {
@@ -10391,7 +10231,7 @@
       "smmlv": [
         "469.522"
       ],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": true
     },
     "CO1.REQ.11467201": {
@@ -10434,7 +10274,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": true
     },
     "CO1.REQ.11467277": {
@@ -10465,7 +10305,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": true
     },
     "CO1.REQ.11467406": {
@@ -10489,7 +10329,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11468225": {
@@ -10501,7 +10341,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11468293": {
@@ -10542,7 +10382,7 @@
       "minimo_codigos": 1,
       "max_contratos": 3,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": true
     },
     "CO1.REQ.11468580": {
@@ -10554,7 +10394,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11468996": {
@@ -10566,7 +10406,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11469025": {
@@ -10578,7 +10418,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11469485": {
@@ -10590,7 +10430,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11469543": {
@@ -10602,7 +10442,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11469625": {
@@ -10662,7 +10502,7 @@
         "405,50",
         "202,75"
       ],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": true
     },
     "CO1.REQ.11469635": {
@@ -10674,7 +10514,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11470100": {
@@ -10686,7 +10526,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11470293": {
@@ -10698,7 +10538,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11470640": {
@@ -10710,7 +10550,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11470759": {
@@ -10725,7 +10565,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11470851": {
@@ -10751,7 +10591,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11470997": {
@@ -10763,7 +10603,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11471175": {
@@ -10775,7 +10615,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11471218": {
@@ -10787,7 +10627,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11471457": {
@@ -10799,7 +10639,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11471468": {
@@ -10820,7 +10660,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": true
     },
     "CO1.REQ.11471498": {
@@ -10849,7 +10689,7 @@
       "minimo_codigos": null,
       "max_contratos": 3,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11471708": {
@@ -10877,7 +10717,7 @@
       "minimo_codigos": null,
       "max_contratos": 2,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": true
     },
     "CO1.REQ.11472004": {
@@ -10913,7 +10753,7 @@
       "smmlv": [
         "821,08"
       ],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": true
     },
     "CO1.REQ.11472059": {
@@ -10925,7 +10765,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11472071": {
@@ -11013,7 +10853,7 @@
         "10",
         "198,5476"
       ],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": true
     },
     "CO1.REQ.11472218": {
@@ -11025,7 +10865,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11472412": {
@@ -11037,7 +10877,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11472482": {
@@ -11065,7 +10905,7 @@
       "smmlv": [
         "698,39"
       ],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": true
     },
     "CO1.REQ.11472556": {
@@ -11088,7 +10928,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11472670": {
@@ -11189,7 +11029,7 @@
       "minimo_codigos": 3,
       "max_contratos": 3,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": true
     },
     "CO1.REQ.11472769": {
@@ -11210,7 +11050,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11472910": {
@@ -11248,7 +11088,7 @@
         "380,30",
         "1.750.905"
       ],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": true
     },
     "CO1.REQ.11473308": {
@@ -11260,7 +11100,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11473547": {
@@ -11291,7 +11131,7 @@
       "smmlv": [
         "1.000.000"
       ],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": true
     },
     "CO1.REQ.11473706": {
@@ -11306,7 +11146,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11473887": {
@@ -11321,7 +11161,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11474805": {
@@ -11351,7 +11191,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11474811": {
@@ -11383,7 +11223,7 @@
         "89",
         "80"
       ],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": true
     },
     "CO1.REQ.11474935": {
@@ -11395,7 +11235,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11476177": {
@@ -11422,7 +11262,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11476315": {
@@ -11444,7 +11284,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11476427": {
@@ -11513,7 +11353,7 @@
       "smmlv": [
         "200"
       ],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": true
     },
     "CO1.REQ.11476688": {
@@ -11537,7 +11377,7 @@
       "smmlv": [
         "1"
       ],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": true
     },
     "CO1.REQ.11476811": {
@@ -11552,7 +11392,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11477196": {
@@ -11564,7 +11404,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11477298": {
@@ -11576,7 +11416,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11477775": {
@@ -11588,7 +11428,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11477975": {
@@ -11611,7 +11451,36 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
+      "recortado": false
+    },
+    "CO1.REQ.11477986": {
+      "id_proceso": "CO1.REQ.11477986",
+      "entidad": "MINISTERIO DE JUSTICIA Y DEL DERECHO..",
+      "revisado_en": "2026-12-13",
+      "documentos_en_el_proceso": 56,
+      "estado_analisis": "ok",
+      "documentos": [
+        {
+          "nombre": "11Proyecto de Pliego de Condiciones MJD-SASI-008-2026.pdf",
+          "extension": "pdf",
+          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=904836207&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
+        },
+        {
+          "nombre": "11Proyecto de Pliego de Condiciones MJD-SASI-005-2026.pdf",
+          "extension": "pdf",
+          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=894703967&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
+        }
+      ],
+      "texto": "De conformidad con lo establecido en la Circular Única de Colombia Compra Eficiente: “La\nexperiencia es un requisito habilitante. Los proponentes deben inscribir en el RUP su\nexperiencia usando los códigos del Clasificador de Bienes y Servicios. Por su parte, las\nEntidades Estatales al establecer el requisito habilitante de experiencia deben incluir los\ncódigos específicos del objeto a contratar o el de bienes, obras o servicios afines al\nProceso de Contratación respecto de los cuales los proponentes deben acreditar su\nexperiencia”.\n\nPara certificar la experiencia, el Oferente persona natural, jurídica, plural, nacional o\nextranjera con sucursal en Colombia, deberá acreditar mediante la inscripción en el\nRegistro Único de Proponentes (RUP) junto con la respectiva certificación que evidencie\nla suscripción, ejecución y terminación en máximo cinco ( 5) contratos celebrado con\nentidades públicas o de derecho privado, relacionados con el objeto del presente proceso\nde selección, es decir, prestar los servicios de mesa de ayuda o mesa de servicios de\ntecnologías de la información (TI), o servicios relacionados con la gestión y atención de\nincidentes y requerimientos de TI, anteriores a la fecha de cierre del presente proceso de\ncontratación, los cuales deberán ser relacionados en el FORMATO – RELACIÓN\nCERTIFICACIONES DE EXPERIENCIA HABILITANTE DEL PROPONENTE.\n\nEl proponente, persona natural, jurídica, individual o plural deberá acreditar la\nexperiencia con el certificado de inscripción, calificación y clasificación RUP de acuerdo\ncon el clasificador de bienes y servicios en tercer nivel expresado. Los contratos aportados\ndeberán estar inscritos en el al menos uno de los códigos UNSPSC descrito a\ncontinuación:",
+      "unspsc_exigidos": [
+        "81111800",
+        "81112300"
+      ],
+      "minimo_codigos": 1,
+      "max_contratos": 6,
+      "smmlv": [],
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11478085": {
@@ -11623,7 +11492,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11478183": {
@@ -11672,7 +11541,7 @@
       "smmlv": [
         "100"
       ],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11478514": {
@@ -11684,7 +11553,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11487688": {
@@ -11699,7 +11568,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11488437": {
@@ -11711,7 +11580,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11490984": {
@@ -11723,7 +11592,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11491209": {
@@ -11735,7 +11604,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11491307": {
@@ -11750,7 +11619,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11491810": {
@@ -11765,7 +11634,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11491870": {
@@ -11780,8 +11649,40 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
+    },
+    "CO1.REQ.11491931": {
+      "id_proceso": "CO1.REQ.11491931",
+      "entidad": "INSTITUTO NACIONAL DE VIGILANCIA DE MEDICAMENTOS Y ALIMENTOS //",
+      "revisado_en": "2026-12-13",
+      "documentos_en_el_proceso": 17,
+      "estado_analisis": "ok",
+      "documentos": [
+        {
+          "nombre": "10. PLIEGO DE CONDICIONES DEFINITIVO SASI 026 DE 2026 (SESUITE).pdf",
+          "extension": "pdf",
+          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=906578287&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
+        },
+        {
+          "nombre": "7. PROYECTO DE PLIEGO DE CONDICIONES SASI 026 DE 2026 (SESUITE).pdf",
+          "extension": "pdf",
+          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=898387982&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
+        }
+      ],
+      "texto": "Los proponentes deberán acreditar la experiencia habilitante mediante el certificado del\nRegistro Único de Proponentes (RUP), aportando un máximo de TRES (3) contratos\n\naspectos, entre la información establecida en el RUP y certificaciones contractuales u otra\n clase de documentos, prevalecerá la información contenida en el RUP.\n2. Debe entenderse que la demostración de experiencia debe realizarse sobre contratos\n iniciados, ejecutados y terminados en su totalidad. Si en un mismo documento se presenta\n la acreditación de la experiencia en más de un contrato, se tomará cada contrato como\n una (1) certificación de experiencia.\n3. El proponente deberá relacionar en el Formato Correspondiente de experiencia,\n establecido en el Pliegos de Condiciones, los contratos cuya experiencia pretenda\n acreditar en el proceso de selección, los cuales, en todo caso deberán estar registrados\n en el RUP.\n4. En complemento de la información registrada en el RUP, los proponentes deberán aportar\n las certificaciones, soportes y formatos establecidos. Estas certificaciones deberán\n provenir de la entidad contratante, ser suscritas por el competente e incluir preferiblemente\n la siguiente información:\n - Número del contrato.\n - Nombre o razón social del contratante (con dirección y teléfono).\n - Nombre o razón social del contratista.\n - Objeto del contrato, claramente definido.\n - Fecha de suscripción del contrato y/o Fecha de iniciación del contrato.\n - Fecha de terminación del contrato.\n - Valor total ejecutado del contrato.\n - Los contratos ejecutados por consorcios o uniones temporales con el porcentaje de\n participación de sus miembros en la ejecución del contrato.\n - Firma de la persona competente que emite el respectivo certificado.\n5. Si el documento no contiene toda la información ant\n\n[...]",
+      "unspsc_exigidos": [
+        "81000000",
+        "81110000",
+        "81112200",
+        "81112204",
+        "81112209"
+      ],
+      "minimo_codigos": null,
+      "max_contratos": 3,
+      "smmlv": [],
+      "ultima_vez_en_radar": "2026-12-13",
+      "recortado": true
     },
     "CO1.REQ.11491952": {
       "id_proceso": "CO1.REQ.11491952",
@@ -11792,7 +11693,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11491965": {
@@ -11804,7 +11705,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11492135": {
@@ -11816,7 +11717,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11492229": {
@@ -11831,7 +11732,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11492344": {
@@ -11843,7 +11744,7 @@
       "texto": "",
       "unspsc_exigidos": [],
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11492361": {
@@ -11858,7 +11759,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     },
     "CO1.REQ.11492697": {
@@ -11873,7 +11774,7 @@
       "minimo_codigos": null,
       "max_contratos": null,
       "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-12",
+      "ultima_vez_en_radar": "2026-12-13",
       "recortado": false
     }
   },
