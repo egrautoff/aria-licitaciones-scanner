@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-14T11:01:16.931Z",
+  "generated_at": "2026-12-14T20:01:41.676Z",
   "dia": "2026-12-14",
   "window_days": 15,
   "source_dataset": "datos.gov.co / p6dx-8zbt (SECOP II)",
   "secop_corte": "2026-12-10T18:50:33",
-  "secop_atraso_horas": 83,
-  "secop_atrasado": false,
+  "secop_atraso_horas": 92,
+  "secop_atrasado": true,
   "secop_atraso_aviso_horas": 84,
-  "total_scanned": 2587,
-  "total_matched": 200,
+  "total_scanned": 2537,
+  "total_matched": 199,
   "total_destacados": 2,
   "total_nuevos": 0,
   "items": [
@@ -5034,31 +5034,6 @@
       "primera_vez_visto": "2026-12-03",
       "dias_en_radar": 12,
       "es_nuevo": false
-    },
-    {
-      "id_proceso": "CO1.REQ.11441682",
-      "fuente": "SECOP II",
-      "entidad": "PROCURADURIA GENERAL DE LA NACION",
-      "unspsc": "V1.81112205",
-      "id_portafolio": "CO1.BDOS.11249464",
-      "fecha_cierre": "2026-12-14T17:00:00.000",
-      "lotes": 0,
-      "fecha_publicacion": "2026-11-29T17:09:41.192",
-      "descripcion": "PRESTAR LOS SERVICIOS DE UNA SOLUCIÓN INTEGRAL PARA LA CONTINUIDAD, FORTALECIMIENTO Y OPERACIÓN DE LAS PLATAFORMAS INSTITUCIONALES DE ALMACENAMIENTO, RESPALDO Y RECUPERACIÓN DE INFORMACIÓN DE LA PROCURADURÍA GENERAL DE LA NACIÓN, QUE INCLUYA SOPORTE, GARANTÍA, MANTENIMIENTO Y PROTECCIÓN DE LA INFORMACIÓN EN ENTORNOS LOCALES Y EN NUBE",
-      "valor": 5097648834,
-      "estado": "Publicado",
-      "modalidad": "Selección abreviada subasta inversa",
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11299031",
-      "matched_groups": [
-        "Codigo UNSPSC"
-      ],
-      "matched_keywords": [
-        "81.11 servicios informaticos"
-      ],
-      "destacado": false,
-      "primera_vez_visto": "2026-12-03",
-      "dias_en_radar": 12,
-      "es_nuevo": false
     }
   ],
   "candidatos_exploratorios": [
@@ -5959,14 +5934,6 @@
       "documentos": 6,
       "generado": "2026-12-09"
     },
-    "CO1.REQ.11441682": {
-      "hash": "ee8ae525649b",
-      "partes": 4,
-      "kb": 758,
-      "documentos": 19,
-      "ocr": true,
-      "generado": "2026-12-05"
-    },
     "CO1.REQ.11476177": {
       "hash": "52d63dacc4d8",
       "partes": 1,
@@ -6628,42 +6595,6 @@
       "unspsc_exigidos": [],
       "minimo_codigos": null,
       "max_contratos": null,
-      "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-14",
-      "recortado": true
-    },
-    "CO1.REQ.11441682": {
-      "id_proceso": "CO1.REQ.11441682",
-      "entidad": "PROCURADURIA GENERAL DE LA NACION",
-      "revisado_en": "2026-12-03",
-      "documentos_en_el_proceso": 23,
-      "estado_analisis": "ok",
-      "documentos": [
-        {
-          "nombre": "Proyecto PLIEGO DE CONDICIONES SASI-014-2026.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=899605713&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "ESTUDIO PREVIO.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=899605692&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        }
-      ],
-      "texto": "Tabla 13. Códigos UNSPSC admitidos para acreditar la experiencia registrada en el RUP\n\nNota 2: La clasificación UNSPSC no sustituye la verificación de las actividades específicas exigidas. El\nproponente identificará en el formato de experiencia el número consecutivo de cada contrato en el RUP y\nlos códigos correspondientes.\n\n3. Documentos para acreditar la experiencia: Cuando corresponda verificar directamente la experiencia\no comprobar condiciones específicas que no consten en el RUP, el proponente podrá presentar:\n\n10. Inscripción y verificación en el Registro Único de Proponentes —RUP—: Cuando el RUP sea\nlegalmente exigible para el proceso, los proponentes obligados a inscribirse deberán aportar el certificado\nexpedido por la respectiva Cámara de Comercio. Cada integrante de un consorcio o unión temporal deberá\npresentar su propio certificado, cuando esté obligado a contar con él. La Entidad verificará que el registro\nse encuentre vigente y que la información de experiencia utilizada para acreditar el requisito se encuentre\nen firme a la fecha y hora de cierre del proceso.\n\n13. Proponentes no obligados a inscribirse en el RUP: A las personas naturales extranjeras sin domicilio\nen Colombia y a las personas jurídicas extranjeras sin sucursal en el país no se les exigirá RUP, ya sea que\nparticipen individualmente o como integrantes de un consorcio o unión temporal. La Entidad verificará\ndirectamente su experiencia mediante las certificaciones y los documentos previstos en este apartado. Estos\nproponentes deberán cumplir las condiciones de objeto, actividades, valor y número de contratos\nestablecidas en el numeral de experiencia específica.\n\na) Ley 80 de 1993, artículos 7 y numeral 5 del artículo 24: regulación de los consorcios y las uniones\n temporales y deber de estab\n\n[...]",
-      "unspsc_exigidos": [
-        "81101701",
-        "81101703",
-        "81112208",
-        "43233400",
-        "81112200",
-        "81112300",
-        "81112000",
-        "81112500",
-        "81111800"
-      ],
-      "minimo_codigos": null,
-      "max_contratos": 4,
       "smmlv": [],
       "ultima_vez_en_radar": "2026-12-14",
       "recortado": true
