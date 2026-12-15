@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T10:54:32.946Z",
+  "generated_at": "2026-12-15T11:01:20.719Z",
   "dia": "2026-12-15",
   "window_days": 15,
   "source_dataset": "datos.gov.co / p6dx-8zbt (SECOP II)",
@@ -7,8 +7,8 @@
   "secop_atraso_horas": 107,
   "secop_atrasado": true,
   "secop_atraso_aviso_horas": 84,
-  "total_scanned": 2469,
-  "total_matched": 192,
+  "total_scanned": 2466,
+  "total_matched": 191,
   "total_destacados": 2,
   "total_nuevos": 0,
   "items": [
@@ -4832,31 +4832,6 @@
       "primera_vez_visto": "2026-12-03",
       "dias_en_radar": 13,
       "es_nuevo": false
-    },
-    {
-      "id_proceso": "CO1.REQ.11435451",
-      "fuente": "SECOP II",
-      "entidad": "SUPERINTENDENCIA DE SERVICIOS PÚBLICOS DOMICILIARIOS",
-      "unspsc": "V1.81111500",
-      "id_portafolio": "CO1.BDOS.11242705",
-      "fecha_cierre": null,
-      "lotes": 0,
-      "fecha_publicacion": "2026-11-30T11:00:16.463",
-      "descripcion": "Prestar servicios profesionales especializados a la Oficina de Tecnologías de la Información y las Comunicaciones - OTIC para el desarrollo, mantenimiento evolutivo y \nactualización de aplicaciones y sistemas de información de la Superintendencia de Servicios Públicos Domiciliarios, conforme a los requerimientos y estándares definidos por la Entidad.",
-      "valor": 15000000,
-      "estado": "Seleccionado",
-      "modalidad": "Contratación directa",
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11300599",
-      "matched_groups": [
-        "Desarrollo / Fabrica"
-      ],
-      "matched_keywords": [
-        "mantenimiento evolutivo"
-      ],
-      "destacado": false,
-      "primera_vez_visto": "2026-12-03",
-      "dias_en_radar": 13,
-      "es_nuevo": false
     }
   ],
   "candidatos_exploratorios": [
@@ -6188,18 +6163,6 @@
       "id_proceso": "CO1.REQ.11433526",
       "revisado_en": "2026-12-03",
       "documentos_en_el_proceso": 4,
-      "estado_analisis": "sin_documentos_de_requisitos",
-      "documentos": [],
-      "texto": "",
-      "unspsc_exigidos": [],
-      "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-15",
-      "recortado": false
-    },
-    "CO1.REQ.11435451": {
-      "id_proceso": "CO1.REQ.11435451",
-      "revisado_en": "2026-12-03",
-      "documentos_en_el_proceso": 6,
       "estado_analisis": "sin_documentos_de_requisitos",
       "documentos": [],
       "texto": "",
