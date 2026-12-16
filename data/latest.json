@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-16T11:01:36.813Z",
+  "generated_at": "2026-12-16T20:01:08.891Z",
   "dia": "2026-12-16",
   "window_days": 15,
   "source_dataset": "datos.gov.co / p6dx-8zbt (SECOP II)",
   "secop_corte": "2026-12-10T18:50:33",
-  "secop_atraso_horas": 131,
+  "secop_atraso_horas": 140,
   "secop_atrasado": true,
   "secop_atraso_aviso_horas": 84,
-  "total_scanned": 2112,
-  "total_matched": 154,
-  "total_destacados": 2,
+  "total_scanned": 1819,
+  "total_matched": 121,
+  "total_destacados": 1,
   "total_nuevos": 0,
   "items": [
     {
@@ -406,10 +406,10 @@
       "modalidad": "Contratación directa",
       "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11343314",
       "matched_groups": [
-        "Codigo UNSPSC"
+        "IA / Agentes"
       ],
       "matched_keywords": [
-        "81.11 servicios informaticos"
+        "inteligencia artificial"
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-12",
@@ -1070,6 +1070,31 @@
       "es_nuevo": false
     },
     {
+      "id_proceso": "CO1.REQ.11472670",
+      "fuente": "SECOP II",
+      "entidad": "COMISIÓN DE REGULACIÓN DE AGUA POTABLE Y SANEAMIENTO BÁSICO.",
+      "unspsc": "V1.32151800",
+      "id_portafolio": "CO1.BDOS.11223880",
+      "fecha_cierre": "2026-12-10T07:00:00.000",
+      "lotes": 0,
+      "fecha_publicacion": "2026-12-03T18:17:20.686",
+      "descripcion": "016-RENOVACIÓN DE LA SUSCRIPCIÓN A LA SOLUCIÓN DE CIBERSEGURIDAD CON INTELIGENCIA ARTIFICIAL, QUE PERMITE LA DETECCIÓN Y BLOQUEO DE TRÁFICO DE RED SOSPECHOSO DE MANERA AUTÓNOMA, ASÍ COMO EL MÓDULO DE CORREO ELECTRÓNICO QUE PERMITE ANTICIPAR Y NEUTRALIZAR AMENAZAS DIGITALES DE MANERA AUTÓNOMA, PARA LA COMISIÓN DE REGULACIÓN DE AGUA POTABLE Y SANEAMIENTO BÁSICO (CRA), DE ACUERDO CON LAS ESPECIFICACIONES TÉCNICAS EXIGIDAS.",
+      "valor": 171050747,
+      "estado": "Publicado",
+      "modalidad": "Selección abreviada subasta inversa",
+      "url": "https://community.secop.gov.co/STS/Users/Login/Index",
+      "matched_groups": [
+        "IA / Agentes"
+      ],
+      "matched_keywords": [
+        "inteligencia artificial"
+      ],
+      "destacado": false,
+      "primera_vez_visto": "2026-12-10",
+      "dias_en_radar": 7,
+      "es_nuevo": false
+    },
+    {
       "id_proceso": "CO1.REQ.11469625",
       "fuente": "SECOP II",
       "entidad": "INSTITUCION UNIVERSITARIA DE ENVIGADO",
@@ -1239,8 +1264,7 @@
         "Entidad seguida"
       ],
       "matched_keywords": [
-        "integracion de sistemas",
-        "Universidad del Valle"
+        "integracion de sistemas"
       ],
       "destacado": false,
       "entidad_seguida": "Universidad del Valle",
@@ -2305,10 +2329,10 @@
       "modalidad": "Concurso de méritos abierto",
       "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11317796",
       "matched_groups": [
-        "Codigo UNSPSC"
+        "IA / Agentes"
       ],
       "matched_keywords": [
-        "81.11 servicios informaticos"
+        "inteligencia artificial"
       ],
       "destacado": false,
       "primera_vez_visto": "2026-12-04",
@@ -3044,862 +3068,6 @@
       "primera_vez_visto": "2026-12-04",
       "dias_en_radar": 13,
       "es_nuevo": false
-    },
-    {
-      "id_proceso": "CO1.REQ.11460049",
-      "fuente": "SECOP II",
-      "entidad": "MINISTERIO DE HACIENDA Y CREDITO PUBLICO",
-      "unspsc": "V1.81112200",
-      "id_portafolio": "CO1.BDOS.11205987",
-      "fecha_cierre": "2026-12-07T10:00:00.000",
-      "lotes": 0,
-      "fecha_publicacion": "2026-12-01T19:55:31.880",
-      "descripcion": "Renovar el licenciamiento de Backup Software COMMVAULT para el Ministerio de Hacienda y Crédito Público.",
-      "valor": 225554220,
-      "estado": "Publicado",
-      "modalidad": "Selección abreviada subasta inversa",
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11312687",
-      "matched_groups": [
-        "Codigo UNSPSC",
-        "Entidad seguida"
-      ],
-      "matched_keywords": [
-        "81.11 servicios informaticos"
-      ],
-      "destacado": false,
-      "entidad_seguida": "Ministerio de Hacienda y Crédito Público",
-      "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 13,
-      "es_nuevo": false
-    },
-    {
-      "id_proceso": "CO1.REQ.11459448",
-      "fuente": "SECOP II",
-      "entidad": "FUERZA AEROESPACIAL COLOMBIANA",
-      "unspsc": "V1.81111504",
-      "id_portafolio": "CO1.BDOS.11263329",
-      "fecha_cierre": "2026-12-09T10:00:00.000",
-      "lotes": 0,
-      "fecha_publicacion": "2026-12-01T19:52:42.057",
-      "descripcion": "MANTENIMIENTO DE APLICACIONES INSTITUCIONALES PARA LOS DIFERENTES SISTEMAS DE INFORMACIÓN Y BASES DE DATOS DE LA FAC DE ACUERDO A FICHA TÉCNICA",
-      "valor": 160000000,
-      "estado": "Publicado",
-      "modalidad": "Mínima cuantía",
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11312464",
-      "matched_groups": [
-        "Desarrollo / Fabrica"
-      ],
-      "matched_keywords": [
-        "mantenimiento de aplicaciones"
-      ],
-      "destacado": false,
-      "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 13,
-      "es_nuevo": false
-    },
-    {
-      "id_proceso": "CO1.REQ.11458931",
-      "fuente": "SECOP II",
-      "entidad": "SIC SUPERINTENDENCIA DE INDUSTRIA Y COMERCIO",
-      "unspsc": "V1.81112202",
-      "id_portafolio": "CO1.BDOS.11205099",
-      "fecha_cierre": "2026-12-07T10:00:00.000",
-      "lotes": 3,
-      "fecha_publicacion": "2026-12-01T19:15:49.629",
-      "descripcion": "Adquisición y renovación de licencias, suscripciones y certificados digitales para la seguridad de la información de la Superintendencia de Industria y Comercio, incluidos soporte, garantías y servicios conexos.",
-      "valor": 206336217,
-      "estado": "Publicado",
-      "modalidad": "Selección abreviada subasta inversa",
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11312632",
-      "matched_groups": [
-        "Codigo UNSPSC"
-      ],
-      "matched_keywords": [
-        "81.11 servicios informaticos"
-      ],
-      "destacado": false,
-      "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 13,
-      "es_nuevo": false
-    },
-    {
-      "id_proceso": "CO1.REQ.11449958",
-      "fuente": "SECOP II",
-      "entidad": "SUPERINTENDENCIA DE SERVICIOS PÚBLICOS DOMICILIARIOS",
-      "unspsc": "V1.81111600",
-      "id_portafolio": "CO1.BDOS.11257555",
-      "fecha_cierre": null,
-      "lotes": 0,
-      "fecha_publicacion": "2026-12-01T18:54:43.323",
-      "descripcion": "Prestar servicios profesionales especializados a la Oficina de Tecnologías de la Información y las Comunicaciones - OTIC para el desarrollo, mantenimiento evolutivo y actualización de aplicaciones y sistemas de información de la Superintendencia de Servicios Públicos Domiciliarios, conforme a los requerimientos y estándares definidos por la Entidad.",
-      "valor": 12000000,
-      "estado": "Seleccionado",
-      "modalidad": "Contratación directa",
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11312311",
-      "matched_groups": [
-        "Desarrollo / Fabrica"
-      ],
-      "matched_keywords": [
-        "mantenimiento evolutivo"
-      ],
-      "destacado": false,
-      "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 13,
-      "es_nuevo": false
-    },
-    {
-      "id_proceso": "CO1.REQ.11452634",
-      "fuente": "SECOP II",
-      "entidad": "INSTITUTO DISTRITAL DE LA PARTICIPACIÓN Y ACCIÓN COMUNAL",
-      "unspsc": "V1.81111800",
-      "id_portafolio": "CO1.BDOS.11192395",
-      "fecha_cierre": "2026-12-07T19:00:00.000",
-      "lotes": 0,
-      "fecha_publicacion": "2026-12-01T18:49:12.162",
-      "descripcion": "CONTRATAR LA ADQUISICIÓN, INSTALACIÓN, CONFIGURACIÓN, PUESTA EN FUNCIONAMIENTO, DE UNA INFRAESTRUCTURA DE SERVIDORES EN HIPERCONVERGENTE (HCI) PARA EL FORTALECIMIENTO DE LA PLATAFORMA TECNOLÓGICA DEL INSTITUTO DISTRITAL DE LA PARTICIPACIÓN Y ACCIÓN COMUNAL - IDPAC, DE CONFORMIDAD CON LAS ESPECIFICACIONES TÉCNICAS DEFINIDAS POR LA ENTIDAD.",
-      "valor": 541000000,
-      "estado": "Publicado",
-      "modalidad": "Selección abreviada subasta inversa",
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11312213",
-      "matched_groups": [
-        "Codigo UNSPSC"
-      ],
-      "matched_keywords": [
-        "81.11 servicios informaticos"
-      ],
-      "destacado": false,
-      "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 13,
-      "es_nuevo": false
-    },
-    {
-      "id_proceso": "CO1.REQ.11449208",
-      "fuente": "SECOP II",
-      "entidad": "SUPERINTENDENCIA DE SERVICIOS PÚBLICOS DOMICILIARIOS",
-      "unspsc": "V1.81111600",
-      "id_portafolio": "CO1.BDOS.11256201",
-      "fecha_cierre": null,
-      "lotes": 0,
-      "fecha_publicacion": "2026-12-01T18:37:32.650",
-      "descripcion": "Prestar servicios profesionales especializados a la Oficina de Tecnologías de la Información y las Comunicaciones - OTIC para el desarrollo, mantenimiento evolutivo y actualización de aplicaciones y sistemas de información de la Superintendencia de Servicios Públicos Domiciliarios, conforme a los requerimientos y estándares definidos por la Entidad.",
-      "valor": 12000000,
-      "estado": "Seleccionado",
-      "modalidad": "Contratación directa",
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11312152",
-      "matched_groups": [
-        "Desarrollo / Fabrica"
-      ],
-      "matched_keywords": [
-        "mantenimiento evolutivo"
-      ],
-      "destacado": false,
-      "primera_vez_visto": "2026-12-03",
-      "dias_en_radar": 14,
-      "es_nuevo": false
-    },
-    {
-      "id_proceso": "CO1.REQ.11458644",
-      "fuente": "SECOP II",
-      "entidad": "AEROCIVIL",
-      "unspsc": "V1.81112500",
-      "id_portafolio": "CO1.BDOS.11207442",
-      "fecha_cierre": "2026-12-07T10:00:00.000",
-      "lotes": 0,
-      "fecha_publicacion": "2026-12-01T17:35:19.495",
-      "descripcion": "68000C1762 ADQUIRIR SUSCRIPCIONES DE LICENCIAMIENTO DE SOFTWARE ESPECIALIZADO AUTODESK",
-      "valor": 414863329,
-      "estado": "Publicado",
-      "modalidad": "Selección abreviada subasta inversa",
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11311360",
-      "matched_groups": [
-        "Codigo UNSPSC"
-      ],
-      "matched_keywords": [
-        "81.11 servicios informaticos"
-      ],
-      "destacado": false,
-      "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 13,
-      "es_nuevo": false
-    },
-    {
-      "id_proceso": "CO1.REQ.11455727",
-      "fuente": "SECOP II",
-      "entidad": "FUERZA AEROESPACIAL COLOMBIANA",
-      "unspsc": "V1.81111504",
-      "id_portafolio": "CO1.BDOS.11262387",
-      "fecha_cierre": null,
-      "lotes": 0,
-      "fecha_publicacion": "2026-12-01T17:18:52.370",
-      "descripcion": "RENOVACION DE LA SUSCRIPCIÓN PARA LA PLATAFORMA DE AUTOMATIZACIÓN DE PROCESOS BIZAGI CON PREMIUM GOLD SUPPORT",
-      "valor": 1350000000,
-      "estado": "Seleccionado",
-      "modalidad": "Contratación directa",
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11311192",
-      "matched_groups": [
-        "IA / Agentes"
-      ],
-      "matched_keywords": [
-        "automatizacion de procesos"
-      ],
-      "destacado": true,
-      "primera_vez_visto": "2026-12-03",
-      "dias_en_radar": 14,
-      "es_nuevo": false
-    },
-    {
-      "id_proceso": "CO1.REQ.11458870",
-      "fuente": "SECOP II",
-      "entidad": "DIRECCION GENERAL MARITIMA - SUBDIRECCION ADMINISTRATIVA Y FINANCIERA - SUBAFIN",
-      "unspsc": "V1.43233205",
-      "id_portafolio": "CO1.BDOS.11177510",
-      "fecha_cierre": "2026-12-10T09:00:00.000",
-      "lotes": 0,
-      "fecha_publicacion": "2026-12-01T17:15:27.743",
-      "descripcion": "ADQUIRIR EL LICENCIAMIENTO WAF DE IMPERVA PARA LA DIRECCIÓN GENERAL MARÍTIMA DIMAR CONFORME CON LAS ESPECIFICACIONES TECNICAS EN EL ANEXO A",
-      "valor": 342261400,
-      "estado": "Publicado",
-      "modalidad": "Selección Abreviada de Menor Cuantía",
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11311220",
-      "matched_groups": [
-        "Codigo UNSPSC"
-      ],
-      "matched_keywords": [
-        "43.23 software"
-      ],
-      "destacado": false,
-      "primera_vez_visto": "2026-12-11",
-      "dias_en_radar": 6,
-      "es_nuevo": false
-    },
-    {
-      "id_proceso": "CO1.REQ.11458123",
-      "fuente": "SECOP II",
-      "entidad": "DEPARTAMENTO DE ANTIOQUIA//",
-      "unspsc": "V1.81111500",
-      "id_portafolio": "CO1.BDOS.11265228",
-      "fecha_cierre": "2026-12-16T17:00:00.000",
-      "lotes": 0,
-      "fecha_publicacion": "2026-12-01T17:11:10.131",
-      "descripcion": "Diseñar, desarrollar, implementar, poner en operación y soportar una solución tecnológica \nespecializada sobre plataforma SAP ERP para administrar el ciclo de vida y los procesos concursales \nde los contribuyentes en el departamento de Antioquia.",
-      "valor": 1614272250,
-      "estado": "Publicado",
-      "modalidad": "Concurso de méritos abierto",
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11311075",
-      "matched_groups": [
-        "Codigo UNSPSC"
-      ],
-      "matched_keywords": [
-        "81.11 servicios informaticos"
-      ],
-      "destacado": false,
-      "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 13,
-      "es_nuevo": false
-    },
-    {
-      "id_proceso": "CO1.REQ.11458764",
-      "fuente": "SECOP II",
-      "entidad": "ALCALDÍA DISTRITAL DE SANTA MARTA",
-      "unspsc": "V1.43231500",
-      "id_portafolio": "CO1.BDOS.11266123",
-      "fecha_cierre": null,
-      "lotes": 0,
-      "fecha_publicacion": "2026-12-01T17:07:46.327",
-      "descripcion": "IMPLEMENTACIÓN, SOPORTE, MANTENIMIENTO Y ACTUALIZACIÓN DE LA OPERACIÓN DE LA PLATAFORMA MULTICANAL DE ATENCIÓN NO PRESENCIAL PARA LAS ACCIONES DE LA ALCALDÍA DE SANTA MARTA",
-      "valor": 400000000,
-      "estado": "Seleccionado",
-      "modalidad": "Contratación directa",
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11311202",
-      "matched_groups": [
-        "Codigo UNSPSC"
-      ],
-      "matched_keywords": [
-        "43.23 software"
-      ],
-      "destacado": false,
-      "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 13,
-      "es_nuevo": false
-    },
-    {
-      "id_proceso": "CO1.REQ.11458746",
-      "fuente": "SECOP II",
-      "entidad": "DEPARTAMENTO DEL META",
-      "unspsc": "V1.43231512",
-      "id_portafolio": "CO1.BDOS.11224825",
-      "fecha_cierre": "2026-12-07T08:00:00.000",
-      "lotes": 0,
-      "fecha_publicacion": "2026-12-01T17:03:32.911",
-      "descripcion": "CONTRIBUIR AL FORTALECIMIENTO DEL PLAN DE ASISTENCIA TECNICA, MEDIANTE LA RENOVACION DE LICENCIAMIENTO E IMPLEMENTACION DE ACCIONES DE MEJORA QUE PROPENDAN A LA SOSTENIBILIDAD DE LA INFRAESTRUCTURA DE SEGURIDAD INFORMATICA DEL DEPARTAMENTO DEL META",
-      "valor": 599998640,
-      "estado": "Evaluación",
-      "modalidad": "Selección Abreviada de Menor Cuantía",
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11310975",
-      "matched_groups": [
-        "Codigo UNSPSC"
-      ],
-      "matched_keywords": [
-        "43.23 software"
-      ],
-      "destacado": false,
-      "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 13,
-      "es_nuevo": false
-    },
-    {
-      "id_proceso": "CO1.REQ.11458366",
-      "fuente": "SECOP II",
-      "entidad": "AREA METROPOLITANA CENTRO OCCIDENTE",
-      "unspsc": "V1.43231600",
-      "id_portafolio": "CO1.BDOS.11265554",
-      "fecha_cierre": null,
-      "lotes": 0,
-      "fecha_publicacion": "2026-12-01T16:54:55.652",
-      "descripcion": "PRESTAR AL AMCO, EL SERV DE ACCESO,DISPONIBILIDAD Y OPERACIÓN BAJO MODALIDAD SAAS SOFT. AS SERVICE EN LA NUBE, DE LA PLATAFORMA DE G. ESTATAL SIIFWEB, PARA LA VIG. 2026-2027 PARA LOS MÓDULOS DE GESTIÓN FIN. B,. DE PROYECTOS, CONTRATACIÓN, GESTIÓN DEL GASTO, R. FÍSICOS, R. HUMANOS Y G. DOCUMENTAL, INCLUYE LOS SERVICIOS DE S. TÉCNICO Y FUNCIONAL, MANTENIMIENTO, ACTUALIZACIÓN, ADMINISTRACIÓN Y PARAMETRIZACIÓN DE LA PLATAFORMA Y DEMÁS SERVICIOS TECNOLÓGICOS ASOCIADOS DEFINIDOS EN LAS ESPECIFICACIONE",
-      "valor": 208200000,
-      "estado": "Seleccionado",
-      "modalidad": "Contratación directa",
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11311117",
-      "matched_groups": [
-        "Codigo UNSPSC"
-      ],
-      "matched_keywords": [
-        "43.23 software"
-      ],
-      "destacado": false,
-      "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 13,
-      "es_nuevo": false
-    },
-    {
-      "id_proceso": "CO1.REQ.11458727",
-      "fuente": "SECOP II",
-      "entidad": "UNAD",
-      "unspsc": "V1.81112501",
-      "id_portafolio": "CO1.BDOS.11265385",
-      "fecha_cierre": null,
-      "lotes": 0,
-      "fecha_publicacion": "2026-12-01T16:47:15.510",
-      "descripcion": "RENOVAR LAS LICENCIAS DE SOFTWARE DEL SISTEMA DE WEB CONFERENCIA Y DE LAS HERRAMIENTAS PARA LA CONSTRUCCIÓN DE RECURSOS EDUCATIVOS DIGITALES RED DE LA UNIVERSIDAD NACIONAL ABIERTA Y A DISTANCIA  UNAD DE CONFORMIDAD CON LOS PRESENTES TERMINOS DE REFERENCIA DE LA INVITACIÓN DIRECTA NO 186 DE 2026 Y LA PROPUESTA PRESENTADA POR EL CONTRATISTA LOS CUALES HACEN PARTE INTEGRAL DEL PRESENTE CONTRATO.",
-      "valor": 1400000000,
-      "estado": "Publicado",
-      "modalidad": "Contratación régimen especial",
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11311026",
-      "matched_groups": [
-        "Codigo UNSPSC",
-        "Entidad seguida"
-      ],
-      "matched_keywords": [
-        "81.11 servicios informaticos"
-      ],
-      "destacado": false,
-      "entidad_seguida": "UNAD – Universidad Nacional Abierta y a Distancia",
-      "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 13,
-      "es_nuevo": false
-    },
-    {
-      "id_proceso": "CO1.REQ.11458458",
-      "fuente": "SECOP II",
-      "entidad": "EMPRESAS VARIAS DE MEDELLIN S.A. E.S.P.",
-      "unspsc": "V1.81112106",
-      "id_portafolio": "CO1.BDOS.11265363",
-      "fecha_cierre": null,
-      "lotes": 0,
-      "fecha_publicacion": "2026-12-01T16:21:53.418",
-      "descripcion": "No definido",
-      "valor": 118991842,
-      "estado": "Publicado",
-      "modalidad": "Contratación régimen especial",
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11310717",
-      "matched_groups": [
-        "Codigo UNSPSC"
-      ],
-      "matched_keywords": [
-        "81.11 servicios informaticos"
-      ],
-      "destacado": false,
-      "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 13,
-      "es_nuevo": false
-    },
-    {
-      "id_proceso": "CO1.REQ.11442023",
-      "fuente": "SECOP II",
-      "entidad": "METRO DE BOGOTA SA",
-      "unspsc": "V1.81112009",
-      "id_portafolio": "CO1.BDOS.11249096",
-      "fecha_cierre": null,
-      "lotes": 0,
-      "fecha_publicacion": "2026-12-01T16:17:33.959",
-      "descripcion": "Realizar la estructuración e implementación de una base de datos centralizada que contenga la información institucional de la Empresa Metro de Bogotá, para el fortalecimiento de la gestión de dicha información y la toma de decisiones",
-      "valor": 431976695,
-      "estado": "Seleccionado",
-      "modalidad": "Contratación directa",
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11310707",
-      "matched_groups": [
-        "Codigo UNSPSC"
-      ],
-      "matched_keywords": [
-        "81.11 servicios informaticos"
-      ],
-      "destacado": false,
-      "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 13,
-      "es_nuevo": false
-    },
-    {
-      "id_proceso": "CO1.REQ.11455904",
-      "fuente": "SECOP II",
-      "entidad": "Rama Judicial  Dirección Ejecutiva de Administración Judicial",
-      "unspsc": "V1.81112200",
-      "id_portafolio": "CO1.BDOS.11263043",
-      "fecha_cierre": "2026-12-16T08:00:00.000",
-      "lotes": 0,
-      "fecha_publicacion": "2026-12-01T16:14:46.250",
-      "descripcion": "Adquirir la suscripción a las herramientas de ciberseguridad FortiRecon y FortiClient ZTNA, y sus actualizaciones.",
-      "valor": 756696985,
-      "estado": "Publicado",
-      "modalidad": "Selección abreviada subasta inversa",
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11310544",
-      "matched_groups": [
-        "Codigo UNSPSC"
-      ],
-      "matched_keywords": [
-        "81.11 servicios informaticos"
-      ],
-      "destacado": false,
-      "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 13,
-      "es_nuevo": false
-    },
-    {
-      "id_proceso": "CO1.REQ.11454506",
-      "fuente": "SECOP II",
-      "entidad": "FUERZA AEROESPACIAL COLOMBIANA",
-      "unspsc": "V1.81111504",
-      "id_portafolio": "CO1.BDOS.11261352",
-      "fecha_cierre": null,
-      "lotes": 0,
-      "fecha_publicacion": "2026-12-01T16:09:37.639",
-      "descripcion": "La Prestación del servicio de soporte premium especializado de la plataforma Bizagi, orientado al mantenimiento, atención, diagnóstico, solución y gestión de requerimientos técnicos asociados a los procesos institucionales de la FAC",
-      "valor": 989156000,
-      "estado": "Seleccionado",
-      "modalidad": "Contratación directa",
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11310081",
-      "matched_groups": [
-        "Codigo UNSPSC"
-      ],
-      "matched_keywords": [
-        "81.11 servicios informaticos"
-      ],
-      "destacado": false,
-      "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 13,
-      "es_nuevo": false
-    },
-    {
-      "id_proceso": "CO1.REQ.11457513",
-      "fuente": "SECOP II",
-      "entidad": "Rama Judicial  Dirección Seccional de Administración Judicial de Montería",
-      "unspsc": "V1.81111800",
-      "id_portafolio": "CO1.BDOS.11264313",
-      "fecha_cierre": "2026-12-03T17:00:00.000",
-      "lotes": 0,
-      "fecha_publicacion": "2026-12-01T15:56:51.583",
-      "descripcion": "CONTRATAR LOS MANTENIMIENTOS PREVENTIVOS Y CONFIGURACIÓN DE EQUIPOS TECNOLÓGICOS DE SALAS DE AUDIENCIAS EN DESPACHOS JUDICIALES DEL DEPARTAMENTO DE CÓRDOBA",
-      "valor": 174495000,
-      "estado": "Abierto",
-      "modalidad": "Mínima cuantía",
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11310159",
-      "matched_groups": [
-        "Codigo UNSPSC"
-      ],
-      "matched_keywords": [
-        "81.11 servicios informaticos"
-      ],
-      "destacado": false,
-      "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 13,
-      "es_nuevo": false
-    },
-    {
-      "id_proceso": "CO1.REQ.11456043",
-      "fuente": "SECOP II",
-      "entidad": "FUERZA AEROESPACIAL COLOMBIANA",
-      "unspsc": "V1.81112200",
-      "id_portafolio": "CO1.BDOS.11261977",
-      "fecha_cierre": null,
-      "lotes": 0,
-      "fecha_publicacion": "2026-12-01T15:54:15.221",
-      "descripcion": "SOPORTE, ACTUALIZACIÓN Y MANTENIMIENTO DEL SOFTWARE SUITE VISIÓN EMPRESARIAL SVE.",
-      "valor": 258020039,
-      "estado": "Seleccionado",
-      "modalidad": "Contratación directa",
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11310502",
-      "matched_groups": [
-        "Codigo UNSPSC"
-      ],
-      "matched_keywords": [
-        "81.11 servicios informaticos"
-      ],
-      "destacado": false,
-      "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 13,
-      "es_nuevo": false
-    },
-    {
-      "id_proceso": "CO1.REQ.11455507",
-      "fuente": "SECOP II",
-      "entidad": "ALCALDIA DISTRITAL DE BUENAVENTURA-VALLE",
-      "unspsc": "V1.43232304",
-      "id_portafolio": "CO1.BDOS.11261924",
-      "fecha_cierre": null,
-      "lotes": 0,
-      "fecha_publicacion": "2026-12-01T15:39:55.554",
-      "descripcion": "PRESTAR SERVICIOS INFORMÁTICOS ESPECIALIZADOS PARA EL SOPORTE, PARA LA RENOVACIÓN DE LA LICENCIA DE LOS SERVICIOS HOSTING Y COPIAS DE SEGURIDAD PARA EL APLICATIVO MILLENIUM ENTERPRISE (MODULO NOMINA).",
-      "valor": 117241185,
-      "estado": "Seleccionado",
-      "modalidad": "Contratación directa",
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11310256",
-      "matched_groups": [
-        "Codigo UNSPSC"
-      ],
-      "matched_keywords": [
-        "43.23 software"
-      ],
-      "destacado": false,
-      "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 13,
-      "es_nuevo": false
-    },
-    {
-      "id_proceso": "CO1.REQ.11450650",
-      "fuente": "SECOP II",
-      "entidad": "SUPERINTENDENCIA NACIONAL DE SALUD",
-      "unspsc": "V1.80111600",
-      "id_portafolio": "CO1.BDOS.11257771",
-      "fecha_cierre": null,
-      "lotes": 0,
-      "fecha_publicacion": "2026-12-01T15:34:37.122",
-      "descripcion": "Prestar servicios profesionales para apoyar el mejoramiento de las acciones de supervisión y control de\nlos vigilados de la Superintendencia Nacional de Salud, mediante el análisis de información, la\nimplementación de herramientas de inteligencia de negocios y el desarrollo de tableros de seguimiento\norientados a la toma de decisiones.",
-      "valor": 8400000,
-      "estado": "Seleccionado",
-      "modalidad": "Contratación directa",
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11310247",
-      "matched_groups": [
-        "Analitica / BI"
-      ],
-      "matched_keywords": [
-        "inteligencia de negocios"
-      ],
-      "destacado": false,
-      "primera_vez_visto": "2026-12-03",
-      "dias_en_radar": 14,
-      "es_nuevo": false
-    },
-    {
-      "id_proceso": "CO1.REQ.11457558",
-      "fuente": "SECOP II",
-      "entidad": "EMPRESA DE RECURSOS TECNOLOGICOS SA-",
-      "unspsc": "V1.83121703",
-      "id_portafolio": "CO1.BDOS.11264682",
-      "fecha_cierre": null,
-      "lotes": 0,
-      "fecha_publicacion": "2026-12-01T15:16:58.836",
-      "descripcion": "Prestación de servicios especializados de operación tecnológica de la plataforma DigiCampus - Campus Digital Educativo del Valle del Cauca, que comprenden el soporte de la solución en la nube, la mesa de ayuda técnica, la atención de incidentes, el mantenimiento correctivo, preventivo y evolutivo, la gestión de actualizaciones y parches de seguridad, la parametrización funcional y el soporte a las integraciones y servicios backend, con el propósito de asegurar que la plataforma opere",
-      "valor": 210001625,
-      "estado": "Publicado",
-      "modalidad": "Contratación régimen especial",
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11310405",
-      "matched_groups": [
-        "Desarrollo / Fabrica"
-      ],
-      "matched_keywords": [
-        "mesa de ayuda"
-      ],
-      "destacado": false,
-      "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 13,
-      "es_nuevo": false
-    },
-    {
-      "id_proceso": "CO1.REQ.11457518",
-      "fuente": "SECOP II",
-      "entidad": "UNIVERSIDAD DEL VALLE",
-      "unspsc": "V1.43232400",
-      "id_portafolio": "CO1.BDOS.11264550",
-      "fecha_cierre": null,
-      "lotes": 0,
-      "fecha_publicacion": "2026-12-01T15:09:50.178",
-      "descripcion": "ADQUIRIR LICENCIA DE SOPORTE TÉCNICO DE FÁBRICA (ALCATEL-LUCENT ENTERPRISE - ALE) 7X24X365 Y SOPORTE TÉCNICO ESPECIALIZADO LOCAL PARA EL MANTENIMIENTO PREVENTIVO, CORRECTIVO EN MODALIDAD 6X8X365 PARA LA INFRAESTRUCTURA DE CONMUTACIÓN (SWITCHES) Y SU PLATAFORMA DE GESTIÓN CENTRALIZADA",
-      "valor": 240000000,
-      "estado": "Publicado",
-      "modalidad": "Contratación régimen especial",
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11309681",
-      "matched_groups": [
-        "Codigo UNSPSC",
-        "Entidad seguida"
-      ],
-      "matched_keywords": [
-        "43.23 software"
-      ],
-      "destacado": false,
-      "entidad_seguida": "Universidad del Valle",
-      "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 13,
-      "es_nuevo": false
-    },
-    {
-      "id_proceso": "CO1.REQ.11457519",
-      "fuente": "SECOP II",
-      "entidad": "CONSEJO PROFESIONAL DE ADMINISTRACION DE EMPRESAS",
-      "unspsc": "V1.43233201",
-      "id_portafolio": "CO1.BDOS.11264560",
-      "fecha_cierre": null,
-      "lotes": 0,
-      "fecha_publicacion": "2026-12-01T15:06:52.918",
-      "descripcion": "Prestar servicio de validación de identidad digital y firma electrónica para el proceso de solicitud de la matrícula profesional que expide el Consejo Profesional de Administración de Empresas.",
-      "valor": 154412641,
-      "estado": "Publicado",
-      "modalidad": "Contratación directa",
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11309915",
-      "matched_groups": [
-        "Codigo UNSPSC"
-      ],
-      "matched_keywords": [
-        "43.23 software"
-      ],
-      "destacado": false,
-      "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 13,
-      "es_nuevo": false
-    },
-    {
-      "id_proceso": "CO1.REQ.11455592",
-      "fuente": "SECOP II",
-      "entidad": "FUERZA AEROESPACIAL COLOMBIANA",
-      "unspsc": "V1.81112006",
-      "id_portafolio": "CO1.BDOS.11262601",
-      "fecha_cierre": null,
-      "lotes": 0,
-      "fecha_publicacion": "2026-12-01T14:41:59.038",
-      "descripcion": "SERVICIO DE TRANSMISIÓN DE IMÁGENES RADAR CON RECURSOS CLOUD COMPUTING DE ACUERDO ANEXO TÉCNICO",
-      "valor": 1000000000,
-      "estado": "Seleccionado",
-      "modalidad": "Contratación directa",
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11309474",
-      "matched_groups": [
-        "Codigo UNSPSC"
-      ],
-      "matched_keywords": [
-        "81.11 servicios informaticos"
-      ],
-      "destacado": false,
-      "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 13,
-      "es_nuevo": false
-    },
-    {
-      "id_proceso": "CO1.REQ.11455019",
-      "fuente": "SECOP II",
-      "entidad": "Rama Judicial  Dirección Ejecutiva de Administración Judicial",
-      "unspsc": "V1.43233200",
-      "id_portafolio": "CO1.BDOS.11262120",
-      "fecha_cierre": "2026-12-16T08:00:00.000",
-      "lotes": 0,
-      "fecha_publicacion": "2026-12-01T14:28:58.040",
-      "descripcion": "Renovar las suscripciones de FortiCNAPP, FortiCASB y GRC, incluidas sus actualizaciones.",
-      "valor": 3099944141,
-      "estado": "Publicado",
-      "modalidad": "Selección abreviada subasta inversa",
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11309610",
-      "matched_groups": [
-        "Codigo UNSPSC"
-      ],
-      "matched_keywords": [
-        "43.23 software"
-      ],
-      "destacado": false,
-      "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 13,
-      "es_nuevo": false
-    },
-    {
-      "id_proceso": "CO1.REQ.11456281",
-      "fuente": "SECOP II",
-      "entidad": "UNIDAD DE PLANEACIÓN DE INFRAESTRUCTURA DE TRANSPORTE",
-      "unspsc": "V1.43231500",
-      "id_portafolio": "CO1.BDOS.11263912",
-      "fecha_cierre": null,
-      "lotes": 0,
-      "fecha_publicacion": "2026-12-01T13:55:02.392",
-      "descripcion": "Renovar la licencia de software de diseño y gestión documental de Autodesk para la Unidad de Planeación de Infraestructura de Transporte - UPIT.",
-      "valor": 126583100,
-      "estado": "Seleccionado",
-      "modalidad": "Contratación régimen especial",
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11308987",
-      "matched_groups": [
-        "Codigo UNSPSC"
-      ],
-      "matched_keywords": [
-        "43.23 software"
-      ],
-      "destacado": false,
-      "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 13,
-      "es_nuevo": false
-    },
-    {
-      "id_proceso": "CO1.REQ.11456076",
-      "fuente": "SECOP II",
-      "entidad": "FONDO DE VIVIENDA DE INTERÉS SOCIAL Y REFORMA URBANA DEL MUNICIPIO DE SABANETA",
-      "unspsc": "V1.43232300",
-      "id_portafolio": "CO1.BDOS.11258299",
-      "fecha_cierre": null,
-      "lotes": 0,
-      "fecha_publicacion": "2026-12-01T13:05:41.130",
-      "descripcion": "CONTRATAR LA VINCULACIÓN DEL FOVIS AL ECOSISTEMA DIGITAL\nGOBI MEDIANTE LA MIGRACIÓN DE CONTENIDOS, LA CONFIGURACIÓN\nY PUESTA EN FUNCIONAMIENTO DE SU SITIO WEB INSTITUCIONAL, LA\nINTEGRACIÓN AL SISTEMA DE AUTENTICACIÓN Y LA ARTICULACIÓN\nCON EL MUNICIPIO DE SABANETA, EN EL MARCO DE LA ESTRATEGIA\nSABANETA INTELIGENTE Y LA POLITICA DE GOBIERNO DIGITAL",
-      "valor": 60000000,
-      "estado": "Seleccionado",
-      "modalidad": "Contratación directa",
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11308597",
-      "matched_groups": [
-        "Liferay / Portal"
-      ],
-      "matched_keywords": [
-        "sitio web + migracion"
-      ],
-      "destacado": false,
-      "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 13,
-      "es_nuevo": false
-    },
-    {
-      "id_proceso": "CO1.REQ.11456290",
-      "fuente": "SECOP II",
-      "entidad": "FONDO DE GARANTÍAS DE ENTIDADES COOPERATIVAS - FOGACOOP",
-      "unspsc": "V1.81112205",
-      "id_portafolio": "CO1.BDOS.11263918",
-      "fecha_cierre": null,
-      "lotes": 0,
-      "fecha_publicacion": "2026-12-01T12:54:39.905",
-      "descripcion": "Contratar los servicios de soporte, mantenimiento y actualización del Bus Empresarial de Fogacoop (ESB Pangea Integration Appliance), incluida una bolsa de horas para atender actualización técnica, asesoría en configuraciones, instalación de actualizaciones e implementación de nuevos servicios.",
-      "valor": 269656380,
-      "estado": "Publicado",
-      "modalidad": "Contratación régimen especial",
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11308758",
-      "matched_groups": [
-        "Integracion / BUS"
-      ],
-      "matched_keywords": [
-        "esb"
-      ],
-      "destacado": false,
-      "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 13,
-      "es_nuevo": false
-    },
-    {
-      "id_proceso": "CO1.REQ.11455891",
-      "fuente": "SECOP II",
-      "entidad": "IU PASCUAL BRAVO COMPRADOR",
-      "unspsc": "V1.81112501",
-      "id_portafolio": "CO1.BDOS.11263418",
-      "fecha_cierre": null,
-      "lotes": 0,
-      "fecha_publicacion": "2026-12-01T12:07:38.773",
-      "descripcion": "Renovación de la suscripción electrónica para el acceso institucional a la base de datos de información científica y académica Scopus y Scopus IA, que permita la consulta y el análisis de literatura científica por parte de la comunidad académica de la Institución Universitaria Pascual Bravo.",
-      "valor": 109209067,
-      "estado": "Seleccionado",
-      "modalidad": "Contratación directa",
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11308508",
-      "matched_groups": [
-        "Codigo UNSPSC"
-      ],
-      "matched_keywords": [
-        "81.11 servicios informaticos"
-      ],
-      "destacado": false,
-      "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 13,
-      "es_nuevo": false
-    },
-    {
-      "id_proceso": "CO1.REQ.11455861",
-      "fuente": "SECOP II",
-      "entidad": "VALOR + S.A.S. - COMPRADOR",
-      "unspsc": "V1.81111800",
-      "id_portafolio": "CO1.BDOS.11263307",
-      "fecha_cierre": null,
-      "lotes": 0,
-      "fecha_publicacion": "2026-12-01T12:00:10.424",
-      "descripcion": "Prestación de servicios de verificación técnica especializada e independiente de los desarrollos, integraciones y entregables tecnológicos correspondientes a los Hitos 2 a 6 del proyecto de software de valorización del Departamento de Antioquia, mediante pruebas, análisis de evidencias y emisión de conceptos técnicos sobre su cumplimiento, conforme al Contrato Interadministrativo N°4600018544 de 2025 y su Otrosí N°1",
-      "valor": 340000000,
-      "estado": "Publicado",
-      "modalidad": "Contratación régimen especial",
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11308435",
-      "matched_groups": [
-        "Codigo UNSPSC"
-      ],
-      "matched_keywords": [
-        "81.11 servicios informaticos"
-      ],
-      "destacado": false,
-      "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 13,
-      "es_nuevo": false
-    },
-    {
-      "id_proceso": "CO1.REQ.11455361",
-      "fuente": "SECOP II",
-      "entidad": "Universidad del Atlántico",
-      "unspsc": "V1.81112101",
-      "id_portafolio": "CO1.BDOS.11095550",
-      "fecha_cierre": null,
-      "lotes": 0,
-      "fecha_publicacion": "2026-12-01T11:22:58.784",
-      "descripcion": "PRESTACIÓN DEL SERVICIO DE CONECTIVIDAD A LA RED NACIONAL ACADÉMICA DE TECNOLOGÍA AVANZADA (RENATA) INCLUIDOS LOS SERVICIOS DE VALOR AGREGADO EN NAVEGACIÓN PÚBLICA DESDE REDES ACADÉMICAS Y SERVICIOS CLOUD IAAS PARA LA UNIVERSIDAD EL ATLÁNTICO.",
-      "valor": 260643760,
-      "estado": "Seleccionado",
-      "modalidad": "Contratación régimen especial",
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11307876",
-      "matched_groups": [
-        "Codigo UNSPSC"
-      ],
-      "matched_keywords": [
-        "81.11 servicios informaticos"
-      ],
-      "destacado": false,
-      "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 13,
-      "es_nuevo": false
-    },
-    {
-      "id_proceso": "CO1.REQ.11455339",
-      "fuente": "SECOP II",
-      "entidad": "DEPARTAMENTO DE ANTIOQUIA//",
-      "unspsc": "V1.81112217",
-      "id_portafolio": "CO1.BDOS.11262456",
-      "fecha_cierre": null,
-      "lotes": 0,
-      "fecha_publicacion": "2026-12-01T11:03:16.999",
-      "descripcion": "SUSCRIPCIÓN Y SOPORTE DE UNA SOLUCIÓN TECNOLÓGICA ESPECIALIZADA\nPARA ANALÍTICA, AUTOMATIZACIÓN Y CONTROL DE PROCESOS DE AUDITORÍA",
-      "valor": 179997334,
-      "estado": "Seleccionado",
-      "modalidad": "Contratación directa",
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11307758",
-      "matched_groups": [
-        "Codigo UNSPSC"
-      ],
-      "matched_keywords": [
-        "81.11 servicios informaticos"
-      ],
-      "destacado": false,
-      "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 13,
-      "es_nuevo": false
     }
   ],
   "candidatos_exploratorios": [
@@ -3922,27 +3090,6 @@
       ],
       "primera_vez_visto": "2026-12-10",
       "dias_en_radar": 7,
-      "es_nuevo": false
-    },
-    {
-      "id_proceso": "CO1.REQ.11457368",
-      "fuente": "SECOP II",
-      "entidad": "EMPRESA DE RECURSOS TECNOLOGICOS SA-",
-      "unspsc": "V1.83121703",
-      "id_portafolio": "CO1.BDOS.11264917",
-      "fecha_cierre": null,
-      "lotes": 0,
-      "fecha_publicacion": "2026-12-01T15:08:59.592",
-      "descripcion": "Prestación de servicios orientados al soporte, estabilidad operativa, mejoras continuas y aseguramiento de las diferentes integraciones con la plataforma digital tributaria del impuesto de registro, con el fin de fortalecer la alineación normativa de la plataforma tecnológica con el estatuto tributario, la política de gobierno digital y demás lineamientos regulatorios, técnicos y administrativos aplicables, así como con los procesos internos de gestión institucional.",
-      "valor": 402862507,
-      "estado": "Publicado",
-      "modalidad": "Contratación régimen especial",
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11309678",
-      "matched_broad_keywords": [
-        "gobierno digital"
-      ],
-      "primera_vez_visto": "2026-12-04",
-      "dias_en_radar": 13,
       "es_nuevo": false
     }
   ],
@@ -4389,12 +3536,19 @@
       "generado": "2026-12-10"
     },
     "CO1.REQ.11478085": {
-      "hash": "a860bc627938",
+      "hash": "43fd52c3c3fd",
       "partes": 2,
-      "kb": 245,
-      "documentos": 14,
+      "kb": 249,
+      "documentos": 15,
       "ocr": true,
-      "generado": "2026-12-11"
+      "generado": "2026-12-16",
+      "docs_nuevos": {
+        "fecha": "2026-12-16",
+        "nombres": [
+          "26-195 FORMALIZACIÓN.PDF",
+          "ACTA DE INICIO 26-195.pdf"
+        ]
+      }
     },
     "CO1.REQ.11419518": {
       "hash": "6abb62e61cb7",
@@ -4453,6 +3607,13 @@
       "partes": 2,
       "kb": 391,
       "documentos": 13,
+      "generado": "2026-12-10"
+    },
+    "CO1.REQ.11472670": {
+      "hash": "1862e20253d3",
+      "partes": 2,
+      "kb": 365,
+      "documentos": 15,
       "generado": "2026-12-10"
     },
     "CO1.REQ.11469625": {
@@ -4681,43 +3842,6 @@
       "kb": 383,
       "documentos": 5,
       "generado": "2026-12-09"
-    },
-    "CO1.REQ.11459448": {
-      "hash": "9789cdc896b4",
-      "partes": 2,
-      "kb": 254,
-      "documentos": 14,
-      "generado": "2026-12-05"
-    },
-    "CO1.REQ.11458727": {
-      "hash": "9a7aaff44924",
-      "partes": 1,
-      "kb": 146,
-      "documentos": 1,
-      "ocr": true,
-      "generado": "2026-12-16"
-    },
-    "CO1.REQ.11455904": {
-      "hash": "ea40587dcca3",
-      "partes": 3,
-      "kb": 493,
-      "documentos": 15,
-      "ocr": true,
-      "generado": "2026-12-09"
-    },
-    "CO1.REQ.11457518": {
-      "hash": "5c7fd14be8f5",
-      "partes": 2,
-      "kb": 414,
-      "documentos": 21,
-      "generado": "2026-12-16"
-    },
-    "CO1.REQ.11455019": {
-      "hash": "2c804ae433c9",
-      "partes": 3,
-      "kb": 479,
-      "documentos": 15,
-      "generado": "2026-12-06"
     },
     "CO1.REQ.11476177": {
       "hash": "17fe85937d9b",
@@ -5154,96 +4278,6 @@
       "ultima_vez_en_radar": "2026-12-16",
       "recortado": true
     },
-    "CO1.REQ.11442023": {
-      "id_proceso": "CO1.REQ.11442023",
-      "entidad": "METRO DE BOGOTA SA",
-      "revisado_en": "2026-12-16",
-      "documentos_en_el_proceso": 10,
-      "estado_analisis": "ok",
-      "documentos": [
-        {
-          "nombre": "2. Estudio Previo y anexos.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=901661427&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "2.2. Anexo Tecnico.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=901661428&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        }
-      ],
-      "texto": "1. Ejecutar integralmente el objeto y alcance contractual, cumpliendo las especificaciones, actividades,\n entregables, criterios de aceptación, cronograma, Acuerdos de Nivel de Servicio (ANS), requisitos de calidad\n y demás condiciones establecidas en el Anexo de Especificaciones Técnicas, el cual forma parte integral del\n contrato.\n 2. Diseñar, implementar y poner en funcionamiento el Núcleo Integral de Datos, incluyendo el diagnóstico e\n inventario de las fuentes; arquitectura y modelo canónico; normalización de la información priorizada;\n integración de las fuentes habilitadas; gestión de calidad, metadatos, linaje, seguridad y trazabilidad; y\n habilitación de los servicios de consulta, en las condiciones y magnitudes establecidas en el Anexo Técnico.\n 3. Diseñar, desarrollar, implementar, documentar y mantener las integraciones y procesos de tratamiento de\n información requeridos para las fuentes definidas por la EMB S.A., aplicando mecanismos seguros,\n versionados, reproducibles y trazables, incluida la gestión de errores, excepciones, duplicados y\n conciliaciones, conforme con las condiciones establecidas en el Anexo Técnico.\n 4. Disponer y mantener durante la ejecución el equipo de trabajo requerido, acreditando las condiciones de\n formación, experiencia, idoneidad y dedicación previstas, efectuando los reemplazos que correspondan\n dentro de los tiempos establecidos y dando cumplimiento a las condiciones de inclusión y vinculación\n aplicables.\n 5. Gestionar y documentar la ejecución del proyecto, manteniendo actualizado el plan de trabajo, cronograma,\n tablero de seguimiento, informes, riesgos, dependencias y demás evidencias requeridas; participar en los\n comités de seguimiento y comunicar oportunamente a la supervisión cualquier situación que pueda afectar\n el \n\n[...]",
-      "unspsc_exigidos": [
-        "81000000",
-        "81110000",
-        "81112000",
-        "81112002",
-        "81112007"
-      ],
-      "minimo_codigos": null,
-      "max_contratos": null,
-      "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-16",
-      "recortado": true
-    },
-    "CO1.REQ.11449208": {
-      "id_proceso": "CO1.REQ.11449208",
-      "entidad": "SUPERINTENDENCIA DE SERVICIOS PÚBLICOS DOMICILIARIOS",
-      "revisado_en": "2026-12-16",
-      "documentos_en_el_proceso": 16,
-      "estado_analisis": "ok",
-      "documentos": [
-        {
-          "nombre": "2. Estudio Previo.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=901842962&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        }
-      ],
-      "texto": "En consecuencia, para atender las necesidades de la Oficina de Tecnologías de la Información\ny las Comunicaciones y contribuir al cumplimiento del objetivo específico del proyecto de\ninversión, se requiere contratar tres (3) profesionales con núcleo básico del conocimiento\nen Ingeniería de Sistemas, telemática y afines, Ingeniería de Software, Ingeniería\nElectrónica, telecomunicaciones y afines, con posgrado en la modalidad de\nespecialización y cuarenta y ocho (48) meses de experiencia profesional relacionada, que\ncuenten con los conocimientos y las competencias técnicas necesarias para desarrollar las\nactividades asociadas al objeto contractual. Lo anterior permitirá contribuir a la adaptación de\nla plataforma tecnológica a nuevos componentes de TI, en concordancia con la actividad de la\ncadena de valor “Gestionar la actualización de servicios de TI”, asegurando la articulación de\nlas actividades contratadas con las funciones y necesidades institucionales de la OTIC.\n\nNota 2: Cuando dentro de la ejecución del contrato el contratista deba desarrollar\ncapacitaciones, talleres o actividades orientadas a mejorar y fortalecer las competencias de los\nfuncionarios de la entidad, se deberá incluir la siguiente obligación especial: El contratista\ndeberá entregar antes de iniciar las actividades de formación, las hojas de vida de los docentes\no instructores que participarán en la actividad, junto con los soportes que acrediten su\nexperiencia e idoneidad en la materia o asunto a impartir.\n\nCategoría Estudios Posgrado Experiencia Honorarios\n Mensuales\n 48 meses de\n Categoría 21 Título Especialización Experiencia $10.069.914\n Profesional Profesional\n Relacionada\n\n5.2 Justificación jurídica modalidad de selección: De conformidad con lo previsto en el\nliteral h) numeral 4 del artícul\n\n[...]",
-      "unspsc_exigidos": [
-        "81111500"
-      ],
-      "minimo_codigos": null,
-      "max_contratos": null,
-      "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-16",
-      "recortado": true
-    },
-    "CO1.REQ.11449958": {
-      "id_proceso": "CO1.REQ.11449958",
-      "entidad": "SUPERINTENDENCIA DE SERVICIOS PÚBLICOS DOMICILIARIOS",
-      "revisado_en": "2026-12-06",
-      "documentos_en_el_proceso": 10,
-      "estado_analisis": "ok",
-      "documentos": [
-        {
-          "nombre": "2. Estudio Previo.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=901855238&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        }
-      ],
-      "texto": "En consecuencia, para atender las necesidades de la Oficina de Tecnologías de la Información\ny las Comunicaciones y contribuir al cumplimiento del objetivo específico del proyecto de\ninversión, se requiere contratar tres (3) profesionales con núcleo básico del conocimiento\nen Ingeniería de Sistemas, telemática y afines, Ingeniería de Software, Ingeniería\nElectrónica, telecomunicaciones y afines, con posgrado en la modalidad de\nespecialización y cuarenta y ocho (48) meses de experiencia profesional relacionada, que\ncuenten con los conocimientos y las competencias técnicas necesarias para desarrollar las\nactividades asociadas al objeto contractual. Lo anterior permitirá contribuir a la adaptación de\nla plataforma tecnológica a nuevos componentes de TI, en concordancia con la actividad de la\ncadena de valor “Gestionar la actualización de servicios de TI”, asegurando la articulación de\nlas actividades contratadas con las funciones y necesidades institucionales de la OTIC.\n\nCategoría Estudios Posgrado Experiencia Honorarios\n Mensuales\n 48 meses de\n Categoría 21 Título Especialización Experiencia $10.069.914\n Profesional Profesional\n Relacionada\n\n5.2 Justificación jurídica modalidad de selección: De conformidad con lo previsto en el\nliteral h) numeral 4 del artículo 2 de la Ley 1150 de 2007 y en el artículo 2.2.1.2.1.4.9 del\nDecreto 1082 de 2015, la SSPD se encuentra facultada para adelantar el presente proceso\nde selección a través de la modalidad de contratación directa. Por lo cual, la Superservicios\nse encuentra habilitada para seleccionar a una persona natural o jurídica, cuya idoneidad y\nexperiencia, le permitan ejecutar el objeto contractual y desarrollar de manera adecuada las\nactividades previstas, para satisfacer la necesidad de la entidad.\n\n5.4. Análisis de la idon\n\n[...]",
-      "unspsc_exigidos": [
-        "81111500"
-      ],
-      "minimo_codigos": null,
-      "max_contratos": null,
-      "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-16",
-      "recortado": true
-    },
-    "CO1.REQ.11450650": {
-      "id_proceso": "CO1.REQ.11450650",
-      "revisado_en": "2026-12-16",
-      "documentos_en_el_proceso": 15,
-      "estado_analisis": "sin_documentos_de_requisitos",
-      "documentos": [],
-      "texto": "",
-      "unspsc_exigidos": [],
-      "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-16",
-      "recortado": false
-    },
     "CO1.REQ.11451231": {
       "id_proceso": "CO1.REQ.11451231",
       "entidad": "SANTIAGO DE CALI DISTRITO ESPECIAL -DEPARTAMENTO ADMINISTRATIVO DE DESARROLLO E INNOVACION INSTITUCIONAL",
@@ -5312,37 +4346,6 @@
       "ultima_vez_en_radar": "2026-12-16",
       "recortado": true
     },
-    "CO1.REQ.11452634": {
-      "id_proceso": "CO1.REQ.11452634",
-      "entidad": "INSTITUTO DISTRITAL DE LA PARTICIPACIÓN Y ACCIÓN COMUNAL",
-      "revisado_en": "2026-12-05",
-      "documentos_en_el_proceso": 48,
-      "estado_analisis": "ok",
-      "documentos": [
-        {
-          "nombre": "DOCUMENTO COMPLEMENTARIO PLIEGO DEFINITIVO..pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=901852038&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "12 -DOCUMENTO COMPLEMENTARIO PROYECTO DE PLIEGO.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=892441592&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        }
-      ],
-      "texto": "El proponente deberá acreditar experiencia con mínimo UNO (1) y máximo TRES (3)\n certificaciones de contratos ejecutados, terminados y/o liquidados antes del cierre del proceso,\n cuyo objeto, alcance u obligaciones comprendan el suministro, instalación, configuración,\n integración o puesta en funcionamiento de servidores, sistemas de almacenamiento\n (SAN/NAS), plataformas de virtualización o infraestructura de centro de datos, implementados\n bajo esquemas de infraestructura tradicional de tres capas (cómputo, almacenamiento y red),\n infraestructura convergente, infraestructura hiperconvergente (HCI), infraestructura híbrida,\n infraestructura basada en almacenamiento local distribuido, centros de datos definidos por\n software (SDDC) o infraestructura de servidores independientes. La sumatoria de los valores\n acreditados con las certificaciones aportadas deberá ser igual o superior al 85% del\n presupuesto oficial expresado en SMMLV.\n\nNOTA 1: Para efectos de acreditación de experiencia entre particulares, el Proponente deberá\n aportar la certificación expedida por el contratante o la copia del contrato acompañada del acta\n de liquidación o acta de terminación, según corresponda, junto con la respectiva inscripción en\n el Registro Único de Proponentes (RUP).\n\nNOTA 2: Si el proponente es un consorcio, unión temporal o cualquier otra modalidad de\n asociación, todos sus integrantes deberán acreditar al menos una certificación de experiencia\n en contratos ejecutados y terminados, en los cuales el interesado tenga o haya tenido\n participación. El certificado deberá tener uno de los códigos indicados con el clasificador de\n bienes y servicios, su valor expresado en SMMLV y cuyo objeto, alcance u obligaciones\n comprendan el suministro, instalación, configuración, integración o pue\n\n[...]",
-      "unspsc_exigidos": [
-        "43212200",
-        "81111800",
-        "43223100",
-        "43201800"
-      ],
-      "minimo_codigos": null,
-      "max_contratos": 3,
-      "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-16",
-      "recortado": true
-    },
     "CO1.REQ.11453025": {
       "id_proceso": "CO1.REQ.11453025",
       "entidad": "DAPRE",
@@ -5368,27 +4371,6 @@
       "smmlv": [],
       "ultima_vez_en_radar": "2026-12-16",
       "recortado": true
-    },
-    "CO1.REQ.11454506": {
-      "id_proceso": "CO1.REQ.11454506",
-      "entidad": "FUERZA AEROESPACIAL COLOMBIANA",
-      "revisado_en": "2026-12-16",
-      "documentos_en_el_proceso": 24,
-      "estado_analisis": "ok",
-      "documentos": [
-        {
-          "nombre": "7. ANEXO TECNICO V2.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=901648866&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        }
-      ],
-      "texto": "Página 4 de 14\n\f - Perfil del Consultor Bizagi: profesional en Ingeniería de Sistemas, Electrónica, Industrial,\n Administración de Empresas o disciplinas afines, con mínimo cinco (5) años de experiencia\n profesional en diseño y desarrollo de software empresarial o automatización de procesos con\n plataformas BPM (Bizagi, IBM o similares), experiencia en modelamiento de procesos y bases\n de datos relacionales, y mínimo tres (3) años de experiencia específica en Bizagi con al menos\n tres (3) proyectos de implementación.\n - Perfil del Gerente de Proyectos: profesional con más de diez (10) años de experiencia\n gerenciando proyectos de desarrollo de aplicaciones empresariales o proyectos BPM, con\n mínimo tres (3) años gerenciando proyectos de automatización con Bizagi y al menos tres (3)\n proyectos de implementación gerenciados.\nLas hojas de vida deben entregarse al supervisor del contrato para el acta de inicio; todo cambio de\npersonal durante la ejecución deberá ser aprobado por el supervisor.\nNota: La asignación de un consultor es durante todo el plazo y el segundo por 4 meses, en el periodo\nque defina el supervisor\n6. DESARROLLO",
-      "unspsc_exigidos": [],
-      "minimo_codigos": null,
-      "max_contratos": null,
-      "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-16",
-      "recortado": false
     },
     "CO1.REQ.11454692": {
       "id_proceso": "CO1.REQ.11454692",
@@ -5444,223 +4426,6 @@
       "ultima_vez_en_radar": "2026-12-16",
       "recortado": true
     },
-    "CO1.REQ.11455019": {
-      "id_proceso": "CO1.REQ.11455019",
-      "entidad": "Rama Judicial  Dirección Ejecutiva de Administración Judicial",
-      "revisado_en": "2026-12-05",
-      "documentos_en_el_proceso": 16,
-      "estado_analisis": "ok",
-      "documentos": [
-        {
-          "nombre": "12. Proyecto Pliego de Condiciones SI-12-2026.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=901527033&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "02. Estudio Previo.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=901527024&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        }
-      ],
-      "texto": "5.3.1 Experiencia Habilitante del Proponente. ................................................... 34\n\nDe conformidad con lo establecido en el numeral 1 del artículo 5 de la Ley 1150 de 2007,\nel artículo 5 de la Ley 1882 de 2018 y el artículo 2.2.1.1.1.5.3 del Decreto No. 1082 de\n2015, la capacidad jurídica y las condiciones de experiencia, capacidad financiera y de\norganización de los proponentes es objeto de verificación de cumplimiento como\nrequisitos habilitantes para la participación en el proceso de selección y no otorgan\npuntaje.\n\nPara el presente proceso de selección, la Nación – Consejo Superior de la Judicatura,\nsolicita a los proponentes, sean Personas Naturales o Jurídicas, presentar el Registro\nÚnico de Proponentes (RUP), de acuerdo con el clasificador de bienes y servicios de la\nUNSPSC, donde verifique una experiencia mínima requerida hasta el tercer nivel,\nconforme al numeral 1 del artículo 2.2.1.1.1.5.3 del Decreto 1082 de 2015.\n\nLos proponentes, para acreditar la experiencia habilitante deben presentar máximo tres\n(3) certificaciones de contratos ejecutados, terminados y relacionados en el RUP y\nclasificados en cualquiera de los códigos UNSPSC descritos en la siguiente tabla.\n\nLa verificación de experiencia se realizará respecto de los contratos que se indiquen en\nel Formato 5 - Experiencia del Proponente siempre que estos se encuentren inscritos en\nsu RUP.\n\nDe acuerdo con el artículo 2.2.1.2.4.2.18 del Decreto 1082 de 2015, modificado por el\nartículo 3 del Decreto 1860 de 2021, como criterio diferencial para las empresas que\ncumplen la condición de Mipyme domiciliadas en Colombia, el proponente podrá acreditar\nla experiencia con dos (2) contratos adicionales a los tres (3) inicialmente definidos, es\ndecir, con un máximo de cinco (5) contratos. Este crit\n\n[...]",
-      "unspsc_exigidos": [
-        "43233200",
-        "81111800",
-        "81111900",
-        "81112200"
-      ],
-      "minimo_codigos": null,
-      "max_contratos": 3,
-      "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-16",
-      "recortado": true
-    },
-    "CO1.REQ.11455339": {
-      "id_proceso": "CO1.REQ.11455339",
-      "revisado_en": "2026-12-16",
-      "documentos_en_el_proceso": 19,
-      "estado_analisis": "sin_documentos_de_requisitos",
-      "documentos": [],
-      "texto": "",
-      "unspsc_exigidos": [],
-      "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-16",
-      "recortado": false
-    },
-    "CO1.REQ.11455361": {
-      "id_proceso": "CO1.REQ.11455361",
-      "revisado_en": "2026-12-05",
-      "documentos_en_el_proceso": 6,
-      "estado_analisis": "sin_documentos_de_requisitos",
-      "documentos": [],
-      "texto": "",
-      "unspsc_exigidos": [],
-      "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-16",
-      "recortado": false
-    },
-    "CO1.REQ.11455507": {
-      "id_proceso": "CO1.REQ.11455507",
-      "entidad": "ALCALDIA DISTRITAL DE BUENAVENTURA-VALLE",
-      "revisado_en": "2026-12-16",
-      "documentos_en_el_proceso": 19,
-      "estado_analisis": "ok",
-      "documentos": [
-        {
-          "nombre": "ESTUDIO PREVIO MILLENIUN_261201_120638.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=901605471&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "CARTA DE INVITACION MILLENIEM.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=901605468&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        }
-      ],
-      "texto": "8.5. Obligaciones del contratista: Cumplir con las obligaciones y derechos contemplados en el artículo 5º de la ley 80 de 1993.\n Ejecutar el contrato con eficacia, responsabilidad, oportunidad y confidencialidad durante la ejecución de sus\n obligaciones propendiendo en todo momento por el cumplimiento del objeto contractual.\n Responder por los elementos, bienes, información, etc. que se pongan a su disposición para la ejecución del\n presente acuerdo de voluntades, propendiendo, en todo caso, por su conservación y uso adecuado.\n Rendir oportunamente los informes que sobre la ejecución y estado del contrato le solicite el contratante por\n conducto del supervisor o interventor según corresponda.\n Acatar diligentemente las instrucciones e indicaciones que sean impartidas por el supervisor.\n Informar oportunamente al contratante sobre cualquier eventualidad que pueda sobrevenir y que afecte el\n desarrollo de las actividades y/o obligaciones pactadas.\n Acreditar mediante Certificación el Pago de Aportes de Seguridad Social y Aportes Parafiscales, expedida por el\n Revisor Fiscal de la empresa o el Representante Legal de la misma, en cumplimiento del artículo 50 de la Ley 789\n de 2002, 828 de 2003 y 1150 de 2007, del mes correspondiente del personal que utilice el contratista para la debida\n ejecución del contrato.\n Suministrar Derechos de Soporte y mantenimiento del módulo de nómina y de las demás funcionalidades\n incorporadas durante el plazo de duración del servicio de hosting mantenimiento y soporte.\n Suministrar los derechos para el servicio de Hosting hasta el 31 de mayo de 2027, para alojar la base de datos del\n aplicativo de contratación MILLENIUM ENTERPRISE durante periodo comprendido entre el 01 de diciembre de 2026\n al 15 de julio de 2027, en cumplimiento con el cont\n\n[...]",
-      "unspsc_exigidos": [],
-      "minimo_codigos": null,
-      "max_contratos": null,
-      "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-16",
-      "recortado": true
-    },
-    "CO1.REQ.11455592": {
-      "id_proceso": "CO1.REQ.11455592",
-      "revisado_en": "2026-12-16",
-      "documentos_en_el_proceso": 18,
-      "estado_analisis": "sin_documentos_de_requisitos",
-      "documentos": [],
-      "texto": "",
-      "unspsc_exigidos": [],
-      "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-16",
-      "recortado": false
-    },
-    "CO1.REQ.11455727": {
-      "id_proceso": "CO1.REQ.11455727",
-      "entidad": "FUERZA AEROESPACIAL COLOMBIANA",
-      "revisado_en": "2026-12-16",
-      "documentos_en_el_proceso": 50,
-      "estado_analisis": "sin_seccion_identificable",
-      "documentos": [
-        {
-          "nombre": "06. ANEXO TECNICO.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=901743495&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        }
-      ],
-      "texto": "",
-      "unspsc_exigidos": [],
-      "minimo_codigos": null,
-      "max_contratos": null,
-      "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-16",
-      "recortado": false
-    },
-    "CO1.REQ.11455861": {
-      "id_proceso": "CO1.REQ.11455861",
-      "revisado_en": "2026-12-05",
-      "documentos_en_el_proceso": 1,
-      "estado_analisis": "sin_documentos_de_requisitos",
-      "documentos": [],
-      "texto": "",
-      "unspsc_exigidos": [],
-      "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-16",
-      "recortado": false
-    },
-    "CO1.REQ.11455891": {
-      "id_proceso": "CO1.REQ.11455891",
-      "revisado_en": "2026-12-16",
-      "documentos_en_el_proceso": 2,
-      "estado_analisis": "sin_documentos_de_requisitos",
-      "documentos": [],
-      "texto": "",
-      "unspsc_exigidos": [],
-      "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-16",
-      "recortado": false
-    },
-    "CO1.REQ.11455904": {
-      "id_proceso": "CO1.REQ.11455904",
-      "entidad": "Rama Judicial  Dirección Ejecutiva de Administración Judicial",
-      "revisado_en": "2026-12-05",
-      "documentos_en_el_proceso": 17,
-      "estado_analisis": "ok",
-      "documentos": [
-        {
-          "nombre": "12. Proyecto Pliego de Condiciones SI-13-2026.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=901657593&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "10. Formato 5 - Formato Experiencia Proponente.xlsx",
-          "extension": "xlsx",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=901657590&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        }
-      ],
-      "texto": "5.3.1 Experiencia Habilitante del Proponente. ................................................... 35\n\nDe conformidad con lo establecido en el numeral 1 del artículo 5 de la Ley 1150 de 2007,\nel artículo 5 de la Ley 1882 de 2018 y el artículo 2.2.1.1.1.5.3 del Decreto No. 1082 de\n2015, la capacidad jurídica y las condiciones de experiencia, capacidad financiera y de\norganización de los proponentes es objeto de verificación de cumplimiento como\nrequisitos habilitantes para la participación en el proceso de selección y no otorgan\npuntaje.\n\nPara el presente proceso de selección, la Nación – Consejo Superior de la Judicatura,\nsolicita a los proponentes, sean Personas Naturales o Jurídicas, presentar el Registro\nÚnico de Proponentes (RUP), de acuerdo con el clasificador de bienes y servicios de la\nUNSPSC, donde verifique una experiencia mínima requerida hasta el tercer nivel,\nconforme al numeral 1 del artículo 2.2.1.1.1.5.3 del Decreto 1082 de 2015.\n\nLos proponentes, para acreditar la experiencia habilitante, deben presentar máximo tres\n(3) certificaciones de contratos ejecutados, terminados y relacionados en el RUP,\nclasificados en mínimo un (1) código UNSPSC de los descritos en la siguiente tabla y\ncuyo objeto o alcance del objeto corresponda a: suministro; o renovación; o\nimplementación; o soporte de licencias o suscripciones de soluciones de ciberseguridad.\nLas soluciones de ciberseguridad deben estar relacionadas con alguna de las siguientes\ncapacidades: acceso de confianza cero (ZTNA); o gestión de la superficie de ataque\nexterna (EASM); o protección de riesgos digitales; o inteligencia de amenazas.\n\nLa verificación de experiencia se realizará respecto de los contratos que se indiquen en\nel Formato 5 - Experiencia del Proponente siempre que estos se encuentren inscritos\n\n[...]",
-      "unspsc_exigidos": [
-        "43233200",
-        "81111800",
-        "81111900",
-        "81112200"
-      ],
-      "minimo_codigos": null,
-      "max_contratos": 3,
-      "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-16",
-      "recortado": true
-    },
-    "CO1.REQ.11456043": {
-      "id_proceso": "CO1.REQ.11456043",
-      "revisado_en": "2026-12-16",
-      "documentos_en_el_proceso": 21,
-      "estado_analisis": "sin_documentos_de_requisitos",
-      "documentos": [],
-      "texto": "",
-      "unspsc_exigidos": [],
-      "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-16",
-      "recortado": false
-    },
-    "CO1.REQ.11456076": {
-      "id_proceso": "CO1.REQ.11456076",
-      "revisado_en": "2026-12-06",
-      "documentos_en_el_proceso": 7,
-      "estado_analisis": "sin_documentos_de_requisitos",
-      "documentos": [],
-      "texto": "",
-      "unspsc_exigidos": [],
-      "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-16",
-      "recortado": false
-    },
-    "CO1.REQ.11456281": {
-      "id_proceso": "CO1.REQ.11456281",
-      "revisado_en": "2026-12-16",
-      "documentos_en_el_proceso": 14,
-      "estado_analisis": "sin_documentos_de_requisitos",
-      "documentos": [],
-      "texto": "",
-      "unspsc_exigidos": [],
-      "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-16",
-      "recortado": false
-    },
-    "CO1.REQ.11456290": {
-      "id_proceso": "CO1.REQ.11456290",
-      "revisado_en": "2026-12-04",
-      "documentos_en_el_proceso": 0,
-      "estado_analisis": "sin_documentos",
-      "documentos": [],
-      "texto": "",
-      "unspsc_exigidos": [],
-      "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-16",
-      "recortado": false
-    },
     "CO1.REQ.11456406": {
       "id_proceso": "CO1.REQ.11456406",
       "entidad": "HOSPITAL MILITAR CENTRAL",
@@ -5686,274 +4451,6 @@
       "smmlv": [],
       "ultima_vez_en_radar": "2026-12-16",
       "recortado": true
-    },
-    "CO1.REQ.11457368": {
-      "id_proceso": "CO1.REQ.11457368",
-      "revisado_en": "2026-12-04",
-      "documentos_en_el_proceso": 0,
-      "estado_analisis": "sin_documentos",
-      "documentos": [],
-      "texto": "",
-      "unspsc_exigidos": [],
-      "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-16",
-      "recortado": false
-    },
-    "CO1.REQ.11457513": {
-      "id_proceso": "CO1.REQ.11457513",
-      "entidad": "Rama Judicial  Dirección Seccional de Administración Judicial de Montería",
-      "revisado_en": "2026-12-05",
-      "documentos_en_el_proceso": 11,
-      "estado_analisis": "sin_seccion_identificable",
-      "documentos": [
-        {
-          "nombre": "1 INVITACION PUBLICA PROCESO MINIMA CUANTIA MC046 DE 2026.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=901634181&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        }
-      ],
-      "texto": "",
-      "unspsc_exigidos": [
-        "80111803"
-      ],
-      "minimo_codigos": null,
-      "max_contratos": null,
-      "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-16",
-      "recortado": false
-    },
-    "CO1.REQ.11457518": {
-      "id_proceso": "CO1.REQ.11457518",
-      "entidad": "UNIVERSIDAD DEL VALLE",
-      "revisado_en": "2026-12-16",
-      "documentos_en_el_proceso": 23,
-      "estado_analisis": "ok",
-      "fuente": "paquete",
-      "documentos": [
-        {
-          "nombre": "1. Invitacion MIC_749_2026.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=901569898&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "1.1 ANEXO 8 - ANEXO TECNICO.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=901569900&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "1.2 ANEXOS DEL 1 AL 10 - PROCESO MIC_749_2026.xlsx",
-          "extension": "xlsx",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=901569899&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "1. OC_980_2026_MICROTEL S.A.S._MIC_749_2026.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=901569883&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "2. Informe Final de Evaluación MIC_749_2026.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=901569905&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "2. Add No 01 MIC_749_2026.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=901569901&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "5. C. Vo.Bo MIC_749_2026.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=901569897&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "5. AAP.SC_11-45-101198715_MIC_749_2026 (1).pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=901569887&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "4. Acta de cierre MIC_749_2026.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=901569903&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "4.2 CT20260716182 UNIVALLE RENOVACION SOPORTE ALCATEL.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=901569895&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "3. Audit. Adobe Sign_OC_980_2026.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=901569885&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "2. ADS_979_2026_M@ICROTEL S.A.S._MIC_749_2026.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=901569884&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "7. AI_OC_980_2026 DEL PROCESO MIC_749_2026.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=901569888&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "3. Estudio tecnico de compra de software.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=901569893&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "5. Add No 03 MIC_749_2026.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=901569904&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "3. Add No 02 MIC_749_2026.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=901569902&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "8. Audit. Adobe Sign_AI_OC_980_2026.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=901569889&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "4. POL.SC_11-45-101198715.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=901569886&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "4. FTEP_MIC_749_2026.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=901569894&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "1. Estudio del sector.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=901569892&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "6. RP_760456.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=901569890&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        }
-      ],
-      "texto": "3.19 Técnico ⮚ Condiciones de cumplimiento de la garantía. ⮚ Presentar documento donde se especifique las condiciones de garantía, soporte y mantenimiento durante el tiempo de garantía ofrecido para los bienes. SI 3.20 Técnico ⮚ La experiencia de proponente en el presente proceso ⮚ Los proponentes deben allegar con su propuesta de contratación debe estar clasificada de acuerdo con el el certificado de inscripción, y clasificación en el codificador de Bienes y Servicios de Naciones Unidas Registro Único de Proponentes expedido por la (UNSPSC) en el en el tercer nivel, en al menos dos (02) cámara de comercio de domicilio principal de de las siguientes Clasificaciones:\n\nproponente, evidenciando que se encuentra en al Código UNSPSC 43232100 Producto: Software de menos dos de las clasificaciones señaladas a continuación: SI edición y creación de contenidos Código UNSPSC 43232400 Producto: Programas de desarrollo Código UNSPSC 81111500 Producto: Ingeniería de software o hardware 3.21 Técnico ⮚ El proponente deberá acreditar experiencia en la ⮚ La experiencia exigida debe estar contenida en los ejecución de contratos con objetos similares a los Certificados de Experiencia aportados y relacionados solicitados en el presente proceso.\n\nEl valor o monto total en el anexo 4 de los contratos o certificaciones en SMMLV debe ser ⮚ Para demostrar la experiencia el proponente debe igual o superior al valor de la oferta presentada en el diligenciar el Anexo 4 de la presente Invitación y debe proceso. Este valor podrá ser acreditado con 1 o varios ser firmado por el representante legal. contratos, siempre y cuando al menos uno de ellos sea ⮚ Si se trata de un consorcio o de una unión equivalente al 50% del valor de la oferta. temporal se debe señalar el nombre de quienes lo ⮚ La experienc\n\n[...]",
-      "unspsc_exigidos": [
-        "43232100",
-        "43232400",
-        "81111500",
-        "43221500",
-        "43223100",
-        "81111800",
-        "81112200",
-        "43222600",
-        "43222800",
-        "43222900",
-        "43191500",
-        "81161700",
-        "72103300",
-        "43000000",
-        "43230000",
-        "81000000",
-        "81110000"
-      ],
-      "minimo_codigos": null,
-      "max_contratos": 3,
-      "smmlv": [
-        "137,07",
-        "200",
-        "40",
-        "100"
-      ],
-      "ultima_vez_en_radar": "2026-12-16",
-      "recortado": true
-    },
-    "CO1.REQ.11457519": {
-      "id_proceso": "CO1.REQ.11457519",
-      "revisado_en": "2026-12-04",
-      "documentos_en_el_proceso": 0,
-      "estado_analisis": "sin_documentos",
-      "documentos": [],
-      "texto": "",
-      "unspsc_exigidos": [],
-      "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-16",
-      "recortado": false
-    },
-    "CO1.REQ.11457558": {
-      "id_proceso": "CO1.REQ.11457558",
-      "revisado_en": "2026-12-04",
-      "documentos_en_el_proceso": 0,
-      "estado_analisis": "sin_documentos",
-      "documentos": [],
-      "texto": "",
-      "unspsc_exigidos": [],
-      "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-16",
-      "recortado": false
-    },
-    "CO1.REQ.11458123": {
-      "id_proceso": "CO1.REQ.11458123",
-      "entidad": "DEPARTAMENTO DE ANTIOQUIA//",
-      "revisado_en": "2026-12-16",
-      "documentos_en_el_proceso": 11,
-      "estado_analisis": "ok",
-      "documentos": [
-        {
-          "nombre": "3. Proyecto de Pliego de condiciones 17270.docx",
-          "extension": "docx",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=901732433&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "3.1. Anexos pliego (Habilitantes).docx",
-          "extension": "docx",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=901732429&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        }
-      ],
-      "texto": "4.2. EXPERIENCIA HABILITANTE (HABILITADO / NO HABILITADO) PAGEREF _Toc246500565 \\h 55\n\nPara acreditar esta experiencia el oferente presentará con su propuesta el Certificado de Inscripción, Clasificación y Calificación en el Registro Único de Proponentes (RUP) expedido por la respectiva Cámara de Comercio en Colombia, el cual deberá tener una fecha de expedición no mayor a treinta (30) días calendarios anteriores a la fecha definitiva de cierre del proceso de selección y encontrarse en firme a la misma fecha.\n\nEl proponente para ser habilitado deberá acreditar en máximo TRES (3) contratos ejecutados y terminados antes de la fecha de cierre del proceso, cuya sumatoria en el valor de estos sea igual o superior al ciento por ciento (100%) del valor del presupuesto oficial, expresado en SMMLV , que estén registrados en el RUP en al menos uno de los siguientes códigos del Clasificador de Bienes y Servicios de las Naciones Unidas para estandarizar productos y servicios (UNSPSC) UNSPSC 81111500 :\n\nEl Proponente debe acreditar su experiencia habilitante con información registrada el RUP. Los contratos que acredite como experiencia deben identificarse y señalarse claramente en el FORMATO - EXPERIENCIA DEL PROPONENTE y en los respectivos soportes de la información consignada en el mismo, para lo cual especificará en tal formato, el folio y el número consecutivo del reporte en el RUP en donde se encuentre inscrito cada contrato que pretenda acreditar como experiencia.\n\nDe acuerdo con la experiencia verificable en el RUP, el proponente deberá anexar además, las máximo TRES (3) contratos ejecutados y terminados antes de la fecha de cierre del proceso, cuya sumatoria en el valor de estos sea igual o superior al ciento por ciento (100%) del valor del presupuesto oficial, expresado en \n\n[...]",
-      "unspsc_exigidos": [
-        "81111500"
-      ],
-      "minimo_codigos": null,
-      "max_contratos": 3,
-      "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-16",
-      "recortado": true
-    },
-    "CO1.REQ.11458366": {
-      "id_proceso": "CO1.REQ.11458366",
-      "entidad": "AREA METROPOLITANA CENTRO OCCIDENTE",
-      "revisado_en": "2026-12-16",
-      "documentos_en_el_proceso": 37,
-      "estado_analisis": "ok",
-      "documentos": [
-        {
-          "nombre": "5. Estudio PrevioSIIFWEB.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=901709965&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        }
-      ],
-      "texto": "De igual manera, la interrupción del componente de gestión documental puede dificultar la consulta de documentos,\nantecedentes y soportes de las actuaciones institucionales, afectar la oportunidad de respuesta a solicitudes internas y\nexternas y generar limitaciones para el desarrollo de los trámites que requieren acceso a información previamente registrada o\nconservada en la plataforma. La indisponibilidad de los documentos asociados a los procesos administrativos, financieros y\ncontractuales puede repercutir en la capacidad de las dependencias para acreditar sus actuaciones y atender requerimientos\nde los organismos de control y demás autoridades.\n\nDebe precisarse que la pertinencia de continuar con el proveedor actual no se fundamenta exclusivamente en su experiencia\nprevia, en la conveniencia operativa o en la existencia de una relación contractual anterior. Estos elementos constituyen\nrazones de carácter técnico y funcional que permiten explicar la conveniencia de mantener la solución actualmente\nimplementada, pero no configuran por sí mismos una causal legal de contratación directa ni sustituyen la obligación de\nacreditar la inexistencia de pluralidad de oferentes.\n\nClase de proponente Tipo de experiencia exigida\n Persona Natural NA\n\nClase de Tipo de experiencia exigida\n proponente\n Persona Certificado de existencia y representación donde se verifique que la actividad\n Jurídica comercial es acorde con el objeto a contratar. Certificado de que la persona es la\n desarrolladora del sistema de gestión integral y la exclusividad que posee para su\n licenciamiento o en su defecto cuenta con la respectiva cesión de derechos del\n propietario.",
-      "unspsc_exigidos": [],
-      "minimo_codigos": null,
-      "max_contratos": null,
-      "smmlv": [
-        "280",
-        "200"
-      ],
-      "ultima_vez_en_radar": "2026-12-16",
-      "recortado": false
-    },
-    "CO1.REQ.11458458": {
-      "id_proceso": "CO1.REQ.11458458",
-      "revisado_en": "2026-12-10",
-      "documentos_en_el_proceso": 2,
-      "estado_analisis": "sin_documentos_de_requisitos",
-      "documentos": [],
-      "texto": "",
-      "unspsc_exigidos": [],
-      "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-16",
-      "recortado": false
     },
     "CO1.REQ.11458475": {
       "id_proceso": "CO1.REQ.11458475",
@@ -5984,44 +4481,6 @@
       ],
       "minimo_codigos": null,
       "max_contratos": null,
-      "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-16",
-      "recortado": true
-    },
-    "CO1.REQ.11458644": {
-      "id_proceso": "CO1.REQ.11458644",
-      "entidad": "AEROCIVIL",
-      "revisado_en": "2026-12-06",
-      "documentos_en_el_proceso": 37,
-      "estado_analisis": "ok",
-      "documentos": [
-        {
-          "nombre": "Estudios previos Definitivos.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=901769625&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "4. Estudios previos final 19-11-2026.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=894280917&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        }
-      ],
-      "texto": "La verificación de la Capacidad Financiera del proponente es a título de requisito habilitante (cumple o no cumple), y se hará\nteniendo en cuenta los siguientes indicadores:\n\nLa AEROCIVIL verificará la experiencia general del proponente con la información relacionada en el Formato No.19A –\nExperiencia General del Proponente, donde debe diligenciar la información de hasta tres (3) contratos registrados en el RUP e\nidentificados en alguno de los códigos UNSPSC requeridos y que, sumados su valor total, expresado en SMMLV, sea igual o\nmayor al cien por ciento (100%) del presupuesto oficial.\n\nTanto para la experiencia general como específica, el Proponente persona natural o jurídica que acredite la calidad de Mipyme\no de emprendimiento y empresas de mujeres con domicilio en el territorio nacional, de conformidad con lo previsto en el\nartículo 2.2.1.13.2.2 del Decreto 1074 de 2015 y los artículos 2.2.1.2.4.2.4. y 2.2.1.2.4.2.14 del Decreto 1082 de 2015, o las\nnormas que los modifiquen, sustituyan o complementen, podrá acreditar la experiencia solicitada con un (1) contrato adicional\na los tres (3) inicialmente previstos, para un total máximo de cuatro (4) contratos.\n\nEn caso de que el Proponente persona natural o jurídica acredite la calidad de Mipyme y de emprendimiento y empresa de\nmujeres con domicilio en el territorio nacional de manera conjunta, podrá acreditar la experiencia solicitada con dos (2)\ncontratos adicionales a los tres (3) inicialmente previstos, para un total de máximo cinco (5) contratos.\n\n2.2.1.2.4.2.14 del Decreto 1082 de 2015, o las normas que los modifiquen, sustituyan o complementen, para acreditar la\nexperiencia solicitada con un (1) contrato adicional a los tres (3) inicialmente previstos, para un total de máximo cuatro (4)\ncontratos.\n\nEn caso de que\n\n[...]",
-      "unspsc_exigidos": [
-        "43232100",
-        "43232600",
-        "43231500",
-        "43232400",
-        "81112500",
-        "43232102",
-        "43232604",
-        "43232105",
-        "81112200",
-        "81112501",
-        "80141600"
-      ],
-      "minimo_codigos": null,
-      "max_contratos": 3,
       "smmlv": [],
       "ultima_vez_en_radar": "2026-12-16",
       "recortado": true
@@ -6110,74 +4569,6 @@
       "ultima_vez_en_radar": "2026-12-16",
       "recortado": false
     },
-    "CO1.REQ.11458727": {
-      "id_proceso": "CO1.REQ.11458727",
-      "entidad": "UNAD",
-      "revisado_en": "2026-12-16",
-      "documentos_en_el_proceso": 1,
-      "estado_analisis": "ok",
-      "fuente": "paquete",
-      "documentos": [
-        {
-          "nombre": "CMM-2026-000185 GREEN FON GROUP S A S.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=901699016&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        }
-      ],
-      "texto": "Los pagos se realizarán y se cancelarán con los respectivos aportes a salud y pensión. Esta afiliación no configura relación laboral. 4) Cuando así aplique y en concordancia con el Sistema de Integrado de Gestión en su componente de Gestión ambiental y Sistema de Gestión de la Seguridad y Salud en el trabajo, el contratista debe dar cumplimiento a la política, lineamientos y normas establecidos en el sistema integrado de gestión, y las que regulen la materia, y se expidan durante el plazo de ejecución del contrato y sus prórrogas (cuando así haya lugar), en tal caso y antes de la legalización del correspondiente contrato, el proponente deberá adjuntar certificación avalada y suscrita por el líder de Seguridad y Salud en el Trabajo de la UNAD, por el líder de Gestión Ambiental de la UNAD y por el supervisor y/o interventor del contrato, en el que conste estar informado y cumpliendo, con la política generada por la Universidad Nacional Abierta a Distancia -UNAD, en concordancia con la normatividad exigible en este sentido, Para tal efecto la Universidad Nacional Abierta a Distancia -UNAD, ha generado los instructivos 1-5-6-5 y |-6-3- 2 en los cuales, los requisitos mencionados son de obligatorio cumplimiento para que las actividades que sean realizadas por estos (contratistas), se hagan de forma segura (Instructivo de requisitos y condiciones en seguridad y salud en el trabajo para la contratación de bienes y servicios |-5-6-5 Introducción e Instructivo para la contratación de bienes y servicios ambientalmente sostenibles |-6-3-2.\n\n1.4.4 PERSONAS NATURALES Y JURIDICA Persona jurídica con mínimo tres (3) años de constitución antes a la fecha de cierre de la presente invitación de acuerdo con el certificado de existencia y representación Legal, con experiencia certificada c\n\n[...]",
-      "unspsc_exigidos": [
-        "43232500",
-        "81111500",
-        "81112200",
-        "43231500",
-        "43232600",
-        "43232100",
-        "43233500",
-        "43232200"
-      ],
-      "minimo_codigos": null,
-      "max_contratos": null,
-      "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-16",
-      "recortado": true
-    },
-    "CO1.REQ.11458746": {
-      "id_proceso": "CO1.REQ.11458746",
-      "entidad": "DEPARTAMENTO DEL META",
-      "revisado_en": "2026-12-10",
-      "documentos_en_el_proceso": 28,
-      "estado_analisis": "ok",
-      "documentos": [
-        {
-          "nombre": "PLIEGO DE CONDICIONES DEFINITIVO .pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=901724010&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "PROYECTO DE PLIEGO DE CONDICIONES .pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=902244877&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        }
-      ],
-      "texto": "Para efecto, el proponente deberá acreditar la experiencia con la presentación de UN (1)\nCONTRATO ejecutado y terminado, con el sector público o privado cuyo objeto tenga\nrelación directa o alcance con el objeto a contratar y cuyo valor sea igual o mayor al cien por\nciento (100%) del valor del presupuesto oficial, anexando la correspondiente copia de\ncontrato, con su respectiva acta de liquidación o certificación.\n\nNota 3: La experiencia acreditada para consorcio o unión temporal, corresponderá a la suma\nde la experiencia aportada por sus Integrantes.\nExperiencia entre particulares: para el caso de contratos ejecutados con empresas\nprivadas el proponente deberá presentar respecto del contrato los siguientes\ndocumentos:\n\nLas copias de las certificaciones o actas con las cuales los oferentes acrediten la experiencia\ndeberán ser completamente Legibles y deberán subrayar, señalar o indicar en estas, los\nrequisitos solicitados para el presente proceso.\nCRITERIO DIFERENCIAL DECRETO No. 287 DEL 2026 ARTICULO 2.2.1.2.4.2.7.3\nINCORPORACIÓN DE CRITERIOS HABILITANTES DIFERENCIALES EN FAVOR DE\nLOS EMPRENDIMIENTOS Y EMPRESAS DE PERSONAS CON DISCAPACIDAD.\n\n47\n\fEn caso de emprendimientos de Mujeres y empresas de personas con discapacidad que\ncumpla con alguna de las condiciones establecidas en el Decreto 1860 de 2021 y Decreto\n0287 de 2026, podrá acreditar su experiencia un máximo de DOS (2) contratos ejecutados\nrelacionados con el objeto o alcance, liquidados o certificados, con el cumplimiento de los\nrequisitos habilitantes estipulados. y que cada uno cumpla con los requisitos generales\nestablecidos.\n\nCRITERIOS DIFERENCIALES DE EXPERIENCIA PARA MIPYMES\nEn aplicación del artículo 2.2.1.2.4.2.18 del decreto 1082 de 2015, el departamento incluirá\ncomo criterio diferencial acreditar la \n\n[...]",
-      "unspsc_exigidos": [
-        "32151800",
-        "43231500",
-        "43232800",
-        "43232900",
-        "43233000",
-        "43233200",
-        "43233400",
-        "81112200",
-        "81112500",
-        "81111900"
-      ],
-      "minimo_codigos": null,
-      "max_contratos": 2,
-      "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-16",
-      "recortado": true
-    },
     "CO1.REQ.11458753": {
       "id_proceso": "CO1.REQ.11458753",
       "entidad": "INSTITUTO PARA LA ECONOMIA SOCIAL- IPES",
@@ -6211,184 +4602,6 @@
         "120.000",
         "50.525",
         "280"
-      ],
-      "ultima_vez_en_radar": "2026-12-16",
-      "recortado": true
-    },
-    "CO1.REQ.11458764": {
-      "id_proceso": "CO1.REQ.11458764",
-      "entidad": "ALCALDÍA DISTRITAL DE SANTA MARTA",
-      "revisado_en": "2026-12-10",
-      "documentos_en_el_proceso": 7,
-      "estado_analisis": "ok",
-      "documentos": [
-        {
-          "nombre": "01 ESTUDIOS PREVIOS 2026.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=901728786&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        }
-      ],
-      "texto": "Asimismo, la selección deberá respaldarse en la verificación documental de la\nexperiencia relacionada, la disponibilidad de infraestructura y personal especializado y la\ncapacidad técnica, operativa y financiera de ETB para ejecutar la totalidad de las\nobligaciones dentro del plazo y presupuesto establecidos. De igual manera, deberá\nquedar expresamente sustentado que, atendiendo a la naturaleza real de las\nprestaciones y a la condición de la entidad ejecutora, el contrato no se encuentra\ncomprendido en las excepciones legales que impiden acudir a esta causal. En\nconsecuencia, una vez acreditadas estas condiciones y la razonabilidad de la propuesta\neconómica, se expedirá el acto administrativo de justificación de la contratación directa,\nconforme al artículo 2.2.1.2.1.4.1 del Decreto 1082 de 2015, dejando constancia de las\nrazones que sustentan la escogencia de ETB y de su correspondencia con la necesidad\ninstitucional y los principios que rigen la contratación estatal.\n\nIndicador: Se deben enviar el 95% de los registros entregados por el Distrito, el 5%\nrestante corresponde al nivel de error aceptable en la información entregada.\n\f • Servicio de encuesta de servicio al ciudadano: El servicio debe contar con una\n encuesta de satisfacción del ciudadano y se debe desarrollar a través de diversas\n herramientas como son: Llamada con Operador (Gestión saliente), IVR y Bot, con\n el propósito de conocer el nivel de conformidad y percepción de los clientes\n respecto de un servicio. Implica la recopilación sistemática de opiniones y el\n almacenamiento de las respuestas, mediante preguntas estructuradas que\n abordan diversos aspectos de su experiencia. Para el IVR la encuesta se debe\n aplicar a todas las comunicaciones entrantes en donde el ciudadano tenga interés\n en responder. P\n\n[...]",
-      "unspsc_exigidos": [
-        "80111600",
-        "43231500",
-        "83111500",
-        "43231501"
-      ],
-      "minimo_codigos": null,
-      "max_contratos": null,
-      "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-16",
-      "recortado": true
-    },
-    "CO1.REQ.11458870": {
-      "id_proceso": "CO1.REQ.11458870",
-      "entidad": "DIRECCION GENERAL MARITIMA - SUBDIRECCION ADMINISTRATIVA Y FINANCIERA - SUBAFIN",
-      "revisado_en": "2026-12-11",
-      "documentos_en_el_proceso": 27,
-      "estado_analisis": "sin_seccion_identificable",
-      "documentos": [
-        {
-          "nombre": "A3-FOR-038 ESTUDIO PREVIO (1).pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=898480380&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        }
-      ],
-      "texto": "",
-      "unspsc_exigidos": [
-        "43233200",
-        "43222600"
-      ],
-      "minimo_codigos": 1,
-      "max_contratos": null,
-      "smmlv": [
-        "238"
-      ],
-      "ultima_vez_en_radar": "2026-12-16",
-      "recortado": false
-    },
-    "CO1.REQ.11458931": {
-      "id_proceso": "CO1.REQ.11458931",
-      "entidad": "SIC SUPERINTENDENCIA DE INDUSTRIA Y COMERCIO",
-      "revisado_en": "2026-12-05",
-      "documentos_en_el_proceso": 52,
-      "estado_analisis": "ok",
-      "documentos": [
-        {
-          "nombre": "1.9 PROYECTO DE PLIEGO DE CONDICIONES.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=894708297&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "1.9 PLIEGO_DE_CONDICIONES_DEFINITIVO.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=901868027&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        }
-      ],
-      "texto": "Si la oferta es presentada por un proponente plural, el integrante que acredite que el diez por ciento (10%) de su nómina está\nen condición de discapacidad, en los términos del presente numeral, debe tener una participación de por lo menos el\nveinticinco por ciento (25%) en la estructura plural y aportar como mínimo el veinticinco por ciento (25%) de la experiencia\n\f más del cincuenta por ciento (50 %) de la composición accionaria o cuota parte de la persona jurídica está\n constituida por mujeres cabeza de familia y/o mujeres víctimas de violencia intrafamiliar. Además, deberá\n acreditar la condición indicada de cada una de las mujeres que participen en la sociedad, aportando los 39\n documentos de cada una de ellas, de acuerdo con los dos primeros párrafos de este numeral.",
-      "unspsc_exigidos": [
-        "43231513",
-        "81112501",
-        "43232701",
-        "43232804",
-        "43232901",
-        "81112202",
-        "81112201"
-      ],
-      "minimo_codigos": 1,
-      "max_contratos": 5,
-      "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-16",
-      "recortado": false
-    },
-    "CO1.REQ.11459448": {
-      "id_proceso": "CO1.REQ.11459448",
-      "entidad": "FUERZA AEROESPACIAL COLOMBIANA",
-      "revisado_en": "2026-12-10",
-      "documentos_en_el_proceso": 20,
-      "estado_analisis": "ok",
-      "fuente": "paquete",
-      "documentos": [
-        {
-          "nombre": "ANEXO INVITACION PUBLICA MINIMA CUANTIA 263-CEGOT-2026.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=901887782&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "ANEXO TECNICO ESPECIFICACIONES TECNICAS MIINIMAS REQUERIDAS.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=901887781&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "CDP 103426 - CEGOT $10.000.000 - CPA 0149 - MTTO SISTEMAS INF DE ACUERDO A FICHA TECNICA.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=901887764&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "FORMATO ACEPTACIÓN ESPECIFICACIONES TÉCNICAS.docx",
-          "extension": "docx",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=901887773&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "ANEXO DE OFERTA ECONOMICA 263.xlsx",
-          "extension": "xlsx",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=901887771&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "FORMATO PACTO DE INTEGRIDAD PROVEEDOR - PROPONENTE.docx",
-          "extension": "docx",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=901887778&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "FORMATO COMPROMISO ANTISOBORNO Y ANTICORRUPCIÓN.docx",
-          "extension": "docx",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=901887775&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "FORMATO SITUACIONES DE CONTROL - DECRETO 1600 DE 2024.docx",
-          "extension": "docx",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=901887779&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "FORMATO FACTORES DE DESEMPATE.docx",
-          "extension": "docx",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=901887776&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "FORMATO ACUERDO DE CONFIDENCIALIDAD V2.docx",
-          "extension": "docx",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=901887774&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "FORMATO CONFORMACIÓN PROPONENTE PLURAL.docx",
-          "extension": "docx",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=901887777&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "ANEXO CARTA DE PRESENTACIÓN.docx",
-          "extension": "docx",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=901887772&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "EDP MINIMA CUANTIA  Mantto Software- 24NOV.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=901887780&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "ESTUDIO DEL SECTOR Mtto de software - 24NOV.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=901887766&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        }
-      ],
-      "texto": "El proponente debe solicitar la confidencialidad y adjuntar la justificación correspondiente al momento de presentar la propuesta. 18. Causales de declaratoria de desierto: El Ministerio de Defensa – Fuerza Aeroespacial Colombia, declarará desierto el presente proceso de selección cuando: (a) No se presenten Ofertas; (b) Ninguna de las Ofertas resulte admisible en los factores jurídicos, técnicos, económicos y de experiencia previstos en la invitación publica; (c) Existan causas o motivos que impidan la escogencia objetiva del Proponente;\n\nNota: La Dirección Financiera de la FAC liquidará las retenciones a correspondientes de conformidad con la normatividad vigente a la fecha de la realización de los pagos al contratista seleccionado. 6. Fomento a la ejecución de contratos estatales por parte de población en pobreza extrema, desplazados por la violencia, personas en proceso de reintegración o reincorporación y sujetos de especial protección constitucional. No aplica considerando que para el proceso se requieren personales especializados con perfil profesional y de experiencia mínima, que corresponden con la ficha técnica, y solicitar que el proponente debe cumplir con el criterio establecido en el artículo 2.2.1.2.4.2.16.\n\n1. Requisitos habilitantes jurídicos Los requisitos habilitantes jurídicos serán los consignados en el cuestionario de la plataforma SECOP II. 2. Requisitos habilitantes Técnicos: 2.1. Experiencia: El proponente deberá acreditar experiencia presentando hasta cuatro (4) certificaciones copias de contratos ejecutados y/o con las actas de liquidación y/o acta de recibo a satisfacción cuyo objeto y/o actividades sea igual o similar a proveer Servicio de Bolsa de Horas de desarrollo o Desarrollo de Software sobre mínimo 4 de los 6 lenguajes de programación\n\n[...]",
-      "unspsc_exigidos": [
-        "81111504",
-        "81111500"
-      ],
-      "minimo_codigos": null,
-      "max_contratos": 4,
-      "smmlv": [
-        "200"
       ],
       "ultima_vez_en_radar": "2026-12-16",
       "recortado": true
@@ -6652,37 +4865,6 @@
       "max_contratos": 3,
       "smmlv": [
         "72,45"
-      ],
-      "ultima_vez_en_radar": "2026-12-16",
-      "recortado": true
-    },
-    "CO1.REQ.11460049": {
-      "id_proceso": "CO1.REQ.11460049",
-      "entidad": "MINISTERIO DE HACIENDA Y CREDITO PUBLICO",
-      "revisado_en": "2026-12-05",
-      "documentos_en_el_proceso": 16,
-      "estado_analisis": "ok",
-      "documentos": [
-        {
-          "nombre": "PLIEGO_DE_CONDICIONES_MHCP-SIE-14-2026.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=901889021&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "PROYECTO_PLIEGO_DE_CONDICIONES_MHCP-SIE-14-2026.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=894276788&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        }
-      ],
-      "texto": "2.9. VERIFICACIÓN DE REQUISITOS HABILITANTES Y DE LA OFERTA:\nDentro de la fecha y hora señaladas en el cronograma del presente proceso de selección, EL MINISTERIO\nverificará la capacidad jurídica, capacidad financiera, capacidad organizacional, experiencia, la oferta\ntécnica mínima, la presentación de la OFERTA en la plataforma de SECOP II.\n\nNOTA 3: En aplicación del artículo 2.2.1.1.1.5.1 del Decreto 1082 de 2015, las personas inscritas en el\nRUP deben renovar su registro a más tardar el quinto día hábil del mes de abril de cada año, de lo contrario\ncesan los efectos del RUP. La persona inscrita en el RUP puede actualizar la información registrada relativa\na su experiencia y capacidad jurídica en cualquier momento.\n\nNOTA 5: Tratándose de proponentes plurales, las condiciones de emprendimientos y empresas\nde personas con discapacidad solo se aplicaran cuando al menos uno de los integrantes cumpla\ncon los requisitos previstos en el artículo 2.2.1.2.4.2.6 del Decreto 1082 de 2015, modificado\npor el artículo 1 del Decreto 287 de 2026 y se acredite una participación no inferior al (10%) en\nel consorcio o unión temporal, aportando la experiencia requerida, como mínimo, en una\nproporción equivalente a sus participación en la conformación del proponente plural.\n\nCondiciones Generales y Particulares del Pliego de Condiciones Definitivo del proceso de Selección Abreviada para\n la Adquisición de Bienes y Servicios de Características Técnicas Uniformes y de Común Utilización – Subasta\n Inversa Electrónica MHCP-SIE-14-2026, cuyo objeto consiste en: “Renovar el licenciamiento de Backup Software\n Commvault para el Ministerio de Hacienda y Crédito Público.”\n Página 28 de 69\n\f 6. Fecha de terminación o cesión del contrato (Día/Mes/Año). En el evento que se haya\n presentado cesión dentr\n\n[...]",
-      "unspsc_exigidos": [
-        "43212200",
-        "81111900"
-      ],
-      "minimo_codigos": null,
-      "max_contratos": null,
-      "smmlv": [
-        "128,82"
       ],
       "ultima_vez_en_radar": "2026-12-16",
       "recortado": true
@@ -9063,6 +7245,107 @@
       "smmlv": [],
       "ultima_vez_en_radar": "2026-12-16",
       "recortado": false
+    },
+    "CO1.REQ.11472670": {
+      "id_proceso": "CO1.REQ.11472670",
+      "entidad": "COMISIÓN DE REGULACIÓN DE AGUA POTABLE Y SANEAMIENTO BÁSICO.",
+      "revisado_en": "2026-12-10",
+      "documentos_en_el_proceso": 23,
+      "estado_analisis": "ok",
+      "fuente": "paquete",
+      "documentos": [
+        {
+          "nombre": "Respuesta_observaciones_CRA_DARKTRACE_20261202 (1).pdf",
+          "extension": "pdf",
+          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=903772533&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
+        },
+        {
+          "nombre": "PLIEGO DE CONDICIONES SELECCION ABREVIADA SUBASTA INVERSA NO. 5-2026.pdf",
+          "extension": "pdf",
+          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=903772532&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
+        },
+        {
+          "nombre": "PROYECTO PLIEGO DE CONDICIONES SELECCION ABREVIADA SUBASTA INVERSA NO. 5-2026.pdf",
+          "extension": "pdf",
+          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=903772530&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
+        },
+        {
+          "nombre": "AJUSTE ESTUDIOS PREVIOS.pdf",
+          "extension": "pdf",
+          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=903772539&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
+        },
+        {
+          "nombre": "ESTUDIOS PREVIOS.pdf",
+          "extension": "pdf",
+          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=895652031&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
+        },
+        {
+          "nombre": "ANEXO 9 - EQUIPO TÉCNICO REQUERIDO.docx",
+          "extension": "docx",
+          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=903772536&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
+        },
+        {
+          "nombre": "ANEXO 7 - ANEXO DE EXPERIENCIA HABILITANTE DEL PROPONENTE (1).docx",
+          "extension": "docx",
+          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=903772535&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
+        },
+        {
+          "nombre": "ANEXO xx- MODELO COMPROMISO ANTICORRUPCIoN.docx",
+          "extension": "docx",
+          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=903772537&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
+        },
+        {
+          "nombre": "ANEXOS SELECCION ABREVIADA SUBASTA INVERSA.docx",
+          "extension": "docx",
+          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=903772538&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
+        },
+        {
+          "nombre": "Resolución 1362 de 2026 - Apertura subasta 05.pdf",
+          "extension": "pdf",
+          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=903772534&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
+        },
+        {
+          "nombre": "Aviso de convocatoria pública.pdf",
+          "extension": "pdf",
+          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=903772531&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
+        },
+        {
+          "nombre": "120260110009873_00006.xlsx",
+          "extension": "xlsx",
+          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=895652032&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
+        },
+        {
+          "nombre": "120260110009873_00007.xlsx",
+          "extension": "xlsx",
+          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=903772526&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
+        },
+        {
+          "nombre": "120260110009873_00008.xlsx",
+          "extension": "xlsx",
+          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=895652035&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
+        },
+        {
+          "nombre": "120260110009873_00005.xlsx",
+          "extension": "xlsx",
+          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=903772527&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
+        }
+      ],
+      "texto": "Oferta: Es la propuesta presentada a la CRA por los interesados en ser el contratista del proceso de contratación objeto del presente Pliego de Condiciones. Verificación de requisitos habilitantes: Para efectos del presente proceso de selección se entiende por verificación de requisitos habilitantes de las propuestas, las actividades mediante las cuales el comité evaluador verifica el cumplimiento por parte del PROPONENTE de los requisitos habilitantes previstos en el pliego de condiciones para su participación en el proceso, siendo éstos experiencia del proponente, capacidad jurídica, capacidad financiera, capacidad organizacional y cumplimiento de condiciones técnicas mínimas, de conformidad con lo establecido en el artículo 5º de la Ley 1150 de 2007, modificado por el artículo 5° de la Ley 1882 de 2018, artículo 2.2.1.1.1.5.3.\n\n4.9. VERIFICACIÓN DE REQUISITOS HABILITANTES El Comité verificará si las propuestas se ajustan o no al pliego de condiciones para determinar, en un primer momento, si ellas CUMPLEN O NO CUMPLEN con las condiciones de capacidad jurídica, financiera, capacidad organizacional, técnica, condiciones de experiencia, y condiciones técnicas mínimas establecidas en este documento y si son aptas para ser habilitadas. La CRA tendrá el plazo indicado en el cronograma, para verificar los documentos que hayan sido aportados y determinar si los proponentes SE HABILITAN o NO HABILITAN.\n\nEn el evento en que dicha experiencia se haya obtenido en país distinto a Colombia, para efectos de certificarla deberá adjuntar la certificación respectiva que deberá cumplir con los requisitos establecidos en este documento. Adicionalmente, si la certificación se encuentra en idioma distinto al de la República de Colombia, deberá adjuntarse además del documento en idioma ext\n\n[...]",
+      "unspsc_exigidos": [
+        "32151800",
+        "43222500",
+        "43222600",
+        "43232600",
+        "43232700",
+        "43233200",
+        "81111800",
+        "81112200"
+      ],
+      "minimo_codigos": 3,
+      "max_contratos": 3,
+      "smmlv": [],
+      "ultima_vez_en_radar": "2026-12-16",
+      "recortado": true
     },
     "CO1.REQ.11472769": {
       "id_proceso": "CO1.REQ.11472769",
