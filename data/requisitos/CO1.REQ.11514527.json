@@ -1,11 +1,34 @@
 {
   "id_proceso": "CO1.REQ.11514527",
-  "revisado_en": "2026-12-18",
-  "documentos_en_el_proceso": 0,
-  "estado_analisis": "sin_documentos",
-  "documentos": [],
-  "texto": "",
-  "unspsc_exigidos": [],
+  "entidad": "ESO RIONEGRO S.A.S.",
+  "revisado_en": "2026-12-19",
+  "documentos_en_el_proceso": 6,
+  "estado_analisis": "ok",
+  "documentos": [
+    {
+      "nombre": "Estudios Previos CGM IP (1).pdf",
+      "extension": "pdf",
+      "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=909642816&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
+    },
+    {
+      "nombre": "Anexo 3 Relacion de experiencia.docx",
+      "extension": "docx",
+      "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=909642815&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
+    }
+  ],
+  "texto": "1. Entregar certificación de estado de plataforma 100% para el iniciar el monitoreo CGM.\n 2. Entregar certificación de estado de plataforma 100% funcional de la solución de nube privada en modalidad de\n IaaS.\n 3. Gestión de Incidentes: Mediante este servicio se debe resolver de la manera más rápida y eficaz cualquier\n incidente que cause una interrupción en el servicio que sea visualizado en el CGM o escalado por parte de la\n Mesa de Ayuda.\n 4. Gestión de Problemas: realizar las actividades necesarias para determinar la causa raíz de los incidentes\n repetitivos o de alto impacto y las acciones a las que haya lugar para mejorar y corregir este tipo de situaciones,\n de manera que sea posible minimizar el impacto adverso de los incidentes y problemas sobre los procesos de\n municipio de Rionegro.\n Elaboró: Olga Patricia López H. Revisó: Comité de Archivo Aprobó: Andrés F. Aristizábal Marín\n Líder Jurídica marzo de 2020 Gerente\n\f EMPRESA DE SEGURIDAD DEL ORIENTE S.A.S. Código: GJ-F-02\n ESO RIONEGRO S.A.S. Versión: 03\n Fecha: marzo de 2020\n ESTUDIOS PREVIOS Página 21 de 29",
+  "unspsc_exigidos": [
+    "81000000",
+    "81110000",
+    "81111500",
+    "81111800",
+    "81112000",
+    "81112200",
+    "81160000",
+    "81161800"
+  ],
+  "minimo_codigos": null,
+  "max_contratos": null,
   "smmlv": [],
-  "ultima_vez_en_radar": "2026-12-18"
+  "ultima_vez_en_radar": "2026-12-19"
 }
