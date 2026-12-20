@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-20T11:01:26.629Z",
+  "generated_at": "2026-12-20T20:01:36.338Z",
   "dia": "2026-12-20",
   "window_days": 15,
   "source_dataset": "datos.gov.co / p6dx-8zbt (SECOP II)",
   "secop_corte": "2026-12-17T00:26:00",
-  "secop_atraso_horas": 78,
-  "secop_atrasado": false,
+  "secop_atraso_horas": 87,
+  "secop_atrasado": true,
   "secop_atraso_aviso_horas": 84,
-  "total_scanned": 2575,
-  "total_matched": 184,
-  "total_destacados": 7,
+  "total_scanned": 2552,
+  "total_matched": 183,
+  "total_destacados": 6,
   "total_nuevos": 0,
   "items": [
     {
@@ -4656,31 +4656,6 @@
       "primera_vez_visto": "2026-12-18",
       "dias_en_radar": 3,
       "es_nuevo": false
-    },
-    {
-      "id_proceso": "CO1.REQ.11483185",
-      "fuente": "SECOP II",
-      "entidad": "UNIVERSIDAD TECNOLÓGICA DE PEREIRA",
-      "unspsc": "V1.43211502",
-      "id_portafolio": "CO1.BDOS.11290115",
-      "fecha_cierre": null,
-      "lotes": 0,
-      "fecha_publicacion": "2026-12-05T13:23:46.663",
-      "descripcion": "Renovacion servicios en nube publica OCI para\n servidores CRIE y Prestacion de servicios en la Nube\nOracle PaaS and IaaS Universal Credits Customer\n Selected Annual (B88206) conforme a las\n especificaciones tecnicas y terminos de la propuesta de\n servicios Oracle presentada por el contratista el 04 de noviembre de 2026.",
-      "valor": 1018000000,
-      "estado": "Publicado",
-      "modalidad": "Contratación régimen especial",
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11336113",
-      "matched_groups": [
-        "Nube / Plataforma"
-      ],
-      "matched_keywords": [
-        "nube publica"
-      ],
-      "destacado": true,
-      "primera_vez_visto": "2026-12-18",
-      "dias_en_radar": 3,
-      "es_nuevo": false
     }
   ],
   "candidatos_exploratorios": [
@@ -4700,27 +4675,6 @@
       "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11341295",
       "matched_broad_keywords": [
         "gobierno digital"
-      ],
-      "primera_vez_visto": "2026-12-18",
-      "dias_en_radar": 3,
-      "es_nuevo": false
-    },
-    {
-      "id_proceso": "CO1.REQ.11494912",
-      "fuente": "SECOP II",
-      "entidad": "MINISTERIO DE HACIENDA Y CREDITO PUBLICO",
-      "unspsc": "V1.80161500",
-      "id_portafolio": "CO1.BDOS.11301120",
-      "fecha_cierre": null,
-      "lotes": 0,
-      "fecha_publicacion": "2026-12-09T17:05:55.171",
-      "descripcion": "Prestar los servicios profesionales para acompañar la revisión y verificación de la información suministrada por las Entidades Territoriales en desarrollo del Programa PASIVOCOL, con el fin de identificar estrategias y mejoras en la calidad de datos que coadyuven en la estimación de los cálculos actuariales de su pasivo pensional.",
-      "valor": 52080000,
-      "estado": "Seleccionado",
-      "modalidad": "Contratación directa",
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11346938",
-      "matched_broad_keywords": [
-        "calidad de datos"
       ],
       "primera_vez_visto": "2026-12-18",
       "dias_en_radar": 3,
@@ -4763,27 +4717,6 @@
       "estado": "Publicado",
       "modalidad": "Contratación régimen especial",
       "url": "https://community.secop.gov.co/STS/Users/Login/Index",
-      "matched_broad_keywords": [
-        "gobierno digital"
-      ],
-      "primera_vez_visto": "2026-12-18",
-      "dias_en_radar": 3,
-      "es_nuevo": false
-    },
-    {
-      "id_proceso": "CO1.REQ.11483300",
-      "fuente": "SECOP II",
-      "entidad": "INDECHO**",
-      "unspsc": "V1.80101504",
-      "id_portafolio": "CO1.BDOS.11290127",
-      "fecha_cierre": null,
-      "lotes": 0,
-      "fecha_publicacion": "2026-12-05T14:00:19.556",
-      "descripcion": "CONTRATAR LA PRESTACIÓN DE SERVICIOS PROFESIONALES Y APOYO A LA \nGESTIÓN PARA LA ACTUALIZACIÓN DE LOS MANUALES DE SUPERVISIÓN Y \nLEGALIZACIÓN, EL MANUAL DE CONTRATACIÓN, EL PLAN DE ADQUISICIÓN 2027, \nMANUAL DE FUNCIONES, MANUAL OPERATIVO, MANUAL DE GOBIERNO DIGITAL, \nMANUAL DE PROCEDIMIENTOS Y TRAMITES, REGLAMENTO INTERNO DE \nTRABAJO DEL INSTITUTO DE DEPORTES, LA EDUCACIÓN FÍSICA Y RECREACIÓN \nDEL CHOCO (INDECHO).",
-      "valor": 35000000,
-      "estado": "Seleccionado",
-      "modalidad": "Contratación directa",
-      "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11335980",
       "matched_broad_keywords": [
         "gobierno digital"
       ],
@@ -5400,14 +5333,6 @@
           "064- Orden de inicio contrato CW406400.pdf"
         ]
       }
-    },
-    "CO1.REQ.11483185": {
-      "hash": "4cc61a9e3053",
-      "partes": 1,
-      "kb": 230,
-      "documentos": 25,
-      "ocr": true,
-      "generado": "2026-12-19"
     }
   },
   "requisitos": {
@@ -5925,162 +5850,6 @@
     },
     "CO1.REQ.11480670": {
       "id_proceso": "CO1.REQ.11480670",
-      "revisado_en": "2026-12-18",
-      "documentos_en_el_proceso": 0,
-      "estado_analisis": "sin_documentos",
-      "documentos": [],
-      "texto": "",
-      "unspsc_exigidos": [],
-      "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-20",
-      "recortado": false
-    },
-    "CO1.REQ.11483185": {
-      "id_proceso": "CO1.REQ.11483185",
-      "entidad": "UNIVERSIDAD TECNOLÓGICA DE PEREIRA",
-      "revisado_en": "2026-12-19",
-      "documentos_en_el_proceso": 4,
-      "estado_analisis": "sin_seccion_identificable",
-      "fuente": "paquete",
-      "documentos": [
-        {
-          "nombre": "1. PRECONTRACTUAL-20261205T182228Z-1-001.zip > 1. PRECONTRACTUAL/2. PROPUESTA O COTIZACION FIRMADA.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=904985178&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "ACTA DE INICIO CONTRATO 6155 - ORACLE COLOMBIA LIMITADA.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=907841058&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "1. PRECONTRACTUAL-20261205T182228Z-1-001.zip > 1. PRECONTRACTUAL/1. SOLICITUD DE MINUTA.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=904985178&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "1. PRECONTRACTUAL-20261205T182228Z-1-001.zip > 1. PRECONTRACTUAL/10. CERTIFICADO DE ANTECEDENTES JUDICIALES REPRESENTANTE LEGAL.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=904985178&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "1. PRECONTRACTUAL-20261205T182228Z-1-001.zip > 1. PRECONTRACTUAL/11. CERTIFICADO MEDIDAS CORRECTIVAS REPRESENTANTE LEGAL.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=904985178&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "1. PRECONTRACTUAL-20261205T182228Z-1-001.zip > 1. PRECONTRACTUAL/17. CERTIFICADO DE ANTECEDENTES FISCALES  REVISOR FISCAL YO CONTADOR.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=904985178&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "1. PRECONTRACTUAL-20261205T182228Z-1-001.zip > 1. PRECONTRACTUAL/18. CERTIFICADO DE ANTECEDENTES DISCIPLINARIOS  REVISOR FISCAL YO CONTADOR.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=904985178&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "1. PRECONTRACTUAL-20261205T182228Z-1-001.zip > 1. PRECONTRACTUAL/19. CERTIFICADO DE ANTECEDENTES JUDICIALES REVISOR FISCAL YO CONTADOR.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=904985178&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "1. PRECONTRACTUAL-20261205T182228Z-1-001.zip > 1. PRECONTRACTUAL/20. CERTIFICADO MEDIDAS CORRECTIVAS  REVISOR FISCAL YO CONTADOR.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=904985178&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "1. PRECONTRACTUAL-20261205T182228Z-1-001.zip > 1. PRECONTRACTUAL/23. REDAM REPRESENTANTE LEGAL.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=904985178&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "1. PRECONTRACTUAL-20261205T182228Z-1-001.zip > 1. PRECONTRACTUAL/23.1. REDAM REPRESENTANTE LEGAL.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=904985178&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "1. PRECONTRACTUAL-20261205T182228Z-1-001.zip > 1. PRECONTRACTUAL/3. CERTIFICADO DE EXISTENCIA Y REPRESENTACION LEGAL.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=904985178&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "1. PRECONTRACTUAL-20261205T182228Z-1-001.zip > 1. PRECONTRACTUAL/5. CERTIFICADO DE ANTECEDENTES FISCALES EMPRESA.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=904985178&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "1. PRECONTRACTUAL-20261205T182228Z-1-001.zip > 1. PRECONTRACTUAL/6. CERTIFICADO DE ANTECEDENTES DISCIPLINARIOS EMPRESA.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=904985178&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "1. PRECONTRACTUAL-20261205T182228Z-1-001.zip > 1. PRECONTRACTUAL/8. CERTIFICADO DE ANTECEDENTES FISCALES REPRESENTANTE LEGAL (CONTRALORIA).pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=904985178&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "1. PRECONTRACTUAL-20261205T182228Z-1-001.zip > 1. PRECONTRACTUAL/9. CERTIFICADO DE ANTECEDENTES DISCIPLINARIOS REPRESENTANTE LEGAL (PROCURADURIA).pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=904985178&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "1. PRECONTRACTUAL-20261205T182228Z-1-001.zip > 1. PRECONTRACTUAL/CERTIFICACION BANCARIA.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=904985178&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "2. RP.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=904985180&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "1. CONTRATO.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=904985179&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "1. PRECONTRACTUAL-20261205T182228Z-1-001.zip > 1. PRECONTRACTUAL/13. CERTIFICACIÓN BAJO LA GRAVEDAD DEL JURAMENTO.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=904985178&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "1. PRECONTRACTUAL-20261205T182228Z-1-001.zip > 1. PRECONTRACTUAL/14. CEDULA DE CIUDADANIA REVISOR FISCAL YO CONTADOR.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=904985178&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "1. PRECONTRACTUAL-20261205T182228Z-1-001.zip > 1. PRECONTRACTUAL/15. TARJETA PROFESIONAL REVISOR FISCAL YO CONTADOR.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=904985178&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "1. PRECONTRACTUAL-20261205T182228Z-1-001.zip > 1. PRECONTRACTUAL/16. CERTIFICACIÓN DE LA JUNTA CENTRAL DE CONTADORES.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=904985178&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "1. PRECONTRACTUAL-20261205T182228Z-1-001.zip > 1. PRECONTRACTUAL/4. RUT.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=904985178&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        },
-        {
-          "nombre": "1. PRECONTRACTUAL-20261205T182228Z-1-001.zip > 1. PRECONTRACTUAL/7. CEDULA REPRESENTANTE LEGAL.pdf",
-          "extension": "pdf",
-          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=904985178&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
-        }
-      ],
-      "texto": "",
-      "unspsc_exigidos": [
-        "80057289"
-      ],
-      "minimo_codigos": null,
-      "max_contratos": null,
-      "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-20",
-      "recortado": false
-    },
-    "CO1.REQ.11483300": {
-      "id_proceso": "CO1.REQ.11483300",
       "revisado_en": "2026-12-18",
       "documentos_en_el_proceso": 0,
       "estado_analisis": "sin_documentos",
@@ -7026,18 +6795,6 @@
     },
     "CO1.REQ.11494847": {
       "id_proceso": "CO1.REQ.11494847",
-      "revisado_en": "2026-12-18",
-      "documentos_en_el_proceso": 0,
-      "estado_analisis": "sin_documentos",
-      "documentos": [],
-      "texto": "",
-      "unspsc_exigidos": [],
-      "smmlv": [],
-      "ultima_vez_en_radar": "2026-12-20",
-      "recortado": false
-    },
-    "CO1.REQ.11494912": {
-      "id_proceso": "CO1.REQ.11494912",
       "revisado_en": "2026-12-18",
       "documentos_en_el_proceso": 0,
       "estado_analisis": "sin_documentos",
