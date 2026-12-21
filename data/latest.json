@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-21T11:01:44.965Z",
+  "generated_at": "2026-12-21T20:01:24.994Z",
   "dia": "2026-12-21",
   "window_days": 15,
   "source_dataset": "datos.gov.co / p6dx-8zbt (SECOP II)",
   "secop_corte": "2026-12-17T00:26:00",
-  "secop_atraso_horas": 102,
+  "secop_atraso_horas": 111,
   "secop_atrasado": true,
   "secop_atraso_aviso_horas": 84,
-  "total_scanned": 2564,
+  "total_scanned": 2557,
   "total_matched": 183,
   "total_destacados": 6,
   "total_nuevos": 0,
@@ -5260,6 +5260,20 @@
       "ocr": true,
       "generado": "2026-12-18"
     },
+    "CO1.REQ.11505258": {
+      "hash": "29ab0f51fd36",
+      "partes": 1,
+      "kb": 5,
+      "documentos": 1,
+      "generado": "2026-12-21"
+    },
+    "CO1.REQ.11504861": {
+      "hash": "3df0d34cd4a3",
+      "partes": 1,
+      "kb": 3,
+      "documentos": 1,
+      "generado": "2026-12-21"
+    },
     "CO1.REQ.11503582": {
       "hash": "30b6e70c2a4d",
       "partes": 3,
@@ -5360,20 +5374,6 @@
           "064- Orden de inicio contrato CW406400.pdf"
         ]
       }
-    },
-    "CO1.REQ.11505258": {
-      "hash": "29ab0f51fd36",
-      "partes": 1,
-      "kb": 5,
-      "documentos": 1,
-      "generado": "2026-12-21"
-    },
-    "CO1.REQ.11504861": {
-      "hash": "3df0d34cd4a3",
-      "partes": 1,
-      "kb": 3,
-      "documentos": 1,
-      "generado": "2026-12-21"
     }
   },
   "requisitos": {
