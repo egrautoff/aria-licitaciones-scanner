@@ -1,11 +1,30 @@
 {
   "id_proceso": "CO1.REQ.11532700",
-  "revisado_en": "2026-12-22",
-  "documentos_en_el_proceso": 0,
-  "estado_analisis": "sin_documentos",
-  "documentos": [],
-  "texto": "",
-  "unspsc_exigidos": [],
+  "entidad": "SECRETARÍA DISTRITAL DE MOVILIDAD",
+  "revisado_en": "2026-12-23",
+  "documentos_en_el_proceso": 23,
+  "estado_analisis": "ok",
+  "documentos": [
+    {
+      "nombre": "6. ESTUDIO PREVIO.pdf",
+      "extension": "pdf",
+      "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=913835690&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
+    },
+    {
+      "nombre": "9. ANEXO TECNICO.pdf",
+      "extension": "pdf",
+      "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=913835692&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
+    }
+  ],
+  "texto": "Por otro lado, se ha revisado la información correspondiente a contratos ejecutados por la\nempresa desarrolladora de la plataforma MántumCMMS+SV con otras Entidades, públicas y\nprivadas, para mantenimiento del Software MántumCMMS+SV con similares características,\ncuyo presupuesto supera el actual proceso. La información de la revisión se encuentra descrita\nen el numeral 9.3. VERIFICACIÓN DE EXPERIENCIA DEL PROVEEDOR RESPECTO A\nPROCESOS SIMILARES del Estudio del Sector.",
+  "unspsc_exigidos": [
+    "43232603",
+    "43231507",
+    "81111504",
+    "81111800"
+  ],
+  "minimo_codigos": null,
+  "max_contratos": null,
   "smmlv": [],
-  "ultima_vez_en_radar": "2026-12-22"
+  "ultima_vez_en_radar": "2026-12-23"
 }
