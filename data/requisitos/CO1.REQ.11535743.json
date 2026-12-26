@@ -1,11 +1,26 @@
 {
   "id_proceso": "CO1.REQ.11535743",
-  "revisado_en": "2026-12-22",
-  "documentos_en_el_proceso": 0,
-  "estado_analisis": "sin_documentos",
-  "documentos": [],
-  "texto": "",
+  "entidad": "CENS",
+  "revisado_en": "2026-12-26",
+  "documentos_en_el_proceso": 2,
+  "estado_analisis": "ok",
+  "fuente": "paquete",
+  "documentos": [
+    {
+      "nombre": "064- Orden de inicio anticipado contrato CW407797.pdf",
+      "extension": "pdf",
+      "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=917346826&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
+    },
+    {
+      "nombre": "20261030048762 Comunicacion aceptación.pdf",
+      "extension": "pdf",
+      "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=913769948&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
+    }
+  ],
+  "texto": "3.2.5. Requisitos tecnológicos a. Tecnologías del entorno actual El CONTRATISTA deberá contar con la capacidad técnica para intervenir soluciones y componentes asociados al entorno tecnológico de CENS, que incluye: • CMS EVOQ Basic, versión 9.10.06. • Lenguaje de programación C#. • Framework .NET. • AngularJS, Angular y React. • Plataformas de experiencia digital (DXP), como Adobe o Acquia. • SharePoint. El uso de una tecnología o lenguaje de programación diferente requerirá la aprobación previa del Gestor Técnico de CENS.",
   "unspsc_exigidos": [],
+  "minimo_codigos": null,
+  "max_contratos": null,
   "smmlv": [],
-  "ultima_vez_en_radar": "2026-12-25"
+  "ultima_vez_en_radar": "2026-12-26"
 }

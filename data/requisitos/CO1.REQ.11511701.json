@@ -1,11 +1,39 @@
 {
   "id_proceso": "CO1.REQ.11511701",
-  "revisado_en": "2026-12-18",
-  "documentos_en_el_proceso": 0,
-  "estado_analisis": "sin_documentos",
-  "documentos": [],
-  "texto": "",
-  "unspsc_exigidos": [],
+  "entidad": "AGUAS DE MANIZALES",
+  "revisado_en": "2026-12-26",
+  "documentos_en_el_proceso": 4,
+  "estado_analisis": "ok",
+  "fuente": "paquete",
+  "documentos": [
+    {
+      "nombre": "FORMATO SECOP 20260144.pdf",
+      "extension": "pdf",
+      "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=909037098&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
+    },
+    {
+      "nombre": "CONTRATO 20260144 FIRM.pdf",
+      "extension": "pdf",
+      "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=916231682&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
+    },
+    {
+      "nombre": "CP26-01109.pdf",
+      "extension": "pdf",
+      "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=909037097&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
+    },
+    {
+      "nombre": "RP26-01500.pdf",
+      "extension": "pdf",
+      "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=909046102&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier="
+    }
+  ],
+  "texto": "Códigos Clasificador - egútidad de Bienes y Servicios 43233205 tra ciones y de (Código) (Nombre - UNSPSC: ; rotección contra Tipo de Pedido de A , Fecha Firma del Pedido de compra/ Contri 1 y A >: compra/contrato: rate de Ileencia de productos Contrato: 1 DI6-2028 23 20 QU Valor del Pedido de ps 893680 Fecha de Inicio de ejecución prevista del 88.936. Í 14/12/2026 7:30:00-3.11 lcompra/ contrato: A 800 |Pedido de compra/contrato: po AA Duración estimada 382 Plazo de ejecución prevista del Pedido 31/01/2027 e (Días, meses ó años) de compra/contrato:",
+  "unspsc_exigidos": [
+    "43233205",
+    "20260144"
+  ],
+  "minimo_codigos": null,
+  "max_contratos": null,
   "smmlv": [],
-  "ultima_vez_en_radar": "2026-12-25"
+  "ultima_vez_en_radar": "2026-12-26"
 }
